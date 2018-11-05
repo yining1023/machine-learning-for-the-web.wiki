@@ -1,6 +1,6 @@
 # Homeworks
 * [Week 1](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1)
-* Week 2
+* [Week 2](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-2)
 * Week 3
 * Week 4
 * Week 5
