@@ -3,10 +3,15 @@
   - [How to build a Teachable Machine with TensorFlow.js](https://beta.observablehq.com/@nsthorat/how-to-build-a-teachable-machine-with-tensorflow-js)
   - [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5])
 
-- Coding: 
+- Coding:
   - Add new outputs to the KNN Image Classifier example, mix it with videos, games, or physical computing
   - Or build somthing based on poseNet example.
   - Publish your project on github or your own blog, or record a video and put it on your blog. Add your project  link below.
+
+# See demos live
+- [KNN Image Classifier](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_Video/)
+- [Regression with feature extractor](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/FeatureExtractor_Image_Regression/)
+- [Posnet](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/PoseNet/)
 
 # Inspirations about KNN image classifier and PoseNet:
 - [Teachable machine](https://teachablemachine.withgoogle.com/)
