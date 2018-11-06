@@ -12,6 +12,7 @@
 - [KNN Image Classifier](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_Video/)
 - [Regression with feature extractor](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/FeatureExtractor_Image_Regression/)
 - [Posnet](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/PoseNet/)
+- [PoseNet with KNNClassification](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/PoseNet_KNNClassification)
 
 # Inspirations about KNN image classifier and PoseNet:
 - [Teachable machine](https://teachablemachine.withgoogle.com/)
