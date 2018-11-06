@@ -6,6 +6,7 @@
 - Coding: 
   - Add new outputs to the KNN Image Classifier example, mix it with videos, games, or physical computing
   - Or build somthing based on poseNet example.
+  - Publish your project on github or your own blog, or record a video and put it on your blog. Add your project  link below.
 
 # Inspirations about KNN image classifier and PoseNet:
 - [Teachable machine](https://teachablemachine.withgoogle.com/)
