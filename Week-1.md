@@ -19,7 +19,7 @@
 - Add more projects here
 
 # Questions?
-- What is paskage.json? [npm package.json](https://docs.npmjs.com/files/package.json)
+- What is paskage.json? [npm package.json](https://docs.npmjs.com/getting-started/using-a-package.json)
 - what does python -m SimpleHTTPServer do?
 - How to publish a p5 sketch on github pages?
 - How to publish a tf.js example to github pages?
