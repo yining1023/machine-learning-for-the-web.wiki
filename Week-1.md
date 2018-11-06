@@ -19,8 +19,13 @@
 - Add more projects here
 
 # Questions?
+- What is paskage.json?
+- what does python -m SimpleHTTPServer do?
+- How to publish a p5 sketch on github pages?
+- How to publish a tf.js example to github pages?
+
 * add your question here
 
 # Add your name / link to your assignment below
-- Your name, [Project name](Project Link), Project Description
 - Roland, [Skate or Die](http://ouiouioui.space/process?category=Machine%20Learning%20for%20Web), a poseNet game
+- Your name, [Project name](Project Link), Project Description
