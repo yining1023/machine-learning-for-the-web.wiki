@@ -32,6 +32,8 @@
 - [Snack game in p5.js](https://youtu.be/OMoVcohRgZA)
 
 # Questions?
+- Magenta.js?
+- Can we train models in tf.js?
 * add your question here
 
 # Add your name / link to your assignment below
