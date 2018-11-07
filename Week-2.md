@@ -36,3 +36,19 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Roland
+- Dongphil
+- Joohyun
+- Jillian
+- Kemi
+- Amena
+- Amitabh
+- Anna
+- Azalea
+- Camille
+- Chelsea
+- Chian
+- Ivy
+- Shreiya
+- Tong
+- Youjin
