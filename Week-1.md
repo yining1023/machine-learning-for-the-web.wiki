@@ -34,7 +34,7 @@
 - Kemi
 - Amena
 - Amitabh
-- Anna
+- Anna, [Proverbial Daily Wisdom](https://wp.nyu.edu/annagudnason/ml-for-the-web-week-1-training-with-lstms/)
 - Azalea
 - Camille
 - Chelsea
