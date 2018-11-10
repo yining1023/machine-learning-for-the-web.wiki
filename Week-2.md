@@ -34,6 +34,7 @@
 # Questions?
 - Magenta.js?
 - Can we train models in tf.js?
+- New models in ml5.js, e.g. SketchRNN.
 * add your question here
 
 # Add your name / link to your assignment below
