@@ -35,6 +35,7 @@
 - Magenta.js?
 - Can we train models in tf.js?
 - New models in ml5.js, e.g. SketchRNN.
+- Teachable machine with different input formats (e.g. sensors, processing, like wekinator)?
 * add your question here
 
 # Add your name / link to your assignment below
