@@ -40,6 +40,6 @@
 - Chelsea
 - Chian
 - Ivy: [Training Machine to Recognize Chinese](https://wp.nyu.edu/ivycookiemonster/2018/11/10/924/)
-- Shreiya :[Finding Healthy Food] (http://shreiya.space/is-shreiya-eating-healthy/)
+- Shreiya : [Finding Healthy Food](http://shreiya.space/is-shreiya-eating-healthy/)
 - Tong
 - Youjin
