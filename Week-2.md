@@ -36,7 +36,9 @@
   - [magenta.js on github](https://github.com/tensorflow/magenta-js)
   - [Making music with magenta.js](https://hello-magenta.glitch.me/)
 - Can we train models in tf.js?
-- New models in ml5.js, e.g. SketchRNN.
+  - [Training on Images: Recognizing Handwritten Digits with a Convolutional Neural Network](https://js.tensorflow.org/tutorials/mnist.html)
+- New models in ml5.js
+  - SketchRNN: [code](https://github.com/ml5js/ml5-examples/tree/master/p5js/SketchRNN) on ml5js-examples, [Draw Together with a Neural Network](https://magenta.tensorflow.org/sketch-rnn-demo)
 - Teachable machine with different input formats (e.g. sensors, processing, like wekinator)?
 * add your question here
 
