@@ -53,7 +53,7 @@
 - Amitabh
 - Anna
 - Azalea
-- Camille
+- Camille, [Maine Coon or Racoon??](https://github.com/camilleweins/machine-learning-blog/blob/master/week02-blog/blog.md), I retrained a model using my own images to see if the machine could differentiate between two relatively similar looking animals.
 - Chelsea
 - Chian
 - Ivy
