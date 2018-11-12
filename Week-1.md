@@ -12,7 +12,7 @@
 - [ml5 image classifier webcam](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone)
 
 # Inspirations about image classifier
-- [Emojis Cavenger Hunt](https://emojiscavengerhunt.withgoogle.com/)
+- [Emojis Scavenger Hunt](https://emojiscavengerhunt.withgoogle.com/)
 - [Thing Translator](https://experiments.withgoogle.com/ai/thing-translator)
 - [Giorgio Cam](https://experiments.withgoogle.com/ai/giorgio-cam)
 - [Safty glasses on, shop machine running](https://youtu.be/3a825NJMLjk?t=131)
