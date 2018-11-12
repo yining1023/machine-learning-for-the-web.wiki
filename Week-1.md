@@ -37,7 +37,7 @@
 - Anna, [Proverbial Daily Wisdom](https://wp.nyu.edu/annagudnason/ml-for-the-web-week-1-training-with-lstms/)
 - Azalea
 - Camille
-- Chelsea
+- Chelsea:[LSTM jQuery code generator](https://chelseachenc.github.io/MLFTW/WEEK1_Jquery_code_generator/)
 - Chian: [Chase the Burger](https://medium.com/machine-learning-for-web/experiments-with-mobilenet-8a4c06766585) a game using regression with feature extractor
 - Ivy: [Training Machine to Recognize Chinese](https://wp.nyu.edu/ivycookiemonster/2018/11/10/924/)
 - Shreiya : [Finding Healthy Food](http://shreiya.space/is-shreiya-eating-healthy/)
