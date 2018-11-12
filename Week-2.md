@@ -44,7 +44,7 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
-- Roland, [masking-draft](https://rollasoul.github.io/person_segmentation/), rough rewrite/modification of masking-script for skate-game based on tensorflow person-segmentation, work in progress
+- Roland, [demo](https://rollasoul.github.io/person_segmentation/), [git-repo](https://github.com/rollasoul/person_segmentation), rough rewrite/modification of masking-script for skate-game based on tensorflow person-segmentation *work in progress*
 - Dongphil
 - Joohyun
 - Jillian
