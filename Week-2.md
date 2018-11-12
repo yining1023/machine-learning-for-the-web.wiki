@@ -32,7 +32,9 @@
 - [Snack game in p5.js](https://youtu.be/OMoVcohRgZA)
 
 # Questions?
-- Magenta.js?
+- Magenta.js? 
+  - [magenta.js on github](https://github.com/tensorflow/magenta-js)
+  - [Making music with magenta.js](https://hello-magenta.glitch.me/)
 - Can we train models in tf.js?
 - New models in ml5.js, e.g. SketchRNN.
 - Teachable machine with different input formats (e.g. sensors, processing, like wekinator)?
