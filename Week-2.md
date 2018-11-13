@@ -51,7 +51,7 @@
 - Kemi
 - Amena
 - Amitabh
-- Anna
+- Anna [Emoji photobooth with posenet](https://editor.p5js.org/ag3439/full/B1p3g87p7)
 - Azalea
 - Camille, [Maine Coon or Racoon??](https://github.com/camilleweins/machine-learning-blog/blob/master/week02-blog/blog.md), I retrained a model using my own images to see if the machine could differentiate between two relatively similar looking animals.
 - Chelsea: [crazy jealous boyfriend](https://chelseachenc.github.io/MLFTW/Week2_Crazy_jealous_boyfriend_PoseNet/) Sound on and maybe try this with a friend.
