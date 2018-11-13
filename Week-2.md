@@ -49,7 +49,7 @@
 - Dongphil [Truth of Dare ML](https://github.com/dongphilyoo/MachineLearningForTheWeb/blob/master/week2/README.md)
 - Joohyun [Regression-curve](https://byjoohyunpark.github.io/regression-curve/), A generative experiment with ml5.js regression feature extractor
 - Jillian [Asemic Writing Teachable Machine](http://blog.jzhong.today/computationaltypo/Asemic-Writing-Teachable-Machine/)
-- Kemi
+- Kemi [Exploring KNN](http://itp.blog.afrikatoday.com/exploring-knn)
 - Amena - Mood Learning ML (https://github.com/amena91/week2ML) 
 - Amitabh
 - Anna [Emoji filters](https://editor.p5js.org/ag3439/full/B1p3g87p7), I used posenet to create emoji like filters.
