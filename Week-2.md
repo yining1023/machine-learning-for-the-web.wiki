@@ -54,7 +54,7 @@
 - Anna
 - Azalea
 - Camille, [Maine Coon or Racoon??](https://github.com/camilleweins/machine-learning-blog/blob/master/week02-blog/blog.md), I retrained a model using my own images to see if the machine could differentiate between two relatively similar looking animals.
-- Chelsea: [crazy jealous boyfriend] (https://chelseachenc.github.io/MLFTW/Week2_Crazy_jealous_boyfriend_PoseNet/) Sound on!
+- Chelsea: [crazy jealous boyfriend](https://chelseachenc.github.io/MLFTW/Week2_Crazy_jealous_boyfriend_PoseNet/) Sound on!
 - Chian, [[Challenge me or not](https://medium.com/@haungchian/challenge-me-or-not-6fcb22135d16)] [code](https://github.com/haungchian/challenge-me-or-not) a game that challenges the computer
 - Ivy
 - Shreiya : [Can KNN remember my succulents?](http://shreiya.space/succulent-testing/ ), Checking if KNN can differentiate between my succulents considering it only uses the second to last layer.
