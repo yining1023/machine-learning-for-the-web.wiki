@@ -47,7 +47,7 @@
 - Roland, [demo](https://rollasoul.github.io/person_segmentation/), [git-repo](https://github.com/rollasoul/person_segmentation), rough rewrite/modification of masking-script for skate-game based on tensorflow person-segmentation *work in progress*
 - Dongphil [Truth of Dare ML](https://github.com/dongphilyoo/MachineLearningForTheWeb/blob/master/week2/README.md)
 - Joohyun [Regression-curve](https://byjoohyunpark.github.io/regression-curve/), A generative experiment with ml5.js regression feature extractor
-- Jillian
+- Jillian [Asemic Writing Teachable Machine](http://blog.jzhong.today/computationaltypo/Asemic-Writing-Teachable-Machine/)
 - Kemi
 - Amena
 - Amitabh
