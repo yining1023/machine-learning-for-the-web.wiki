@@ -57,7 +57,7 @@
 - Camille, [Maine Coon or Racoon??](https://github.com/camilleweins/machine-learning-blog/blob/master/week02-blog/blog.md), I retrained a model using my own images to see if the machine could differentiate between two relatively similar looking animals.
 - Chelsea: [crazy jealous boyfriend](https://chelseachenc.github.io/MLFTW/Week2_Crazy_jealous_boyfriend_PoseNet/) Sound on and maybe try this with a friend.
 - Chian, [[Challenge me or not](https://medium.com/@haungchian/challenge-me-or-not-6fcb22135d16)] [code](https://github.com/haungchian/challenge-me-or-not) a game that challenges the computer
-- Ivy
+- Ivy Instrument with PoseNet(http://127.0.0.1:3000/)
 - Shreiya : [Can KNN remember my succulents?](http://shreiya.space/succulent-testing/ ), Checking if KNN can differentiate between my succulents considering it only uses the second to last layer.
 - Tong
 - Youjin : [QWOPoseNet](https://github.com/elqtfy/QWOPoseNet),[demo](https://elqtfy.github.io/QWOPoseNet), Get skeletons for QWOP game
