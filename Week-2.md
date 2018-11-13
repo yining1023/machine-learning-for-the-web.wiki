@@ -46,7 +46,7 @@
 - Your name, [Project name](Project Link), Project Description
 - Roland, [demo](https://rollasoul.github.io/person_segmentation/), [git-repo](https://github.com/rollasoul/person_segmentation), rough rewrite/modification of masking-script for skate-game based on tensorflow person-segmentation *work in progress*
 - Dongphil
-- Joohyun
+- Joohyun [Regression-curve](https://byjoohyunpark.github.io/regression-curve/), A generative experiment with ml5.js regression feature extractor
 - Jillian
 - Kemi
 - Amena
