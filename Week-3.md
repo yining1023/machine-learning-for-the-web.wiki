@@ -33,7 +33,7 @@
 - Kemi
 - Amena
 - Amitabh
-- Anna
+- Anna, [style transfer](https://wp.nyu.edu/annagudnason/machine-learning-for-the-web-style-transfer/)
 - Azalea
 - Camille
 - Chelsea
