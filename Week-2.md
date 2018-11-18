@@ -50,14 +50,14 @@
 - Joohyun [Regression-curve](https://byjoohyunpark.github.io/regression-curve/), A generative experiment with ml5.js regression feature extractor
 - Jillian [Asemic Writing Teachable Machine](http://blog.jzhong.today/computationaltypo/Asemic-Writing-Teachable-Machine/)
 - Kemi [Exploring KNN](http://itp.blog.afrikatoday.com/exploring-knn)
-- Amena - Mood Learning ML (https://github.com/amena91/week2ML) 
+- Amena - [Mood Learning ML](https://github.com/amena91/week2ML) 
 - Amitabh
 - Anna [Emoji filters](https://editor.p5js.org/ag3439/full/B1p3g87p7), I used posenet to create emoji like filters.
 - Azalea
 - Camille, [Maine Coon or Racoon??](https://github.com/camilleweins/machine-learning-blog/blob/master/week02-blog/blog.md), I retrained a model using my own images to see if the machine could differentiate between two relatively similar looking animals.
 - Chelsea: [crazy jealous boyfriend](https://chelseachenc.github.io/MLFTW/Week2_Crazy_jealous_boyfriend_PoseNet/) Sound on and maybe try this with a friend.
-- Chian, [[Challenge me or not](https://medium.com/@haungchian/challenge-me-or-not-6fcb22135d16)] [code](https://github.com/haungchian/challenge-me-or-not) a game that challenges the computer
-- Ivy Instrument with PoseNet(http://127.0.0.1:3000/)
-- Shreiya : [Can KNN remember my succulents?](http://shreiya.space/succulent-testing/ ), Checking if KNN can differentiate between my succulents considering it only uses the second to last layer.
+- Chian, [Challenge me or not](https://medium.com/@haungchian/challenge-me-or-not-6fcb22135d16) [code](https://github.com/haungchian/challenge-me-or-not) a game that challenges the computer
+- Ivy Instrument with PoseNet
+- Shreiya : [Can KNN remember my succulents?](http://shreiya.space/succulent-testing/), Checking if KNN can differentiate between my succulents considering it only uses the second to last layer.
 - Tong
 - Youjin : [QWOPoseNet](https://github.com/elqtfy/QWOPoseNet),[demo](https://elqtfy.github.io/QWOPoseNet), Get skeletons for QWOP game
