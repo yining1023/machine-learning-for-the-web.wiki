@@ -22,6 +22,8 @@
 - [Training word2vec](https://github.com/ml5js/training-word2vec)
 
 # Questions?
+- [Colab](https://colab.research.google.com/), [First Steps with TensorFlow](https://colab.research.google.com/notebooks/mlcc/first_steps_with_tensor_flow.ipynb) from ML Crash Course.
+- [Observable](https://beta.observablehq.com/), [An Interactive Introduction to TensorFlow.js in Observable](https://beta.observablehq.com/@zaidalyafeai/an-intractive-introduction-to-tensorflow-js)
 * add your question here
 
 # Add your name / link to your assignment below
