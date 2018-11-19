@@ -35,6 +35,7 @@ If you have trouble coming up with ideaas, here are some sample ideas to get you
 - tf.js [Speech commands](https://github.com/tensorflow/tfjs-models/tree/master/speech-commands), use speech command to control a game
 - Style Transfer mirror installation
 - Pix2pix drawing app
+- Training a KNN Classifier to turn on/off a philips hue lamp.
 
 ## Inspirations:
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
