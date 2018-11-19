@@ -1,1 +1,49 @@
-[tf.js Gallery](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
+# Final Assignment Proposal
+The final assignment is a 3-week assignment that includes project proposal and development. You will present the idea and the first experiment on the idea on week 5(Nov. 27). Final assignment presentations will be on **week 7(Dec. 11)**.
+
+The final assignment could be any creative project that builds off of or is inspired by the concepts we've covered in this class. Feel free to think non-traditionally. It doesn't need to be a web app, you can also add physical computing elements to it. You can collaborate with anyone in any class, or make it as a part of a larger project integrated with a different class.
+
+**The minimal requirement is to build a complete and working application that demonstrates your idea and expresses your creativity.**
+
+## Some suggestions:
+- Start with a simple idea, do some experiments with it, and then add more features to it. Keeping things simple and small in scope is a plus. If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.
+- If you get stuck on the code or other technical issues, ask for help in advance from residents and teachers.
+- If your project involves training a model, leave some extra time for collecting the data and training.
+- Leave some time for documentation. Live demo doesn't always work, you could record a video and make some screenshots in case the demo breaks at the last minute.
+
+## Get started:
+You can start your project proposal by thinking about -
+- What is your inspirations: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills.
+- Are there some exisiting, related or similar porject: drawings, images, videos, sounds, text
+- Are there some code examples that might be helpful: your own sketches and/or other people's sketches.
+- What is your project title?
+- How do you describe your project in one sentence?
+- The context of your project? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+- Do you have any questions, or need any help? Conceptually and technically.
+
+Plan to present your idea in ~2 minutes leaving about 2 minutes for discussion.
+
+## Some sample ideas:
+If you have trouble coming up with ideaas, here are some sample ideas to get you started.
+- Things translator, MobileNet + google translate API + p5.speech.js
+- Scavenger Hunt(MobileNet)
+- Two-player scavenger hunt(combine with live web class, socket.io)
+- PoseNet dancing music generator
+- Use KNN Image classifier to play Pong game, snake game with webcam
+- Speech Assistant, KNN Image classifier + p5.speech.js
+- Sketch RNN, drawing game
+- tf.js [Speech commands](https://github.com/tensorflow/tfjs-models/tree/master/speech-commands), use speech command to control a game
+- Style Transfer mirror installation
+- Pix2pix drawing app
+
+## Inspirations:
+- [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
+- [tf.js Gallery](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
+- [ml5.js experience](https://ml5js.org/experiments)
+- [Open AI Scholars Class of ’18: Final Projects](https://blog.openai.com/openai-scholars-2018-final-projects/)
+- [Distill](https://distill.pub/)
+
+## Resources:
+- ml5.js [examples](https://github.com/ml5js/ml5-examples)
+- tf.js [examples](https://github.com/tensorflow/tfjs-examples)
+- tf.js [models](https://github.com/tensorflow/tfjs-models)
