@@ -33,7 +33,7 @@
 - Jillian, [Finding Rilakkuma](http://blog.jzhong.today/mlforweb/Exploring-ML5-Examples/)
 - Kemi, [Exploring the Image Classifier](http://itp.blog.afrikatoday.com/exploring-image-classifier)
 - Amena
-- Amitabh
+- Amitabh, [Gesture Recognition Glove] (https://github.com/tinkrmind/Gesture-Recognition-Glove)
 - Anna, [Proverbial Daily Wisdom](https://wp.nyu.edu/annagudnason/ml-for-the-web-week-1-training-with-lstms/)
 - Azalea - [Week 1](https://bit.ly/2QFGiZo)
 - Camille, [Style Transfer with a Custom Model](https://github.com/camilleweins/machine-learning-blog/blob/master/week01-blog/blog.md), I tried making my own style to impose on other images.
