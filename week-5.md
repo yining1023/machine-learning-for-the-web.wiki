@@ -24,7 +24,7 @@ You can start your project proposal by thinking about -
 Plan to present your idea in ~2 minutes leaving about 2 minutes for discussion.
 
 ## Some sample ideas:
-If you have trouble coming up with ideaas, here are some sample ideas to get you started.
+If you have trouble coming up with ideas, here are some sample ideas to get you started.
 - Things translator, MobileNet + google translate API + p5.speech.js
 - Scavenger Hunt(MobileNet)
 - Two-player scavenger hunt(combine with live web class, socket.io)
