@@ -53,7 +53,7 @@
 - Amena - [Mood Learning ML](https://github.com/amena91/week2ML) 
 - Amitabh
 - Anna [Emoji filters](https://editor.p5js.org/ag3439/full/B1p3g87p7), I used posenet to create emoji like filters.
-- Azalea
+- Azalea [Week 2](https://leafava2.wixsite.com/portfolio/blog-1/week-2-ml-hw)
 - Camille, [Maine Coon or Racoon??](https://github.com/camilleweins/machine-learning-blog/blob/master/week02-blog/blog.md), I retrained a model using my own images to see if the machine could differentiate between two relatively similar looking animals.
 - Chelsea: [crazy jealous boyfriend](https://chelseachenc.github.io/MLFTW/Week2_Crazy_jealous_boyfriend_PoseNet/) Sound on and maybe try this with a friend.
 - Chian, [Challenge me or not](https://medium.com/@haungchian/challenge-me-or-not-6fcb22135d16) [code](https://github.com/haungchian/challenge-me-or-not) a game that challenges the computer
