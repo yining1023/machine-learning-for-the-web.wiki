@@ -9,7 +9,7 @@
   - Publish your project on github or your own blog, or record a video and put it on your blog. Add your project  link below.
 
 ## Some issues you might have when training the model with spell
-- During [step 1](https://github.com/yining1023/styleTransfer_spell#1-preparing-your-environment) preparing your environment, after you add your style image to the `style` foler, you need to commit the changes to git, so the remote spell machine can get access to your changes. 
+- During [step 1](https://github.com/yining1023/styleTransfer_spell#1-preparing-your-environment) preparing your environment, after you add your style image to the `style` folder, you need to commit the changes to git, so the remote spell machine can get access to your changes. 
   ```
   $ git add images ckpt
   $ git commit -m "Added required folders and images"
