@@ -37,7 +37,7 @@
 - Amitabh
 - Anna, [Style Transfer with Flowers](https://wp.nyu.edu/annagudnason/machine-learning-for-the-web-style-transfer/)
 - Azalea
-- Camille
+- Camille, [Another Style Transfer](https://github.com/camilleweins/machine-learning-blog/blob/master/week03-blog/blog.md)
 - Chelsea
 - Chian
 - Ivy
