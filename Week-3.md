@@ -52,7 +52,7 @@
 - Anna, [Style Transfer with Flowers](https://wp.nyu.edu/annagudnason/machine-learning-for-the-web-style-transfer/)
 - Azalea
 - Camille, [Another Style Transfer](https://github.com/camilleweins/machine-learning-blog/blob/master/week03-blog/blog.md)
-- Chelsea
+- Chelsea [Neon](https://chelseachenc.github.io/MLFTW/Week3-Neon_StyleTransfer_Video/)
 - Chian
 - Ivy
 - Shreiya
