@@ -41,5 +41,5 @@
 - Chian: [Chase the Burger](https://medium.com/machine-learning-for-web/experiments-with-mobilenet-8a4c06766585) a game using regression with feature extractor
 - Ivy: [Training Machine to Recognize Chinese](https://wp.nyu.edu/ivycookiemonster/2018/11/10/924/)
 - Shreiya : [Finding Healthy Food](http://shreiya.space/is-shreiya-eating-healthy/)
-- Tong : [Stay Focused](https://github.com/tongwu226/Machine-Learning-for-Web/blob/master/README.md), or you will lose me. 
+- Tong : [Stay Focused](https://github.com/tongwu226/Machine-Learning-for-Web/tree/master/Week1), or you will lose me. 
 - Youjin : [Glasses Or Not](https://elqtfy.github.io/GlassesOrNot/), It helps read texts.
