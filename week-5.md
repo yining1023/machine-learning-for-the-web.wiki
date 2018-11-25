@@ -23,11 +23,11 @@ You can start your project proposal by thinking about -
 
 Plan to present your idea in ~2 minutes leaving about 2 minutes for discussion.
 
-## Some sample ideas:
+## Some sample ideas to get you started:
 If you have trouble coming up with ideas, here are some sample ideas to get you started.
-- Things Speaker, MobileNet + p5.speech.js, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/ImageClassification_VideoSound/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSound)
-- Things translator, MobileNet + google translate API + p5.speech.js, [demo](https://youtu.be/DmAZ42g7nRQ), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSoundTranslate)
-- Scavenger Hunt(MobileNet)
+- Image classifier with speech output using MobileNet and p5.speech, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/ImageClassification_VideoSound/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSound)
+- Image classifier with translated restuls and speech output using MobileNet, Google Translate API and p5.speech, [demo](https://youtu.be/DmAZ42g7nRQ), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSoundTranslate), (To run this example, you need to replace the google API key in the sketch.js)
+- Webcam Scavenger Hunt Game using MobileNet, p5.js, p5.speech, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/ImageClassification_VideoScavengerHunt/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoScavengerHunt)
 - Two-player scavenger hunt(combine with live web class, socket.io)
 - PoseNet dancing music generator
 - Use KNN Image classifier to play Pong game, snake game with webcam
