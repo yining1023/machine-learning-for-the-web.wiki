@@ -25,7 +25,8 @@ Plan to present your idea in ~2 minutes leaving about 2 minutes for discussion.
 
 ## Some sample ideas:
 If you have trouble coming up with ideas, here are some sample ideas to get you started.
-- Things translator, MobileNet + google translate API + p5.speech.js
+- Things Speaker, MobileNet + p5.speech.js, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/ImageClassification_VideoSound/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSound)
+- Things translator, MobileNet + google translate API + p5.speech.js, [demo](https://youtu.be/DmAZ42g7nRQ), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSoundTranslate)
 - Scavenger Hunt(MobileNet)
 - Two-player scavenger hunt(combine with live web class, socket.io)
 - PoseNet dancing music generator
