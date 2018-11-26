@@ -13,8 +13,8 @@ The final assignment could be any creative project that builds off of or is insp
 
 ## Get started:
 You can start your project proposal by thinking about -
-- What is your inspirations: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills.
-- Are there some exisiting, related or similar porject: drawings, images, videos, sounds, text
+- What are your inspirations: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills.
+- Are there some existing, related or similar project: drawings, images, videos, sounds, text
 - Are there some code examples that might be helpful: your own sketches and/or other people's sketches.
 - What is your project title?
 - How do you describe your project in one sentence?
@@ -26,17 +26,19 @@ Plan to present your idea in ~2 minutes leaving about 2 minutes for discussion.
 ## Some sample ideas to get you started:
 If you have trouble coming up with ideas, here are some sample ideas to get you started.
 - Image classifier with speech output using MobileNet and p5.speech, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/ImageClassification_VideoSound/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSound)
-- Image classifier with translated restults and speech output using MobileNet, Google Translate API and p5.speech, [demo](https://youtu.be/DmAZ42g7nRQ), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSoundTranslate), (To run this example, you need to replace the google API key in the sketch.js)
+- Image classifier with translated results and speech output using MobileNet, Google Translate API and p5.speech, [demo](https://youtu.be/DmAZ42g7nRQ), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoSoundTranslate), (To run this example, you need to replace the google API key in the sketch.js)
 - Webcam Scavenger Hunt Game using MobileNet, p5.js, p5.speech, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/ImageClassification_VideoScavengerHunt/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/ImageClassification_VideoScavengerHunt)
 - Two-player scavenger hunt(combine with live web class, socket.io)
+- Using Posenet to play / pause music, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/PoseNet_VideoMusic/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/PoseNet_VideoMusic)
+- Using KNN Image Classifier to move a square up/down, left/right on the canvas, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/KNNClassification_VideoSquare/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/KNNClassification_VideoSquare)
 - PoseNet dancing music generator
-- Use KNN Image classifier to play Pong game, snake game with webcam
+- Use KNN Image classifier to play Pong game, snake game with a webcam
 - Speech Assistant, KNN Image classifier + p5.speech.js
 - Sketch RNN, drawing game
 - tf.js [Speech commands](https://github.com/tensorflow/tfjs-models/tree/master/speech-commands), use speech command to control a game
 - Style Transfer mirror installation
 - Pix2pix drawing app
-- Training a KNN Classifier to turn on/off a philips hue lamp.
+- Training a KNN Classifier to turn on/off a Philips hue lamp.
 
 ## Inspirations:
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
@@ -53,7 +55,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 # Questions?
 * add your question here
 
-# Add your name / link to your assignment below
+# Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Roland
 - Dongphil
