@@ -55,7 +55,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 # Questions?
 * add your question here
 
-# Add your name/link to your assignment below
+# Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
 - Roland
 - Dongphil
