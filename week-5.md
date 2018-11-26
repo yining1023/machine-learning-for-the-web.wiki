@@ -64,7 +64,6 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Kemi
 - Amena
 - Amitabh
-- Anna
 - Azalea
 - Camille
 - Chelsea
@@ -73,3 +72,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Shreiya
 - Tong
 - Youjin
+- Anna
