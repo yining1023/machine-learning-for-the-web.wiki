@@ -34,6 +34,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - PoseNet dancing music generator
 - Use KNN Image classifier to play Pong game, snake game with a webcam
 - Speech Assistant, KNN Image classifier + p5.speech.js
+- KNN Classification on Webcam Images with Speech Output with p5.speech.js, [demo](https://yining1023.github.io/machine-learning-for-the-web/week5-moreExamples/KNNClassification_VideoSound/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week5-moreExamples/KNNClassification_VideoSound)
 - Sketch RNN, drawing game
 - tf.js [Speech commands](https://github.com/tensorflow/tfjs-models/tree/master/speech-commands), use speech command to control a game
 - Style Transfer mirror installation
