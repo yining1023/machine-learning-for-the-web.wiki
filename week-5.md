@@ -49,3 +49,25 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - ml5.js [examples](https://github.com/ml5js/ml5-examples)
 - tf.js [examples](https://github.com/tensorflow/tfjs-examples)
 - tf.js [models](https://github.com/tensorflow/tfjs-models)
+
+# Questions?
+* add your question here
+
+# Add your name / link to your assignment below
+- Your name, [Project name](Project Link), Project Description
+- Roland
+- Dongphil
+- Joohyun
+- Jillian
+- Kemi
+- Amena
+- Amitabh
+- Anna
+- Azalea
+- Camille
+- Chelsea
+- Chian
+- Ivy
+- Shreiya
+- Tong
+- Youjin
