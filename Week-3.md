@@ -43,7 +43,7 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Roland
-- Dongphil
+- Dongphil [Inoue mangaka <3](https://dongphilyoo.github.io/MachineLearningForTheWeb/week3/)
 - Joohyun [Flume Style Webcam](https://byjoohyunpark.github.io/ml4w/flume/)
 - Jillian
 - Kemi
