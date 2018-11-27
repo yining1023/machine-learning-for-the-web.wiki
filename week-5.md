@@ -60,7 +60,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 ## week 5(Nov. 27)
 - Your name, [Project name](Project Link), Project Description
 - Roland
-- Dongphil
+- Dongphil, Youjin [AI created PSA Ads, YOLO2WebVR](https://www.youjin.fyi/blog-1/2018/11/27/machine-learning-for-the-web-final-proposal)
 - Joohyun, [Unknown Forest](https://github.com/byjoohyunpark/ml4w/tree/master/final)
 - Jillian
 - Kemi
@@ -73,7 +73,6 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Ivy
 - Shreiya
 - Tong
-- Youjin
 - Anna
 
 ## week 6(Dec. 4)
