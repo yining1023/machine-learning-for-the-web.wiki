@@ -57,6 +57,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 * add your question here
 
 # Add your name/link to your final proposal below
+## week 5(Nov. 27)
 - Your name, [Project name](Project Link), Project Description
 - Roland
 - Dongphil
@@ -74,3 +75,6 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Tong
 - Youjin
 - Anna
+
+## week 6(Dec. 4)
+- Your name, [Project name](Project Link), Project Description
