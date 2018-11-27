@@ -45,7 +45,7 @@
 - Roland
 - Dongphil [Inoue mangaka <3](https://dongphilyoo.github.io/MachineLearningForTheWeb/week3/)
 - Joohyun [Flume Style Webcam](https://byjoohyunpark.github.io/ml4w/flume/)
-- Jillian
+- Jillian [Fortune Cookie Generator](http://blog.jzhong.today/mlforweb/LSTM-Fortune-Cookie-Generator/)
 - Kemi
 - Amena
 - Amitabh
