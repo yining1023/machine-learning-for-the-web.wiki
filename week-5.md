@@ -68,7 +68,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Amena
 - Amitabh
 - Azalea
-- Camille
+- Camille, [Sashiko Pattern generator for organic forms](https://github.com/camilleweins/machine-learning-blog/blob/master/project-proposal/proposal.md)
 - Chelsea
 - Chian, [An intelligent selfie filter](https://medium.com/machine-learning-for-web/proposal-for-final-project-c0d39f0a04af), An intelligent selfie filter is able to recognize a user's emotions (facial expressions or gestures) and generates a corresponding filter style based on the user emotion.
 - Ivy
