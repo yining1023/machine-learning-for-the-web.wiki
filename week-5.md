@@ -59,7 +59,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 # Add your name/link to your final proposal below
 ## week 5(Nov. 27)
 - Your name, [Project name](Project Link), Project Description
-- Roland
+- Roland, [Devotional Bodies](http://ouiouioui.space/process/2018/11/3/liveweb-machine-learning-for-the-web-final-proposal)
 - Dongphil, Youjin [AI created PSA Ads, YOLO2WebVR](https://www.youjin.fyi/blog-1/2018/11/27/machine-learning-for-the-web-final-proposal)
 - Shreiya, [[link](https://docs.google.com/presentation/d/1ODogrnJItTXj0IBVoY-Ys2sm-Y7VGZRcsgOJ1WgTsaw/edit?usp=sharing)](https://docs.google.com/presentation/d/1ODogrnJItTXj0IBVoY-Ys2sm-Y7VGZRcsgOJ1WgTsaw/edit?usp=sharing), Understanding how a Machine Learning system sees and categorizes littleBits Bits in the rawest possible forms.
 - Joohyun, [Unknown Forest](https://github.com/byjoohyunpark/ml4w/tree/master/final)
