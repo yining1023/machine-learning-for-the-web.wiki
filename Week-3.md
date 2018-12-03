@@ -53,7 +53,7 @@
 - Azalea
 - Camille, [Another Style Transfer](https://github.com/camilleweins/machine-learning-blog/blob/master/week03-blog/blog.md)
 - Chelsea [Neon](https://chelseachenc.github.io/MLFTW/Week3-Neon_StyleTransfer_Video/)
-- Chian
+- Chian [Trypophobia](https://medium.com/machine-learning-for-web/styletransfer-video-5485047ac79d) [code](https://github.com/haungchian/StyleTransfer_Video)
 - Ivy
 - Shreiya
 - Tong
