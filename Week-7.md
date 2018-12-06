@@ -1,0 +1,17 @@
+# Add your name/link to your final proposal below
+- Your name, [Project name](Project Link), Project Description
+- Roland
+- Dongphil
+- Shreiya
+- Joohyun
+- Jillian
+- Kemi
+- Amena
+- Amitabh
+- Azalea
+- Camille
+- Chelsea
+- Chian
+- Ivy
+- Tong
+- Anna
