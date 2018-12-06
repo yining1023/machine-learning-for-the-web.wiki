@@ -1,12 +1,12 @@
 # Notes
-Final assignment presentations are on **Tuesday, December 11th, at 6:30 - 9:00**. Everyone will have 8 mins(+1 min for transition) to present their project and get some feedbacks from the guests. I suggest presenting in 4-5 minutes to leave time for questions and comments. Here are something that you might want to talk about during the presentation:
+Final assignment presentations are on **Tuesday, December 11th, at 6:30 - 9:00**. Everyone will have 8 mins(+1 min for transition) to present their project and get some feedback from the guests. I suggest presenting in 4-5 minutes to leave time for questions and comments. Here are something that you might want to talk about during the presentation:
 - Your name and background
-- Your idea, a breif description about your final project
+- Your idea, a brief description of your final project
 - Demo your project
 - Did you have any technical difficulties?
 - Your questions
 
-Please document your final assignment on your blog or github pages, and add your link below. This is due Friday, December 14.
+Please document your final assignment on your blog or GitHub pages, and add your link below. This is due Friday, December 14.
 Here are some guidelines for documenting your project.
 - Title
 - Brief description
