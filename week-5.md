@@ -43,6 +43,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Speech command app using p5 speech. See code and demo in week 6.
 - Doodle Classifier. See code and demo in week 6.
 - SketchRNN drawing app. See code and demo in week 6.
+- Body Pix. See code and demo in week 6.
 
 ## Inspirations:
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
