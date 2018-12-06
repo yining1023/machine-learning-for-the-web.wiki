@@ -1,0 +1,17 @@
+# More examples
+
+## See demos live
+- [Sketch RNN Basic](https://yining1023.github.io/machine-learning-for-the-web/week6-soundClassifier-sketchRNN/SketchRNN_basic/)
+- [Sketch RNN Interactive](https://yining1023.github.io/machine-learning-for-the-web/week6-soundClassifier-sketchRNN/SketchRNN_interactive/)
+- [Body Pix](https://yining1023.github.io/body-pix-demo/), [code](https://github.com/tensorflow/tfjs-models/tree/master/body-pix/demos)
+- [p5 speech simple recognition](https://yining1023.github.io/machine-learning-for-the-web/week6-soundClassifier-sketchRNN/SpeechRecognition/simplerecognition.html)
+- [p5 speech continuous recognition](https://yining1023.github.io/machine-learning-for-the-web/week6-soundClassifier-sketchRNN/SpeechRecognition/continuousrecognition.html)
+- [Doodle Classifier](https://yining1023.github.io/machine-learning-for-the-web/week6-soundClassifier-sketchRNN/DoodleClassifier/)
+
+## Resource:
+- [The 7 Steps of Machine Learning](https://youtu.be/nKW8Ndu7Mjw)
+- [Tensorflow Playground](https://playground.tensorflow.org)
+- [Training on Images: Recognizing Handwritten Digits with a Convolutional Neural Network](https://js.tensorflow.org/tutorials/mnist.html)
+- [Coding train: Doodle Classifier - Intelligence and Learning](https://www.youtube.com/watch?v=pqY_Tn2SIVA&list=PLRqwX-V7Uu6Zs14zKVuTuit6jApJgoYZQ)
+- [Machine Learning Glossary](https://developers.google.com/machine-learning/glossary)
+- [Convolutional Neural Networks - The Math of Intelligence](https://youtu.be/FTr3n7uBIuE)
