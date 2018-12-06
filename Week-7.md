@@ -1,17 +1,37 @@
-# Add your name/link to your final proposal below
+# Notes
+Final assignment presentations are on **Tuesday, December 11th, at 6:30 - 9:00**. Everyone will have 8 mins(+1 min for transition) to present their project and get some feedbacks from the guests. I suggest presenting in 4-5 minutes to leave time for questions and comments. Here are something that you might want to talk about during the presentation:
+- Your name and background
+- Your idea, a breif description about your final project
+- Demo your project
+- Did you have any technical difficulties?
+- Your questions
+
+Please document your final assignment on your blog or github pages, and add your link below. This is due Friday, December 14.
+Here are some guidelines for documenting your project.
+- Title
+- Brief description
+- Project demo link
+- Visual Documentation: sketch running online, images, video, etc.
+- References: links to related projects, code samples, etc.
+- Source code (please cite your sources in the code comments)
+
+# Presentation Schedules
+Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 - Your name, [Project name](Project Link), Project Description
-- Roland
-- Dongphil
-- Shreiya
-- Joohyun
-- Jillian
-- Kemi
-- Amena
-- Amitabh
-- Azalea
-- Camille
-- Chelsea
-- Chian
-- Ivy
-- Tong
-- Anna
+- 6:30 Welcome!
+- 6:35 Roland
+- 6:44 Dongphil, Youjin
+- 6:53 Shreiya
+- 7:02 Joohyun
+- 7:11 Jillian
+- 7:20 Kemi
+- 7:29 Amena
+### BREAK 7:38
+- 7:48 Amitabh
+- 7:57 Azalea
+- 8:06 Camille
+- 8:15 Chelsea
+- 8:24 Chian
+- 8:33 Ivy
+- 8:42 Tong
+- 8:51 Anna
