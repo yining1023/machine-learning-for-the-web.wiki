@@ -40,6 +40,9 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Style Transfer mirror installation
 - Pix2pix drawing app
 - Training a KNN Classifier to turn on/off a Philips hue lamp.
+- Speech command app using p5 speech. See code and demo in week 6.
+- Doodle Classifier. See code and demo in week 6.
+- SketchRNN drawing app. See code and demo in week 6.
 
 ## Inspirations:
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
