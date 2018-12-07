@@ -28,10 +28,10 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:29 Amena
 ### BREAK 7:38
 - 7:48 Amitabh
-- 7:57 Azalea
+- 7:57 Anna
 - 8:06 Camille
 - 8:15 Chelsea
 - 8:24 Chian
 - 8:33 Ivy
 - 8:42 Tong
-- 8:51 Anna
+- 8:51 Azalea
