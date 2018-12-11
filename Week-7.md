@@ -28,7 +28,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:29 Amena
 ### BREAK 7:38
 - 7:48 Amitabh
-- 7:57 Anna, [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales), Fairy Tales generated using RNNs.
+- 7:57 Anna, [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales)
 - 8:06 Camille
 - 8:15 Chelsea
 - 8:24 Chian
