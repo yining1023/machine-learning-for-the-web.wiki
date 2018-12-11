@@ -34,4 +34,4 @@ Please add your name/link to your final project below. This is a random order, f
 - 8:24 Chian
 - 8:33 Ivy
 - 8:42 Tong
-- 8:51 Azalea
+- 8:51 Azalea - [Collaborative drawing powered by machine learning](https://af3412-2.itp.io:8000/webrtc.html)
