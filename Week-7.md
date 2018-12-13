@@ -22,7 +22,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:35 Roland
 - 6:44 Dongphil, Youjin
 - 6:53 Shreiya
-- 7:02 Joohyun
+- 7:02 Joohyun, [COSMIC FOREST](https://cosmicforest.parkjoohyun.com/)
 - 7:11 Jillian
 - 7:20 Kemi
 - 7:29 Amena
