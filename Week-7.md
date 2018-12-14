@@ -29,7 +29,7 @@ Please add your name/link to your final project below. This is a random order, f
 ### BREAK 7:38
 - 7:48 Amitabh
 - 7:57 Anna, [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales)
-- 8:06 Camille
+- 8:06 Camille, [Posenet for Posture](https://github.com/camilleweins/machine-learning-blog/blob/master/final-project/final.md)
 - 8:15 Chelsea
 - 8:24 Chian
 - 8:33 Ivy
