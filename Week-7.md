@@ -23,7 +23,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:44 Dongphil, Youjin
 - 6:53 Shreiya
 - 7:02 Joohyun, [COSMIC FOREST](https://cosmicforest.parkjoohyun.com/)
-- 7:11 Jillian
+- 7:11 Jillian, [Anime Filter](http://blog.jzhong.today/mlforweb/Final-Anime-Filter/)
 - 7:20 Kemi
 - 7:29 Amena
 ### BREAK 7:38
