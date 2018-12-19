@@ -30,7 +30,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:48 Amitabh
 - 7:57 Anna, [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales)
 - 8:06 Camille, [Posenet for Posture](https://github.com/camilleweins/machine-learning-blog/blob/master/final-project/final.md)
-- 8:15 Chelsea
+- 8:15 Chelsea [stop shopping for the love of god](https://github.com/ChelseaChenC/MLFTW/tree/master/Final%20StopShopping) [VideoDemo](https://www.youtube.com/watch?v=uQ82sgPlBhY)
 - 8:24 Chian
 - 8:33 Ivy
 - 8:42 Tong
