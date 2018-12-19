@@ -19,7 +19,7 @@ Here are some guidelines for documenting your project.
 Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 - Your name, [Project name](Project Link), Project Description
 - 6:30 Welcome!
-- 6:35 Roland
+- 6:35 Roland, [Base64 Meditations](https://ouiouioui.space/process/2018/12/14/live-web-machine-learning-for-the-web-peer-to-peer-meditations), [github](https://github.com/rollasoul/binary_garden)
 - 6:44 Dongphil, Youjin
 - 6:53 Shreiya
 - 7:02 Joohyun, [COSMIC FOREST](https://cosmicforest.parkjoohyun.com/)
