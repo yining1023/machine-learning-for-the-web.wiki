@@ -70,7 +70,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Jillian, [meme style transfer](http://blog.jzhong.today/mlforweb/Ideas-for-Final/)
 - Kemi
 - Amena
-- Amitabh
+- Amitabh [Electronic Schematic Recogniser](https://github.com/tinkrmind/electrical-schematic-recognizer)
 - Azalea [Final project proposal](https://docs.google.com/presentation/d/1h_Ty1zTY3chL9wMlFuFDHqpbZmQu8DEPsoUoKkdJuCY/edit?usp=sharing)
 - Camille, [Sashiko Pattern generator for organic forms](https://github.com/camilleweins/machine-learning-blog/blob/master/project-proposal/proposal.md)
 - Chelsea
