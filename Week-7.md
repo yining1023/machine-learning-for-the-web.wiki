@@ -27,7 +27,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:20 Kemi, [Nose Keyboard](http://itp.blog.afrikatoday.com/machine-learning-web-nose-keyboard)
 - 7:29 Amena
 ### BREAK 7:38
-- 7:48 Amitabh
+- 7:48 Amitabh, [Electronic Schematic Recogniser](https://github.com/tinkrmind/electrical-schematic-recognizer)
 - 7:57 Anna, [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales)
 - 8:06 Camille, [Posenet for Posture](https://github.com/camilleweins/machine-learning-blog/blob/master/final-project/final.md)
 - 8:15 Chelsea [stop shopping for the love of god](https://github.com/ChelseaChenC/MLFTW/tree/master/Final%20StopShopping),  and here is a [VideoDemo](https://www.youtube.com/watch?v=uQ82sgPlBhY)
