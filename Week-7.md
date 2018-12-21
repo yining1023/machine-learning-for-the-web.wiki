@@ -20,7 +20,7 @@ Please add your name/link to your final project below. This is a random order, f
 - Your name, [Project name](Project Link), Project Description
 - 6:30 Welcome!
 - 6:35 Roland, [Base64 Meditations](https://ouiouioui.space/process/2018/12/14/live-web-machine-learning-for-the-web-peer-to-peer-meditations), [github](https://github.com/rollasoul/binary_garden)
-- 6:44 Dongphil, Youjin, [#HUMANSOFNOWHERE](https://medium.com/@dongphilyoo/how-to-train-pix2pix-model-and-generating-on-the-web-with-ml5-js-87d879fb4224)
+- 6:44 Dongphil, Youjin, [#HUMANSOFNOWHERE](https://dongphilyoo.github.io/humansofnowhere/index.html), [blog post](https://medium.com/@dongphilyoo/how-to-train-pix2pix-model-and-generating-on-the-web-with-ml5-js-87d879fb4224), [pix2pix ml5 demo]( https://dongphilyoo.github.io/pix2pix-ml5-demo/index.html)
 - 6:53 Shreiya
 - 7:02 Joohyun, [COSMIC FOREST](https://cosmicforest.parkjoohyun.com/)
 - 7:11 Jillian, [Anime Filter](http://blog.jzhong.today/mlforweb/Final-Anime-Filter/)
