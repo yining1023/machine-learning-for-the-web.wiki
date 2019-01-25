@@ -33,5 +33,5 @@ Please add your name/link to your final project below. This is a random order, f
 - 8:15 Chelsea [stop shopping for the love of god](https://github.com/ChelseaChenC/MLFTW/tree/master/Final%20StopShopping),  and here is a [VideoDemo](https://www.youtube.com/watch?v=uQ82sgPlBhY)
 - 8:24 Chian
 - 8:33 Ivy
-- 8:42 Tong
+- 8:42 Tong - [Into My Eyes](http://tongwumedia.com/blog/into-my-eye)
 - 8:51 Azalea - [Collaborative drawing experience powered by machine learning](https://af3412-2.itp.io:8000/webrtc.html), [documentation](https://leafava2.wixsite.com/portfolio/blog-1/ml-for-the-web-final)
