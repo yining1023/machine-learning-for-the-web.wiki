@@ -5,6 +5,7 @@
 
 # Resources:
 - [ml5 image classifier webcam](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone)
+- [All image classifier demos from week 1](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro#see-demos-live)
 - ml5.js [examples](https://github.com/ml5js/ml5-examples)
 - tf.js [examples](https://github.com/tensorflow/tfjs-examples)
 - [Core Concept of TensorFlow.js](https://js.tensorflow.org/tutorials/core-concepts.html)
