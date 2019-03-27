@@ -1,6 +1,6 @@
 # Homework:
 
-- Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video) from the coding session). Publish it on your blog / GitHub.
+- Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video) from the coding session. Publish it on your blog / GitHub. Add your homework link to the list below.
 - Or try any of the ml5js [examples](https://github.com/ml5js/ml5-examples) or tfjs [examples](https://github.com/tensorflow/tfjs-examples), make something based on any of these examples.
 
 # Resources:
