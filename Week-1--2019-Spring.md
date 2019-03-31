@@ -25,6 +25,14 @@
 - [Giorgio Cam](https://experiments.withgoogle.com/ai/giorgio-cam)
 - [Safty glasses on, shop machine running](https://youtu.be/3a825NJMLjk?t=131)
 
+# Some ideas
+You can -
+- change the sketch background, show an image/gif, play a song when MobileNet recognizes a certain object. 
+- use p5.speech library to say the results from the mobile
+- use Google translate to translate the results to another language
+- make an emoji webcam scavenger hunt game
+- connect p5 sketch to an Arduino board through serial communication, when MobileNet recognizes a certain object, light up a LED.
+
 # Questions?
 * add your question here
 
