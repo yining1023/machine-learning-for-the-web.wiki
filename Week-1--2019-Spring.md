@@ -1,15 +1,18 @@
 # Homework:
 
-- Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video) from the coding session. Publish it on your blog / GitHub. Add your homework link to the list below.
+- Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video)([demo](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_Video/)) from the coding session. Publish it on your blog / GitHub. Add your homework link to the list below.
 - Or try any of the ml5js [examples](https://github.com/ml5js/ml5-examples) or tfjs [examples](https://github.com/tensorflow/tfjs-examples), make something based on any of these examples.
 
+# Help:
+- [ml4w-homework: How to push code to a Github Repo and host sketch on Github](https://github.com/yining1023/ml4w-homework)
+- [Video: How to host p5 sketch on github pages](https://youtu.be/8HPYsDTk17A)
+
 # Resources:
-- [ml5 image classifier webcam](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone)
+- [ml5 image classifier webcam on p5 Web Editor](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone)
 - [All image classifier demos from week 1](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro#see-demos-live)
 - ml5.js [examples](https://github.com/ml5js/ml5-examples)
 - tf.js [examples](https://github.com/tensorflow/tfjs-examples)
 - [Core Concept of TensorFlow.js](https://js.tensorflow.org/tutorials/core-concepts.html)
-- [How to host p5 sketch on github pages](https://youtu.be/8HPYsDTk17A)
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
 - [A Beginner's Guide to Machine Learning with ml5.js](https://youtu.be/jmznx0Q1fP0), [introduction to tf.js 6.1 - 6.5](https://youtu.be/Qt3ZABW5lD0)
 
@@ -24,3 +27,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- This is an example, [Image Classifier on Webcam](https://yining1023.github.io/ml4w-homework/week1/), This is Image Classifier on Webcam... read more description [here](https://github.com/yining1023/ml4w-homework)
