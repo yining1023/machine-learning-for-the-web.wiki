@@ -8,7 +8,7 @@
 - [Video: How to host p5 sketch on github pages](https://youtu.be/8HPYsDTk17A)
 
 # Resources:
-- [ml5 image classifier webcam on p5 Web Editor](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone)
+- ml5 image classifier webcam on p5 Web Editor [Full screen example](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone), [examplel with code](https://editor.p5js.org/ml5/sketches/rJ-C5AQ5X)
 - [All image classifier demos from week 1](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro#see-demos-live)
 - ml5.js [examples](https://github.com/ml5js/ml5-examples)
 - tf.js [examples](https://github.com/tensorflow/tfjs-examples)
