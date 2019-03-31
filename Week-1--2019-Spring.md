@@ -10,6 +10,9 @@
 # Resources:
 - ml5 image classifier webcam on p5 Web Editor [Full screen example](https://editor.p5js.org/ml5/full/rJ-C5AQ5X) (also works on the mobile phone), [examplel with code](https://editor.p5js.org/ml5/sketches/rJ-C5AQ5X)
 - [All image classifier demos from week 1](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro#see-demos-live)
+  - [Image classifier with speech output using MobileNet and p5.speech](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_VideoSound/). See code [Here](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_VideoSound).
+  - [Image classifier with translated restults and speech output using MobileNet, Google Translate API and p5.speech](https://youtu.be/DmAZ42g7nRQ) (To run this example, you need to replace the google API key in the `sketch.js`). See code [here](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_VideoSoundTranslate)
+  - [Webcam Scavenger Hunt Game using MobileNet, p5.js, p5.speech](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_VideoScavengerHunt/). See code [here](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_VideoScavengerHunt).
 - ml5.js [examples](https://github.com/ml5js/ml5-examples)
 - tf.js [examples](https://github.com/tensorflow/tfjs-examples)
 - [Core Concept of TensorFlow.js](https://js.tensorflow.org/tutorials/core-concepts.html)
