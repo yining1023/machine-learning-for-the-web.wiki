@@ -12,10 +12,15 @@
   - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project  link below.
 
 # See demos live
-- [KNN Image Classifier](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_Video/)
+
+## See demos live
+- [KNN Image Classifier Video](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_Video/)
+- [KNN Image Classifier Video + Sound](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_VideoSound/)
+- [KNN Image Classifier Video + Square](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_VideoSquare/)
 - [Regression with feature extractor](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/FeatureExtractor_Image_Regression/)
 - [Posnet](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/PoseNet/)
 - [PoseNet with KNNClassification](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/PoseNet_KNNClassification)
+- [PoseNet Video + Music](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/PoseNet_VideoMusic)
 
 # Inspirations about KNN image classifier and PoseNet:
 - [Getting Alexa to Respond to Sign Language Using Your Webcam and TensorFlow.js](https://medium.com/tensorflow/getting-alexa-to-respond-to-sign-language-using-your-webcam-and-tensorflow-js-735ccc1e6d3f), [live demo](https://shekit.github.io/alexa-sign-language-translator/)
