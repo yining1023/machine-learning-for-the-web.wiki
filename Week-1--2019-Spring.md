@@ -40,3 +40,4 @@ You can -
 - Your name, [Project name](Project Link), Project Description
 - This is an example, [Image Classifier on Webcam](https://yining1023.github.io/ml4w-homework/week1/), This is Image Classifier on Webcam... read more description [here](https://github.com/yining1023/ml4w-homework)
 - Vince MingPu Shao, [Toxicity Detector](https://www.vinceshao.com/blog/m-l4-w-toxicity-detector-by-tensorflow/), This project is based on Toxicity classifier model by Tensorflow.js and bootstrapped with Create React App.
+- Khensu-Ra Love EL, [$5](https://khensura21.github.io/ML4Web-homework1/week1/), Horror Movie Sensation, "US" Inspired Webcam Image Classification.. Read More [Here]()
