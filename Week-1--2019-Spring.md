@@ -44,3 +44,4 @@ You can -
 - Eva Philips, [Routine Checklist](https://www.evaphilips.com/machine-learning-for-the-web/2019/3/29/week-1-bedtime-routine-image-classifier), Image Classifier bedtime routine checklist
 - Louise Lessel, [Image classifier with probablity check](https://louiselessel.github.io/ml4w-Homework/HW%20W1%20image%20classifier/), Adds only things that have a probability of over 0.5 to an array.
 - Dylan Dawkins, [Object -> Place](https://dylandawk.github.io/ml4w-homework/week1/), Suggests a place in the area based on the object identified in the webcam.
+- Suzanne Li, [Image classifier with probablity check](https://sl7211.github.io/ml4w-homework-1/week1/), Adds only things that have a probability of over 0.5 to an array.
