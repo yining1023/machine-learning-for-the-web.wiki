@@ -43,3 +43,4 @@ You can -
 - Khensu-Ra Love EL, [$5](https://khensura21.github.io/ML4Web-homework1/week1/), Horror Movie Sensation, "US" Inspired Webcam Image Classification.. Read More [Here](https://khensura21.github.io/ML4Web-homework1/)
 - Eva Philips, [Routine Checklist](https://www.evaphilips.com/machine-learning-for-the-web/2019/3/29/week-1-bedtime-routine-image-classifier), Image Classifier bedtime routine checklist
 - Louise Lessel, [Image classifier with probablity check](https://louiselessel.github.io/ml4w-Homework/HW%20W1%20image%20classifier/), Adds only things that have a probability of over 0.5 to an array.
+- Dylan Dawkins, [Object -> Place](https://dylandawk.github.io/ml4w-homework/week1/), Suggests a place in the area based on the object identified in the webcam.
