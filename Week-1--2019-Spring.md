@@ -47,3 +47,4 @@ You can -
 - Suzanne Li, [Image classifier with words](https://sl7211.github.io/ml4w-homework-1/week1/), Shows words with image classifier. [P5 sketch](https://editor.p5js.org/sl7211/full/Ji60q5k2k)
 - Daniel Castaño, [Give me a Background](https://trafalmejo.github.io/machine-learning-for-the-web//week1-intro/imageClassification-ml5/Homework/index.html), Change the background image depending on what the camera is reading.
 - August Luhrs [Simple Water Bottle Sketch](https://deadaugust.github.io/ml4web/week1/), If detects a "water bottle", draws blue ellipses to the screen.
+- Sachiko [Simple customization on the appearance](https://editor.p5js.org/Sachiko-Nakajima/sketches/XpXTyY9Ef), just let the title / results appear more clearly, with a little play on the video
