@@ -41,3 +41,4 @@ You can -
 - This is an example, [Image Classifier on Webcam](https://yining1023.github.io/ml4w-homework/week1/), This is Image Classifier on Webcam... read more description [here](https://github.com/yining1023/ml4w-homework)
 - Vince MingPu Shao, [Toxicity Detector](https://www.vinceshao.com/blog/m-l4-w-toxicity-detector-by-tensorflow/), This project is based on Toxicity classifier model by Tensorflow.js and bootstrapped with Create React App.
 - Khensu-Ra Love EL, [$5](https://khensura21.github.io/ML4Web-homework1/week1/), Horror Movie Sensation, "US" Inspired Webcam Image Classification.. Read More [Here](https://khensura21.github.io/ML4Web-homework1/)
+- Eva Philips, [Routine Checklist](https://www.evaphilips.com/machine-learning-for-the-web/2019/3/29/week-1-bedtime-routine-image-classifier), Image Classifier bedtime routine checklist
