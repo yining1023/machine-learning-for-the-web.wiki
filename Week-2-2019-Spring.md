@@ -12,8 +12,6 @@
   - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project  link below.
 
 # See demos live
-
-## See demos live
 - [KNN Image Classifier Video](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_Video/)
 - [KNN Image Classifier Video + Sound](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_VideoSound/)
 - [KNN Image Classifier Video + Square](https://yining1023.github.io/machine-learning-for-the-web/week2-ImageClassifier-KNN-Posenet/KNNClassification_VideoSquare/)
