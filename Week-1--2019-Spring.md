@@ -49,4 +49,4 @@ You can -
 - Daniel Castaño, [Give me a Background](https://trafalmejo.github.io/machine-learning-for-the-web//week1-intro/imageClassification-ml5/Homework/index.html), Change the background image depending on what the camera is reading.
 - August Luhrs [Simple Water Bottle Sketch](https://deadaugust.github.io/ml4web/week1/), If detects a "water bottle", draws blue ellipses to the screen.
 - Sachiko [Simple customization on the appearance](https://editor.p5js.org/Sachiko-Nakajima/sketches/XpXTyY9Ef), just let the title / results appear more clearly, with a little play on the video
-- Yves [Makeup Webcam](https://editor.p5js.org/msyves/sketches/Wa18NJjnS), Apply different lipstick colors each time you press any keys on your keyboard
+- Yves, [Makeup Webcam](https://editor.p5js.org/msyves/sketches/Wa18NJjnS), Apply different lipstick colors each time you press any keys on your keyboard
