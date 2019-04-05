@@ -51,3 +51,4 @@ You can -
 - Sachiko [Simple customization on the appearance](https://editor.p5js.org/Sachiko-Nakajima/sketches/XpXTyY9Ef), just let the title / results appear more clearly, with a little play on the video
 - Yves, [Makeup Webcam](https://editor.p5js.org/msyves/sketches/Wa18NJjnS), Apply different lipstick colors each time you press any keys on your keyboard
 - Fenfen, [Image Classifier on Webcam](https://fenfenc.github.io/ml4w-homework1/week1/),Change the bar color and display a winking GIF when it recognizes wooden spoon.
+- Anna Oh, [OrangeHater](http://localhost:8000/ImageClassification_VideoScavengerHunt/), if it detects Oranges, it will be mad.
