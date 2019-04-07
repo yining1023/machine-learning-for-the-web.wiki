@@ -33,7 +33,7 @@
 - [Make music with Posenet from ml4a](https://ml4a.github.io/demos/tfjs/posenet-music.html)
 
 # Resource:
-- [KNN image classifier in ml5.js](https://github.com/ml5js/ml5-examples/tree/master/p5js/PoseNet)
+- [KNN image classifier in ml5.js](https://github.com/ml5js/ml5-examples/tree/master/p5js/KNNClassification)
 - [PoseNet in ml5.js](https://github.com/ml5js/ml5-examples/tree/master/p5js/PoseNet)
 - [Brick breaker game in p5.js](https://youtu.be/5kEPixL8JoU)
 - [Snack game in p5.js](https://youtu.be/OMoVcohRgZA)
