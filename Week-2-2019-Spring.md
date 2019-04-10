@@ -48,3 +48,4 @@
 - Alice Sun, [Snake Game](https://alicehgsun.github.io/MLW19/week2/), takes video input to control the snake, with [KNN Classification](https://github.com/ml5js/ml5-examples/tree/master/p5js/KNNClassification/KNNClassification_Video)
 - Xinyue Li [Face Filters Based on Gestures](https://github.com/poyloust/ML4W-Homework/tree/xy/week2), face filters would apply when users make certain gestures.
 - Fenfen Chen [PoseNet Drawing](https://fenfenc.github.io/ml4w-homework2/week2/), Draw with poseNet to keep your nose from touching the yellow area.😉
+- August Luhrs, [KeNNosis](https://github.com/DeadAugust/ml4web/tree/master/week2), As God, try and keep your population alive and thriving with your indirect use of webcam-KNNClassified divine actions; as a force of evil, try and corrupt/kill everyone alive (requires multiple clients).
