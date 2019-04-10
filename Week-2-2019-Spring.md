@@ -44,3 +44,4 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Eva Philips, [Writing with Sign Language](https://www.evaphilips.com/machine-learning-for-the-web/2019/4/5/week-2-writing-with-sign-language), With this program you can train and type using sign language.
+- Vince MingPu Shao. [Posenet blog post](https://www.vinceshao.com/blog/m-l4-w-posenet-by-tensorflow/) and [play with it here](https://vince19972.github.io/itp_machine-learning-for-web/w2_posenet/build/). An easy exploration with postnet model by scaling up the dots on detection key points.
