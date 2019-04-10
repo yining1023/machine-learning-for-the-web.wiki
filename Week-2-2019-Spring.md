@@ -51,3 +51,4 @@
 - August Luhrs, [KeNNosis](https://github.com/DeadAugust/ml4web/tree/master/week2), As God, try and keep your population alive and thriving with your indirect use of webcam-KNNClassified divine actions; as a force of evil, try and corrupt/kill everyone alive (requires multiple clients).
 - Sachiko Nakajima, [Nose Player](https://editor.p5js.org/Sachiko-Nakajima/sketches/RSn7WhEzZ), I put 5 musical sounds which can be played by your NOSE!!! 
 - Yves, [PUT YOUR HANDS UP!!](https://editor.p5js.org/msyves/sketches/D3PF67Hib), Get the party started by putting both of your hands in the air 🙌 
+- Dylan, [Posenet Censored](https://dylandawk.github.io/ml4w-homework/week2a/), Censors your eyes?
