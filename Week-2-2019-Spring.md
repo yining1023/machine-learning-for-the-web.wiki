@@ -47,3 +47,4 @@
 - Vince MingPu Shao. [Posenet blog post](https://www.vinceshao.com/blog/m-l4-w-posenet-by-tensorflow/) and [play with it here](https://vince19972.github.io/itp_machine-learning-for-web/w2_posenet/build/). An easy exploration with postnet model by scaling up the dots on detection key points.
 - Alice Sun, [Snake Game](https://alicehgsun.github.io/MLW19/week2/), takes video input to control the snake, with [KNN Classification](https://github.com/ml5js/ml5-examples/tree/master/p5js/KNNClassification/KNNClassification_Video)
 - Xinyue Li [Face Filters Based on Gestures](https://github.com/poyloust/ML4W-Homework/tree/xy/week2), face filters would apply when users make certain gestures.
+- Fenfen Chen [PoseNet Drawing](https://fenfenc.github.io/ml4w-homework2/week2/), Draw with poseNet to keep your nose from touching the yellow area.😉
