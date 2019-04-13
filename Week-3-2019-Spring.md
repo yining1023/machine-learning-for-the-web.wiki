@@ -6,6 +6,9 @@
   - Use Teachable Machine Prototype to train an image/speech classifier, write down your idea, project description, your process of training the classifier, and thoughts on your blog.
   - Document your project with screenshots or videos. Add your blog link below.
 
+## Help
+- [Teachble Machine Example](https://github.com/yining1023/teachable-machine-example): Check out examples of building an image/webcam/audio example. (The repo is private, plz send me an email if you didn't get an invite to the repo)
+
 ## Resource:
 - [Tensorflow Playground](https://playground.tensorflow.org)
 - [Machine Learning Glossary](https://developers.google.com/machine-learning/glossary)
