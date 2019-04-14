@@ -19,4 +19,4 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Eva Philips, [Mood Agent](https://www.evaphilips.com/machine-learning-for-the-web/2019/4/13/week-3-mood-agent), Keep the ball afloat by saying the word "Happy"
--Xinyue Li,[RGB Composition] (http://lxy.hosting.nyu.edu/machine-learning-for-the-web/rgb-composition-with-teachable-machine/), show the RGB composition of the image/video input and turn it into abstract art.
+- Xinyue Li,[RGB Composition] (http://lxy.hosting.nyu.edu/machine-learning-for-the-web/rgb-composition-with-teachable-machine/), show the RGB composition of the image/video input and turn it into abstract art.
