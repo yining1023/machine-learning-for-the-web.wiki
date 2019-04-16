@@ -20,3 +20,4 @@
 - Your name, [Project name](Project Link), Project Description
 - Eva Philips, [Mood Agent](https://www.evaphilips.com/machine-learning-for-the-web/2019/4/13/week-3-mood-agent), Keep the ball afloat by saying the word "Happy"
 - Xinyue Li,[RGB Composition] (http://lxy.hosting.nyu.edu/machine-learning-for-the-web/rgb-composition-with-teachable-machine/), show the RGB composition of the image/video input and turn it into abstract art.
+- Caleb Savage, [Screen Locker] (http://calebsavage.github.io/ml4w-week3/) Obscure the web page when the camera can't recognize my face.
