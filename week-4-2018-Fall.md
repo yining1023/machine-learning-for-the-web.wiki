@@ -7,7 +7,7 @@
   - Do an experiment on your final assignment proposal idea. e.g.
     - idea: Use KNN Image classifier to make a pong game; experiment: make a demo that users can use the webcam to control the movement of a rectangle.
     - idea: Use pix2pix model to transfer a sketch to a colorful portrait; experiment: Collect 100+ sketch to portrait images to be your training datasets
-  - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link [here](https://github.com/yining1023/machine-learning-for-the-web/wiki/week-5#add-your-name--link-to-your-assignment-below).
+  - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link [here](https://github.com/yining1023/machine-learning-for-the-web/wiki/week-5-2018-Fall).
 
 
 # See demos live
