@@ -6,3 +6,6 @@
 
 # Videos and Talks
 - Tony Chu, Design in a world where machines are learning, https://vimeo.com/244516272
+
+# ML x Passwords:
+- Passwords.ai, https://passwords.ai/
