@@ -22,3 +22,4 @@
 - Xinyue Li,[RGB Composition] (http://lxy.hosting.nyu.edu/machine-learning-for-the-web/rgb-composition-with-teachable-machine/), show the RGB composition of the image/video input and turn it into abstract art.
 - Caleb Savage, [Screen Locker] (https://calebsavage.github.io/ml4w-week3/) Obscure the web page when the camera can't recognize my face.
 - Dylan, [Duet Machine](https://dylandawkinsblog.wordpress.com/2019/04/17/duet-machine/), Tired of singing duets alone? Try this machine!
+- Daniel [mutter Shazam](https://github.com/trafalmejo/teachable-machine-example), because Shazam is just not enough
