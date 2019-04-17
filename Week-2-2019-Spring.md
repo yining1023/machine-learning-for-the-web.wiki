@@ -52,3 +52,4 @@
 - Sachiko Nakajima, [Nose Player](https://editor.p5js.org/Sachiko-Nakajima/sketches/RSn7WhEzZ), I put 5 musical sounds which can be played by your NOSE!!! 
 - Yves, [PUT YOUR HANDS UP!!](https://editor.p5js.org/msyves/sketches/D3PF67Hib), Get the party started by putting both of your hands in the air 🙌 
 - Dylan, [Posenet Censored](https://dylandawk.github.io/ml4w-homework/week2a/), Censors your eyes?
+- Louise, [Sit up straight!](https://louiselessel.github.io/ml4w-Homework/HW%20W2%20KNNClassification_posture/), Tells you to sit up straight when you are at the computer!
