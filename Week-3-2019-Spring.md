@@ -23,4 +23,4 @@
 - Caleb Savage, [Screen Locker] (https://calebsavage.github.io/ml4w-week3/) Obscure the web page when the camera can't recognize my face.
 - Dylan, [Duet Machine](https://dylandawkinsblog.wordpress.com/2019/04/17/duet-machine/), Tired of singing duets alone? Try this machine!
 - Daniel [mutter Shazam](https://github.com/trafalmejo/teachable-machine-example), because Shazam is just not enough
--Fenfen Chen [Audio Classifier](https://wp.nyu.edu/fenfenrita/category/2019-spring/machine-learning-for-the-web/), recognize “Dance” and “Run” according to my load model, but I originally hoped that the recognition could also trigger the corresponding GIF file to play and pause.
+- Fenfen Chen [Audio Classifier](https://wp.nyu.edu/fenfenrita/category/2019-spring/machine-learning-for-the-web/), recognize “Dance” and “Run” according to my load model, but I originally hoped that the recognition could also trigger the corresponding GIF file to play and pause.
