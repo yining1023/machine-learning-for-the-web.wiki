@@ -24,3 +24,4 @@
 - Dylan, [Duet Machine](https://dylandawkinsblog.wordpress.com/2019/04/17/duet-machine/), Tired of singing duets alone? Try this machine!
 - Daniel [mutter Shazam](https://github.com/trafalmejo/teachable-machine-example), because Shazam is just not enough
 - Fenfen Chen [Audio Classifier](https://wp.nyu.edu/fenfenrita/category/2019-spring/machine-learning-for-the-web/), recognize “Dance” and “Run” according to my load model, but I originally hoped that the recognition could also trigger the corresponding GIF file to play and pause.
+- Yves, [Color Detector](https://wordpress.com/post/sugarskin.xyz/395), A webcam that detects the color of objects and show you a list of other objects that may potentially have the same color.
