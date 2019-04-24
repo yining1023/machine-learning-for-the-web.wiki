@@ -4,7 +4,8 @@
   - [Training Style Transfer and LSTM models with Spell](https://youtu.be/ggBOAPtFjYU)
 
 - Coding:
-  - Train your own style transfer model and run the model in the browser with ml5.js
+  - Work on your final project, add you experiment link or blog below.
+  - Or Train your own style transfer model and run the model in the browser with ml5.js
   - Or use Runway's Adaptive-Style-Transfer, Arbitrary-Image-Stylization model to send images to your p5 sketch
   - Or train any other models ([LSTM](https://github.com/ml5js/training-lstm), [Word2Vec](https://github.com/ml5js/training-word2vec)), run the model in the browser.
   - Publish your project on github or your own blog, or record a video and put it on your blog. Add your project  link below.
