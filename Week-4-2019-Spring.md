@@ -79,3 +79,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 # Add your name/link to your final proposal below
 - Your name, [Project name](blog Link), Project Description
 - Eva Philips, [Outfit Picker](https://www.evaphilips.com/machine-learning-for-the-web/2019/4/22/week-4-final-project-proposal), Final Project Proposal
+- Fenfen Chen, [Be the Conductor of Animal Orchestra](https://wp.nyu.edu/fenfenrita/2019/04/24/week-4-final-project-proposal/), Final Proposal
