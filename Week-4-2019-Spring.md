@@ -83,3 +83,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Suzanne Li, [SmileBot](https://medium.com/@sl7211/funnybot-b16f6bd8c080), Final Proposal
 - Daniel Castano, [Draw Your Own Interfaces](https://danielcastano.xyz/blog/2019/4/24/draw-your-own-interfaces), Final Proposal
 - August Luhrs, [ML4Games in the Browser](https://augustluhrs.art/itp/blog/ml4web/finalproposal), FPP
+- Sachiko Nakajima, [Body Music Player](http://sachikon.hosting.nyu.edu/itp/machine-learning/final-assignment-proposal/), Final Proposal 
