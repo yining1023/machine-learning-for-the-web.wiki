@@ -82,3 +82,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Fenfen Chen, [Be the Conductor of Animal Orchestra](https://wp.nyu.edu/fenfenrita/2019/04/24/week-4-final-project-proposal/), Final Proposal
 - Suzanne Li, [SmileBot](https://medium.com/@sl7211/funnybot-b16f6bd8c080), Final Proposal
 - Daniel Castano, [Draw Your Own Interfaces](https://danielcastano.xyz/blog/2019/4/24/draw-your-own-interfaces), Final Proposal
+- August Luhrs, [ML4Games in the Browser](https://augustluhrs.art/itp/blog/ml4web/finalproposal), FPP
