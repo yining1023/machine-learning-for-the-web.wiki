@@ -84,3 +84,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Daniel Castano, [Draw Your Own Interfaces](https://danielcastano.xyz/blog/2019/4/24/draw-your-own-interfaces), Final Proposal
 - August Luhrs, [ML4Games in the Browser](https://augustluhrs.art/itp/blog/ml4web/finalproposal), FPP
 - Sachiko Nakajima, [Body Music Player](http://sachikon.hosting.nyu.edu/itp/machine-learning/final-assignment-proposal/), Final Proposal 
+- Caleb Savage, [See It Buy It](https://github.com/calebsavage/machine-learning-for-web/blob/master/final_project_proposal.md)
