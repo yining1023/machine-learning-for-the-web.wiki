@@ -26,3 +26,4 @@
 - Fenfen Chen [Audio Classifier](https://wp.nyu.edu/fenfenrita/category/2019-spring/machine-learning-for-the-web/), recognize “Dance” and “Run” according to my load model, but I originally hoped that the recognition could also trigger the corresponding GIF file to play and pause.
 - Yves, [Color Detector](https://sugarskin.xyz/2019/04/17/machine-learning-assignment-3/), A webcam that detects the color of objects and show you a list of other objects that may potentially have the same color.
 - August, [Left Right CYOA](https://augustluhrs.art/itp/blog/ml4web/cyoatm), Simple prototype for a webcam controller for a Choose Your Own Adventure Game in the Browser
+- Khensu-Ra, [Macros Detector](https://github.com/Khensura21/ml4w-hw/tree/master/week3), Low-Fidelity prototype of a web app that shows macronutrients of certain, pre-trained food objects/classes.
