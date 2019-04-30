@@ -43,4 +43,4 @@
 * add your question here
 
 # Add your name / link to your assignment below
-- Your name, [Project name](Project Link), Project Description
+- August, [Meow Wolf Style Transfer Webcam](https://augustluhrs.art/itp/blog/ml4web/meowwolf), Fast Style Transfer webcam trained on an image from Meow Wolf
