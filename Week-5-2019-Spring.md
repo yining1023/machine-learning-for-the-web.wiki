@@ -44,4 +44,4 @@
 
 # Add your name / link to your assignment below
 - August, [Meow Wolf Style Transfer Webcam](https://augustluhrs.art/itp/blog/ml4web/meowwolf), Fast Style Transfer webcam trained on an image from Meow Wolf
--Suzanne, [Balloon Style Transfer Webcam](https://medium.com/@sl7211/balloon-style-transfer-9b5d54ba2a20), Style Transfer 
+- Suzanne, [Balloon Style Transfer Webcam](https://medium.com/@sl7211/balloon-style-transfer-9b5d54ba2a20), Style Transfer 
