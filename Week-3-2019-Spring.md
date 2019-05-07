@@ -29,3 +29,4 @@
 - Khensu-Ra, [Macros Detector](https://github.com/Khensura21/ml4w-hw/tree/master/week3), Low-Fidelity prototype of a web app that shows macronutrients of certain, pre-trained food objects/classes.
 - Alice Sun, [Interactive Text](https://github.com/alicehgsun/MLW19/tree/master/week3)/[Doc](https://github.com/alicehgsun/MLW19/blob/master/README.md), Interactive simulation text example with image classification
 - Sachiko Nakajima, [simple review of audio classifier](http://sachikon.hosting.nyu.edu/itp/machine-learning/3-1/)[review of imgae classifier](http://sachikon.hosting.nyu.edu/itp/machine-learning/4-1/), Some reviews of how the machine classifier works or not
+- Louise Lessel [Slouching? A test of two algorithms](http://itp.louiselessel.com/2019/05/are-you-slouching/)
