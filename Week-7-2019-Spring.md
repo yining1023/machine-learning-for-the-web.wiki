@@ -33,7 +33,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:57 Arnab
 - 8:06 Louise [interactive generative cityscape](http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
 - 8:15 Vince - [Teachable Snake](https://teachable-snake.netlify.com/)
-- 8:24 Sachiko
+- 8:24 Sachiko [Music played by your motion](http://sachikon.hosting.nyu.edu/itp/machine-learning/final1/) 
 - 8:33 Suzanne
 - 8:42 Yves
 - 8:51 Xinyue
