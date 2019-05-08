@@ -19,7 +19,7 @@ Here are some guidelines for documenting your project.
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - Your name, [Project name](Project Link), Project Description
 - 6:30 Welcome!
-- 6:32 Arnab
+- 6:32 Khensu-Ra [Inevitable](https://github.com/Khensura21/ml4w-hw/tree/master/final)
 - 6:41 Caleb
 - 6:50 Daniel
 - 6:59 Dylan - [Move the Little Dude](https://dylandawkinsblog.wordpress.com/2019/05/08/machine-learning-for-web-final/), Use hand gestures to move a character.
@@ -30,7 +30,7 @@ Please add your name/link to your final project below. This is random order, fee
 
 - 7:39 Alice
 - 7:48 August
-- 8:57 Khensu-Ra
+- 8:57 Arnab
 - 8:06 Louise [interactive generative cityscape](http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
 - 8:15 Vince - [Teachable Snake](https://teachable-snake.netlify.com/)
 - 8:24 Sachiko
