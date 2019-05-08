@@ -32,7 +32,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:48 August
 - 8:57 Khensu-Ra
 - 8:06 Louise [interactive generative cityscape](http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
-- 8:15 Vince - [Teachable Snake](https://github.com/vince19972/TeachableSnake)
+- 8:15 Vince - [Teachable Snake](https://teachable-snake.netlify.com/)
 - 8:24 Sachiko
 - 8:33 Suzanne
 - 8:42 Yves
