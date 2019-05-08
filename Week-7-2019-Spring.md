@@ -29,7 +29,7 @@ Please add your name/link to your final project below. This is random order, fee
 ### BREAK 7:26
 
 - 7:39 Alice - [presentation](https://www.alicehgsun.com/consistent-doodles-presentation), [github](https://github.com/alicehgsun/MLW19/tree/master/final)
-- 7:48 August
+- 7:48 August [Alpha Zero tf.js playing p5 games](https://augustluhrs.art/itp/blog/ml4web/agz-ttt-p5)
 - 8:57 Arnab
 - 8:06 Louise [interactive generative cityscape](http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
 - 8:15 Vince - [Teachable Snake](https://teachable-snake.netlify.com/)
