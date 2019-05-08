@@ -19,15 +19,14 @@ Here are some guidelines for documenting your project.
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - Your name, [Project name](Project Link), Project Description
 - 6:30 Welcome!
-- 6:32 Anna
-- 6:41 Arnab
-- 6:50 Caleb
-- 6:59 Daniel
-- 7:08 Dylan
-- 7:17 Eva - [link](https://www.evaphilips.com/machine-learning-for-the-web/2019/5/8/week-6-7-final-project)
-- 7:26 Fenfen
+- 6:32 Arnab
+- 6:41 Caleb
+- 6:50 Daniel
+- 6:59 Dylan
+- 7:08 Eva - [link](https://www.evaphilips.com/machine-learning-for-the-web/2019/5/8/week-6-7-final-project)
+- 7:17 Fenfen
 
-### BREAK 7:35
+### BREAK 7:26
 
 - 7:39 Alice
 - 7:48 August
