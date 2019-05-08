@@ -32,7 +32,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:39 Alice
 - 7:48 August
 - 8:57 Khensu-Ra
-- 8:06 Louise
+- 8:06 Louise [interactive generative cityscape] (http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
 - 8:15 Vince
 - 8:24 Sachiko
 - 8:33 Suzanne
