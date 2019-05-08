@@ -21,7 +21,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:30 Welcome!
 - 6:32 Khensu-Ra [Inevitable](https://github.com/Khensura21/ml4w-hw/tree/master/final)
 - 6:41 Caleb
-- 6:50 Daniel
+- 6:50 Daniel - [Create your GUI with OSCAR](https://docs.google.com/presentation/d/1JTMhAxybXksrZHRMRJnUGdRB3KBwzd7ZJ21MVGX2mRo/edit?usp=sharing)
 - 6:59 Dylan - [Move the Little Dude](https://dylandawkinsblog.wordpress.com/2019/05/08/machine-learning-for-web-final/), Use hand gestures to move a character.
 - 7:08 Eva - [link](https://www.evaphilips.com/machine-learning-for-the-web/2019/5/8/week-6-7-final-project)
 - 7:17 Fenfen - [Conductor of the animal orchestra](https://editor.p5js.org/fenfenrita/present/gZniC1k4b)
