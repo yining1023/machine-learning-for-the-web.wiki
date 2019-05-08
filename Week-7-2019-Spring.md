@@ -24,7 +24,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:50 Caleb
 - 6:59 Daniel
 - 7:08 Dylan
-- 7:17 Eva
+- 7:17 Eva - [link](https://www.evaphilips.com/machine-learning-for-the-web/2019/5/8/week-6-7-final-project)
 - 7:26 Fenfen
 
 ### BREAK 7:35
