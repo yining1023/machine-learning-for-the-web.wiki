@@ -36,4 +36,4 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:24 Sachiko [Music played by your motion](http://sachikon.hosting.nyu.edu/itp/machine-learning/final1/) 
 - 8:33 Suzanne
 - 8:42 Yves - [Style Transfer with Webcam](http://sugarskin.xyz/2019/05/08/machine-learning-style-transfer/)
-- 8:51 Xinyue
+- 8:51 Xinyue [Into the Masterpieces](https://poyloust.github.io/IntoTheMasterpieces/)
