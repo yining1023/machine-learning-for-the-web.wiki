@@ -53,4 +53,4 @@
 - Yves, [PUT YOUR HANDS UP!!](https://editor.p5js.org/msyves/sketches/D3PF67Hib), Get the party started by putting both of your hands in the air 🙌 
 - Dylan, [Posenet Censored](https://dylandawk.github.io/ml4w-homework/week2a/), Censors your eyes?
 - Louise, [Sit up straight!](https://louiselessel.github.io/ml4w-Homework/HW%20W2%20KNNClassification_posture/), Tells you to sit up straight when you are at the computer!
--Suzanne [Signal:Noise] (https://medium.com/@sl7211/posenet-45bc0ee6074d)
+- Suzanne [Signal:Noise] (https://medium.com/@sl7211/posenet-45bc0ee6074d)
