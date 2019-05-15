@@ -32,7 +32,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:48 August [blog post](https://augustluhrs.art/itp/blog/ml4web/agz-ttt-p5) [Alpha Zero tf.js playing p5 games](https://deadaugust.github.io/ml4web/p5Games_RL/AGZ_TTT_p5/)
 - 8:57 Arnab
 - 8:06 Louise [interactive generative cityscape](http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
-- 8:15 Vince - [Vince MingPu Shao](https://www.vinceshao.com/), [Teachable Snake](https://www.vinceshao.com/works/teachable-snake), Project short description, [Live demo](https://teachable-snake.netlify.com/)
+- 8:15 Vince - [Vince MingPu Shao](https://www.vinceshao.com/), [Teachable Snake](https://www.vinceshao.com/works/teachable-snake), Teachable Snake is a classic snake game controlled by webcam image, powered by Tensorflow.js and Teachable Machine by Google, using pre-trained neural network models., [Live demo](https://teachable-snake.netlify.com/)
 - 8:24 Sachiko [Music played by your motion](http://sachikon.hosting.nyu.edu/itp/machine-learning/final1/), [(final) AR MUSIC](http://sachikon.hosting.nyu.edu/itp/machine-learning/armusic/)
 - 8:33 Suzanne [Bathos of friends](https://drive.google.com/file/d/13t6qXxiJhvW7wBn4hHEhZ9Fap_OMUMCY/view?usp=sharing), Nonsensical Machine
 - 8:42 Yves - [Style Transfer with Webcam](http://sugarskin.xyz/2019/05/08/machine-learning-style-transfer/)
