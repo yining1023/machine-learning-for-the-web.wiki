@@ -17,7 +17,7 @@ Here are some guidelines for documenting your project.
 
 # Presentation Schedules
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
-- Your name, [Project name](Project Link), Project Description
+- [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:30 Welcome!
 - 6:32 Khensu-Ra [Inevitable](https://github.com/Khensura21/ml4w-hw/tree/master/final)
 - 6:41 Caleb - [Walmartvision](https://github.com/calebsavage/machine-learning-for-web/tree/master/walmartvision)
