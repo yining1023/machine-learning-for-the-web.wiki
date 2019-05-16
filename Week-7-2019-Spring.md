@@ -33,7 +33,9 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:57 Arnab
 - 8:06 Louise [interactive generative cityscape](http://itp.louiselessel.com/2019/05/ml4web-final-interactive-generative-cityscape/), Generating new buildings as the world flies by.
 - 8:15 Vince - [Vince MingPu Shao](https://www.vinceshao.com/), [Teachable Snake](https://www.vinceshao.com/works/teachable-snake), Teachable Snake is a classic snake game controlled by webcam image, powered by Tensorflow.js and Teachable Machine by Google, using pre-trained neural network models., [Live demo](https://teachable-snake.netlify.com/)
-- 8:24 Sachiko [Music played by your motion](http://sachikon.hosting.nyu.edu/itp/machine-learning/final1/), [(final) AR MUSIC](http://sachikon.hosting.nyu.edu/itp/machine-learning/armusic/)
+- 8:24 Sachiko [OLD VERAION(Music played by your motion)](http://sachikon.hosting.nyu.edu/itp/machine-learning/final1/)[(final) AR MUSIC conductor](http://sachikon.hosting.nyu.edu/itp/machine-learning/armusic/) 
 - 8:33 Suzanne [Bathos of friends](https://drive.google.com/file/d/13t6qXxiJhvW7wBn4hHEhZ9Fap_OMUMCY/view?usp=sharing), Nonsensical Machine
 - 8:42 Yves - [Style Transfer with Webcam](http://sugarskin.xyz/2019/05/08/machine-learning-style-transfer/)
 - 8:51 Xinyue [Into the Masterpieces](https://poyloust.github.io/IntoTheMasterpieces/)
+
+[Sachiko Nakajima](https://www.facebook.com/sachiko.nakajima.376), [AR MUSIC conductor](http://sachikon.hosting.nyu.edu/itp/machine-learning/armusic/), AR Music created by touching the AR (sometimes hidden) musical instruments in this world... using POSENET, [VIDEO](https://vimeo.com/336367316), [CODE](https://editor.p5js.org/Sachiko-Nakajima/sketches/sS0qSMILe)
