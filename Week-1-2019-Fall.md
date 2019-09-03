@@ -1,7 +1,9 @@
 # Homework:
 
-- Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video)([demo](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_Video/)) from the coding session. Publish it on your blog / GitHub. Add your homework link to the list below.
-- Or try any of the ml5js [examples](https://github.com/ml5js/ml5-examples) or tfjs [examples](https://github.com/tensorflow/tfjs-examples), make something based on any of these examples.
+- Reading: [Is this AI? We drew you a flowchart to work it out](https://www.technologyreview.com/s/612437/what-is-machine-learning-we-drew-you-another-flowchart/)
+- Coding: 
+  - Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video)([demo](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_Video/)) from the coding session. Publish it on your blog / GitHub. Add your homework link to the list below.
+  - Or try any of the ml5js [examples](https://github.com/ml5js/ml5-examples) or tfjs [examples](https://github.com/tensorflow/tfjs-examples), make something based on any of these examples.
 
 # Help:
 - [ml4w-homework: How to push code to a Github Repo and host sketch on Github](https://github.com/yining1023/ml4w-homework)
