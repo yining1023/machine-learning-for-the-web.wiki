@@ -44,3 +44,4 @@ You can -
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Andrew Lee, [MobileNet Demo](https://ml4w-01-mobilenet.netlify.com), basic visualization of probabilities with vega-lite
