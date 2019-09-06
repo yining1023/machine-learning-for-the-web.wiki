@@ -13,7 +13,7 @@
 - [Video: How to host p5 sketch on GitHub pages](https://youtu.be/8HPYsDTk17A)
 
 # Resources:
-- ml5 image classifier webcam on p5 Web Editor [Full screen example](https://editor.p5js.org/ml5/full/rJ-C5AQ5X), [examplel with code](https://editor.p5js.org/ml5/sketches/rJ-C5AQ5X)
+- ml5 image classifier webcam on p5 Web Editor [Full screen example](https://editor.p5js.org/yining/full/TKI4SkqM5), [examplel with code](https://editor.p5js.org/yining/sketches/TKI4SkqM5)
 - [All image classifier demos from week 1](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro#see-demos-live)
   - [Image classifier with webcam plain javascript](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_Video_js/) (This demo works on Mobile Phone. Please use Safari browser on ios(iPhone), or Chrome browser on an android phone), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video_js)
   - [Image classifier with speech output using MobileNet and p5.speech](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_VideoSound/). See code [Here](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_VideoSound).
