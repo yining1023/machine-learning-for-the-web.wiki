@@ -44,6 +44,7 @@ You can -
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Vibert Thio, [Trap Boy Generator](https://vibertthio.com/trap-boy-generator/), become a trap boy in 3 seconds.
 - Andrew Lee, [MobileNet Demo](https://ml4w-01-mobilenet.netlify.com), basic visualization of probabilities with vega-lite
 - Chenyu Sun, [Ghost Hunter](https://github.com/dreamysun/MLWeb1-GhostHunter), Tried a little bit of image classifier
 - Hayk Mikayelyan, [Chuck Noris running MobileNet](https://github.com/mikahayk/ml4w-homework1), Random quotes from Chuck Norris using the words classified by MobileNet model
