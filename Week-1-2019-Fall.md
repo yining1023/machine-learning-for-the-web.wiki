@@ -52,3 +52,4 @@ You can -
 - Cara Neel, [Glasses Taunter](https://caraneel.github.io/ml4w_homework1/mlclass1/), Image classifier that will make fun of you when you show it your glasses.
 - Atharva Patil, [Packing Assistant](https://atharvapatil.github.io/packing-assistant/), Image classifier - MobileNet to help people pack and not forget important things while travelling.
 - Alvaro Lacouture [MobileNet to Text](https://lacouture100.github.io/ML4Web/Week_1/), Image classifier, it displays the text of objects detected with the size according to the confidence measurement. 
+- Ashley Jane Lewis [Coffee Alert](https://editor.p5js.org/ajl774@nyu.edu/sketches/HJz_Osxk5), rings a bell and tints the screen if you are holding a coffee cup
