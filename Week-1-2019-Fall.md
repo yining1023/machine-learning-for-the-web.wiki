@@ -53,3 +53,4 @@ You can -
 - Atharva Patil, [Packing Assistant](https://atharvapatil.github.io/packing-assistant/), Image classifier - MobileNet to help people pack and not forget important things while travelling.
 - Alvaro Lacouture [MobileNet to Text](https://lacouture100.github.io/ML4Web/Week_1/), Image classifier, it displays the text of objects detected with the size according to the confidence measurement. 
 - Ashley Jane Lewis [Coffee Alert](https://editor.p5js.org/ajl774@nyu.edu/sketches/HJz_Osxk5), makes different sounds based on different beverages
+- Shiyu [Image Recognition] (https://lenordchen.github.io/ML/ML/), Drag a picture to it..
