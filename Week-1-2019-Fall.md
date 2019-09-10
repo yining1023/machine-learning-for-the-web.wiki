@@ -47,3 +47,4 @@ You can -
 - Andrew Lee, [MobileNet Demo](https://ml4w-01-mobilenet.netlify.com), basic visualization of probabilities with vega-lite
 - Chenyu Sun, [Ghost Hunter](https://github.com/dreamysun/MLWeb1-GhostHunter), Tried a little bit of image classifier
 - Hayk Mikayelyan, [Chuck Noris running MobileNet](https://github.com/mikahayk/ml4w-homework1), Random quotes from Chuck Norris using the words classified by MobileNet model
+- Matt Ross. [3D Face Bagels](https://github.com/mross1080/3D-Face-Bagels), Posenet -> TouchDesigner, Mapping Faces, Recording Audio, and mapping them into a 3D Space with Audio Reactions
