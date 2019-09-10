@@ -55,4 +55,4 @@ You can -
 - Anna Oh, [OrangeHater](http://localhost:8000/ImageClassification_VideoScavengerHunt/), if it detects Oranges, it will be mad.
 - Xinyue Li [Image Classifier that Annoys You] (https://github.com/poyloust/ML4W-Homework/tree/xy/week1) if the classifier couldn't recognize the item, the web page would be annoyingly displayed 
 - Alice Sun, [Doge Interactive Type](https://alicehgsun.github.io/MLW19/week1/), Doge style generator using ML5 PoseNet
-- Ashley Jane Lewis [Coffee Alert](https://editor.p5js.org/ajl774@nyu.edu/sketches/HJz_Osxk5), rings a bell and tints the screen if you are holding a coffee cup
+
