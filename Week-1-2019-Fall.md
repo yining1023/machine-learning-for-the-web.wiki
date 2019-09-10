@@ -51,3 +51,4 @@ You can -
 - Matt Ross. [3D Face Bagels](https://github.com/mross1080/3D-Face-Bagels), Posenet -> TouchDesigner, Mapping Faces, Recording Audio, and mapping them into a 3D Space with Audio Reactions
 - Cara Neel, [Glasses Taunter](https://caraneel.github.io/ml4w_homework1/mlclass1/), Image classifier that will make fun of you when you show it your glasses.
 - Atharva Patil, [Packing Assistant](https://atharvapatil.github.io/packing-assistant/), Image classifier - MobileNet to help people pack and not forget important things while travelling.
+- Alvaro Lacouture [MobileNet to Text](https://lacouture100.github.io/ML4Web/Week_1/), Image classifier, it displays the text of objects detected with the size according to the confidence measurement. 
