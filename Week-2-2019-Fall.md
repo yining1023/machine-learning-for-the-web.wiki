@@ -33,5 +33,5 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 
--Cara Neel, [Use Custom Gestures to Make Magic Happen](https://editor.p5js.org/caraneel/full/WlrcGxrL1), Make Sounds and Sparkles with custom gestures.
+- Cara Neel, [Use Custom Gestures to Make Magic Happen](https://editor.p5js.org/caraneel/full/WlrcGxrL1), Make Sounds and Sparkles with custom gestures.
 - Andrew Lee, [Transfer Learning with kNN](https://ml4w-02-transferknn.netlify.com), vis MobileNet activations used for kNN classification
