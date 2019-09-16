@@ -54,3 +54,4 @@ You can -
 - Alvaro Lacouture [MobileNet to Text](https://lacouture100.github.io/ML4Web/Week_1/), Image classifier, it displays the text of objects detected with the size according to the confidence measurement. 
 - Ashley Jane Lewis [Coffee Alert](https://editor.p5js.org/ajl774@nyu.edu/sketches/HJz_Osxk5), makes different sounds based on different beverages
 - Shiyu [Image Recognition] (https://lenordchen.github.io/ML/ML/), Drag a picture to it..
+-  Ge Chang[Image Recognition]https://frosty-austin-10e56d.netlify.com Set up fireworks
