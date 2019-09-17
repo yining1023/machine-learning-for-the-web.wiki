@@ -27,6 +27,7 @@
 - [nixel-Body](http://cmuems.com/2018/60212f/nixel/10/12/nixel-body/)
 - [Mixing movement and machine](https://medium.com/artists-and-machine-intelligence/mixing-movement-and-machine-848095ea5596)
 - [Amazing Art Installation Turns You Into A Bird | Chris Milk "The Treachery of Sanctuary"](https://youtu.be/I5__9hq-yas)
+- [Puppet Parade - Interactive Kinect Puppets](https://vimeo.com/34824490)
 
 # Questions?
 * add your question here
