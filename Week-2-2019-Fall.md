@@ -29,13 +29,13 @@
 
 # Questions?
 * add your question here
-
-# Add your name/link to your assignment below
 - ML books 
   - [Make Your Own Neural Network](https://www.amazon.com/Make-Your-Own-Neural-Network-ebook/dp/B01EER4Z4G)
   - [Deep Learning](https://www.deeplearningbook.org/)
 - ml5js email group: ml5@itp.nyu.edu, ml5 slack: ml5js.slack.com, meeting on Friday 1-2pm
 - Windows and Mac OS command line Intro: https://tutorial.djangogirls.org/en/intro_to_command_line
+
+# Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 
 - Cara Neel, [Use Custom Gestures to Make Magic Happen](https://editor.p5js.org/caraneel/full/WlrcGxrL1), Make Sounds and Sparkles with custom gestures.
