@@ -47,4 +47,4 @@
 - Abi Muñoz, [Face Scroll](https://editor.p5js.org/abimunoz/sketches/6GAFXUoAa), Use Your Face to Scroll a Webpage
 - Atharva Patil [Museum exhibit](http://atharvapatil.github.io/knn-museum), Framework for museums to exhibit details about their pieces with custom object detection. 
 - Tawania Reggler, [Hello World with Scrabble letters](https://editor.p5js.org/TeeReggler/sketches/_jA3NVRql), Use scrabble tiles to print Hello World! 
-- Ge Chang [Set up fireworks]（https://confident-turing-85d57b.netlify.com）   Use gestures to make different size fireworks.
+- Ge Chang [Set up fireworks](https://confident-turing-85d57b.netlify.com)   Use gestures to make different size fireworks.
