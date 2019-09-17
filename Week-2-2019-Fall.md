@@ -48,3 +48,4 @@
 - Atharva Patil [Museum exhibit](http://atharvapatil.github.io/knn-museum), Framework for museums to exhibit details about their pieces with custom object detection. 
 - Tawania Reggler, [Hello World with Scrabble letters](https://editor.p5js.org/TeeReggler/sketches/_jA3NVRql), Use scrabble tiles to print Hello World! 
 - Ge Chang [Set up fireworks](https://confident-turing-85d57b.netlify.com)   Use gestures to make different size fireworks.
+-Alvaro Lacouture [Three player game](https://lacouture100.github.io/ML4Web/Week_1/). Two or three player game, whoever appears more on screen wins!
