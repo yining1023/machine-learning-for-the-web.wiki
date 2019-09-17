@@ -34,6 +34,7 @@
   - [Deep Learning](https://www.deeplearningbook.org/)
 - ml5js email group: ml5@itp.nyu.edu, ml5 slack: ml5js.slack.com, meeting on Friday 1-2pm
 - Windows and Mac OS command line Intro: https://tutorial.djangogirls.org/en/intro_to_command_line
+- Youtube Channels: Siraj Raval(https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A), [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
