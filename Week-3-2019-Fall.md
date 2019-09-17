@@ -2,7 +2,6 @@
 - Reading:
   - [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)
   - [Introducing BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js](https://medium.com/tensorflow/introducing-bodypix-real-time-person-segmentation-in-the-browser-with-tensorflow-js-f1948126c2a0)
-  - [Mixing movement and machine](https://medium.com/artists-and-machine-intelligence/mixing-movement-and-machine-848095ea5596)
 
 - Coding:
   - Build an interactive browser experiment on Webcam Poses data
@@ -26,6 +25,8 @@
 - [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai)
 - [Touch Type](https://experiments.withgoogle.com/touch-type)
 - [nixel-Body](http://cmuems.com/2018/60212f/nixel/10/12/nixel-body/)
+- [Mixing movement and machine](https://medium.com/artists-and-machine-intelligence/mixing-movement-and-machine-848095ea5596)
+- [Amazing Art Installation Turns You Into A Bird | Chris Milk "The Treachery of Sanctuary"](https://youtu.be/I5__9hq-yas)
 
 # Questions?
 * add your question here
