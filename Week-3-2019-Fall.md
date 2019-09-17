@@ -1,0 +1,31 @@
+# Homework:
+- Reading:
+  - [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)
+  - [Introducing BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js](https://medium.com/tensorflow/introducing-bodypix-real-time-person-segmentation-in-the-browser-with-tensorflow-js-f1948126c2a0)
+
+- Coding:
+  - Build an interactive browser experiment on Webcam Poses data
+  - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link below.
+
+# See demos live
+- [Posnet](https://yining1023.github.io/machine-learning-for-the-web/week3-pose/PoseNet/)
+- [PoseNet with KNNClassification](https://yining1023.github.io/machine-learning-for-the-web/week3-pose/PoseNet_KNNClassification)
+- [PoseNet Video + Music](https://yining1023.github.io/machine-learning-for-the-web/week3-pose/PoseNet_VideoMusic)
+- [BodyPix](https://yining1023.github.io/machine-learning-for-the-web/week3-pose/bodypix/)
+- [BodyPix Parts](https://yining1023.github.io/machine-learning-for-the-web/week3-pose/bodypix-parts/)
+
+# Inspirations about Poses:
+- [Moving morrir](https://medium.com/tensorflow/move-mirror-an-ai-experiment-with-pose-estimation-in-the-browser-using-tensorflow-js-2f7b769f9b23?linkId=54484629)
+- [Sidewalk Orchestra](https://github.com/cvalenzuela/sidewalk_orchestra)
+- [Making music by posing melody shapes to my webcam](https://t.co/RN9qQTDkti)
+- [Make music with Posenet from ml4a](https://ml4a.github.io/demos/tfjs/posenet-music.html)
+- [PoseNet in ml5.js](https://github.com/ml5js/ml5-examples/tree/master/p5js/PoseNet)
+- [Semi-Conductor](https://experiments.withgoogle.com/semi-conductor)
+- [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai)
+- [Touch Type](https://experiments.withgoogle.com/touch-type)
+
+# Questions?
+* add your question here
+
+# Add your name / link to your assignment below
+- Your name, [Project name](Project Link), Project Description
