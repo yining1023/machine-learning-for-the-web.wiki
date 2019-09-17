@@ -3,6 +3,8 @@
   - [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)
   - [Introducing BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js](https://medium.com/tensorflow/introducing-bodypix-real-time-person-segmentation-in-the-browser-with-tensorflow-js-f1948126c2a0)
 
+- Video: [Hour of Code with p5.js and PoseNet](https://youtu.be/EA3-k9mnLHs)
+
 - Coding:
   - Build an interactive browser experiment on Webcam Poses data
   - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link below.
