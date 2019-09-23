@@ -39,3 +39,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Andrew Lee, [demo](https://ml4w-03-posenet.netlify.com), [repo](https://github.com/vndrewlee/ml4w-03-posenet), TickTock: detect head shake/twist
+- Vibert Thio, [demo](https://vibertthio.com/posenet-whack-a-mole/), [repo](https://github.com/vibertthio/posenet-whack-a-mole), 🔨whack a mole with your node. FUN!!
