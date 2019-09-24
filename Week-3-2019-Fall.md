@@ -50,4 +50,5 @@
 * Cara Neel [demo](https://editor.p5js.org/caraneel/full/jAxlNorPh), Walkthrough of Every Place I've Lived, in Days
 - Ge Chang, [demo](https://vigorous-keller-8c4d74.netlify.com/), Eat in Cloud PoseNet 
 - Ashley Lewis, [demo](https://editor.p5js.org/ajl774@nyu.edu/sketches/BJVqFmE37), Nose Speed
--Alvaro Lacouture [demo](https://lacouture100.github.io/ML4Web/Week_3/) NYC Parallax Train, move your head to look outside the window of the subway.
+
+- Alvaro Lacouture [demo](https://lacouture100.github.io/ML4Web/Week_3/) NYC Parallax Train, move your head to look outside the window of the subway.
