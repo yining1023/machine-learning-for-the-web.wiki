@@ -43,3 +43,4 @@
 - Vibert Thio, [demo](https://vibertthio.com/posenet-whack-a-mole/), [repo](https://github.com/vibertthio/posenet-whack-a-mole), 🔨whack a mole with your nose. FUN!!
 - Abi Muñoz, [demo](https://editor.p5js.org/abimunoz/sketches/hv8_oc2U1), Drawing with PoseNet
 - Rebecca Zhou, [Explore in the foggy forest](https://rebeccazhou666.github.io/Week3HW_Pose/), Disperse fogs on the way to nighty forest with your right wrist. Might be a new way to tell stories in VR scenario.
+- Hayk Mikayelyan, [Your Favorite RayBan](https://github.com/mikahayk/ml4w-homework3), RayBan sunglasses Virtual Try-On using PosNet and p5.js
