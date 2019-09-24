@@ -47,6 +47,5 @@
 - Cameron Partee, [demo](https://editor.p5js.org/cameronpartee/sketches/Gs7DEXG4C) , Play music with only your nose
 - Atharva Patil [Minion Fun](https://atharvapatil.github.io/minionfun), Listen to cute minion sounds on moving your head
 - Abi Muñoz, [demo](https://editor.p5js.org/abimunoz/sketches/hv8_oc2U1), Drawing with PoseNet
-
--Cara Neel [demo] (https://editor.p5js.org/caraneel/full/jAxlNorPh), Walkthrough of Every Place I've Lived, in Days
+* Cara Neel [demo](https://editor.p5js.org/caraneel/full/jAxlNorPh)], Walkthrough of Every Place I've Lived, in Days
  
