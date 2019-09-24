@@ -46,3 +46,4 @@
 - Hayk Mikayelyan, [Your Favorite RayBan](https://github.com/mikahayk/ml4w-homework3), RayBan sunglasses Virtual Try-On using PosNet and p5.js
 - Jacky Chen, [In Anxiety We Trust ](https://editor.p5js.org/Skylarkroam/full/H1Oiezq3X), PosNet and Particle systems 
 - Cameron Partee, [demo](https://editor.p5js.org/cameronpartee/sketches/Gs7DEXG4C) , Play music with only your nose
+- Atharva Patil [Minion Fun](https://atharvapatil.github.io/minionfun), Listen to cute minion sounds on moving your head
