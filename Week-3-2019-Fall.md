@@ -45,4 +45,4 @@
 - Rebecca Zhou, [Explore in the foggy forest](https://rebeccazhou666.github.io/Week3HW_Pose/), Disperse fogs on the way to nighty forest with your right wrist. Might be a new way to tell stories in VR scenario.
 - Hayk Mikayelyan, [Your Favorite RayBan](https://github.com/mikahayk/ml4w-homework3), RayBan sunglasses Virtual Try-On using PosNet and p5.js
 - Jacky Chen, [In Anxiety We Trust ](https://editor.p5js.org/Skylarkroam/full/H1Oiezq3X), PosNet and Particle systems 
-- Cameron Partee, [demp/repo] (https://editor.p5js.org/cameronpartee/sketches/Gs7DEXG4C), Play music with only your nose
+- Cameron Partee, [demo/repo](https://editor.p5js.org/cameronpartee/sketches/Gs7DEXG4C) , Play music with only your nose
