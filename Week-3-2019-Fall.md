@@ -34,6 +34,7 @@
 - [Puppet Parade - Interactive Kinect Puppets](https://vimeo.com/34824490)
 
 # Questions?
+* Coding tip: 1) break a big problem into small steps and solve it one by one, 2) google
 * add your question here
 
 # Add your name / link to your assignment below
