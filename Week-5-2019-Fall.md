@@ -1,0 +1,36 @@
+# Homework:
+- Watch these Videos:
+  - [Training Style Transfer with Spell](https://youtu.be/ggBOAPtFjYU)
+
+- Coding:
+  - Train your own fast style transfer model and run the model in the browser with ml5.js
+  - Or use any of the Style Transfer models in Runway(Adaptive-Style-Transfer, Arbitrary-Image-Stylization) to send output images to your p5 sketch
+  - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project  link below.
+
+## Some issues you might have when training the model with spell
+- During [step 1](https://github.com/yining1023/styleTransfer_spell#1-preparing-your-environment) preparing your environment, after you add your style image to the `style` folder, you need to commit the changes to git, so the remote spell machine can get access to your changes. 
+  ```
+  $ git add images ckpt
+  $ git commit -m "Added required folders and images"
+  ```
+- When you are on [step 3](https://github.com/yining1023/styleTransfer_spell#3-training-with-stylepy) Training with style.py, you need to choose a GPU machine type, CPU machine wouldn't work.
+  ```
+  --machine-type K80
+  ```
+
+- On [step 4](https://github.com/yining1023/styleTransfer_spell#4-converting-model-to-ml5js) Converting the model to ml5js, you need to install TensorFlow on your local computer. See more instruction [here](https://www.tensorflow.org/install/pip). Or you can run these command on Spell, so you don't need to install TensorFlow locally, after you are done, `spell cp` your model back to your local computer.
+
+
+# See demos live
+- [Style Transfer on one image](https://yining1023.github.io/machine-learning-for-the-web/week5-styleTransfer/styleTransfer-ml5/StyleTransfer_Image/)
+- [Style Transfer on webcam images](https://yining1023.github.io/machine-learning-for-the-web/week5-styleTransfer/styleTransfer-ml5/StyleTransfer_Video/)
+
+# Resource:
+- [Training a style transfer model with on Spell, github](https://github.com/yining1023/styleTransfer_spell)
+- [Training a style transfer model with on Spell, video](https://youtu.be/STHRNIJc-vI)
+- [Introduction to Spell (for Machine Learning in the Cloud)](https://youtu.be/ggBOAPtFjYU)
+
+# Questions?
+* add your question here
+
+# Add your name / link to your assignment below
