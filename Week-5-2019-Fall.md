@@ -4,7 +4,7 @@
 
 - Coding:
   - Train your own fast style transfer model and run the model in the browser with ml5.js
-  - Or use any of the Style Transfer models in Runway(Adaptive-Style-Transfer, Arbitrary-Image-Stylization) to send output images to your p5 sketch
+  - Or use any of the [pre-trained Style Transfer models](https://github.com/ml5js/ml5-data-and-models/tree/master/models/style-transfer) to create a new sketch
   - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project  link below.
 
 ## Some issues you might have when training the model with spell
