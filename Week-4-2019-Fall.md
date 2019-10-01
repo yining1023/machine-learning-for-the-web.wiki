@@ -23,3 +23,4 @@
 - Your name, [Project name](Project Link), Project Description
 * Cara, [Vocal Stop Light](https://www.caraneel.com/itp/2019/9/30/machine-learning-for-web-sound-classifier-teachable-machine), Control an LED stoplight with your voice!
 - Andrew Lee, head gesture detection, [demo](https://ml4w-04-teachablemachine.netlify.com/03_inference), [repo](https://github.com/vndrewlee/ml4w-04-teachablemachine)
+- Rebecca Zhou, Eating garbage bin, [demo](https://github.com/RebeccaZhou666/Week4HW-Arduino-TL), Control the bin open/close with your voice.
