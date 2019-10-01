@@ -15,6 +15,8 @@
   * [Move that Little Dude](https://dylandawkinsblog.wordpress.com/2019/05/08/machine-learning-for-web-final/)
 
 # Questions?
+- Coding session finial code, videos
+- How to run a server: `python -m SimpleHTTPServer`, see Readme.
 * add your question here
 
 # Add your name / link to your assignment below
