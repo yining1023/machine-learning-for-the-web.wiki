@@ -22,4 +22,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 * Cara, [Vocal Stop Light](https://www.caraneel.com/itp/2019/9/30/machine-learning-for-web-sound-classifier-teachable-machine), Control an LED stoplight with your voice!
-- Andrew Lee, head gesture detection, [demo](https://ml4w-04-teachablemachine.netlify.com), [repo](https://github.com/vndrewlee/ml4w-04-teachablemachine)
+- Andrew Lee, head gesture detection, [demo](https://ml4w-04-teachablemachine.netlify.com/03_inference), [repo](https://github.com/vndrewlee/ml4w-04-teachablemachine)
