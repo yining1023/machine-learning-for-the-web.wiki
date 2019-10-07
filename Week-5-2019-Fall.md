@@ -15,10 +15,12 @@
   ```
 - When you are on [step 3](https://github.com/yining1023/styleTransfer_spell#3-training-with-stylepy) Training with style.py, you need to choose a GPU machine type, CPU machine wouldn't work.
   ```
-  --machine-type K80
+  --machine-type k80
   ```
 
-- On [step 4](https://github.com/yining1023/styleTransfer_spell#4-converting-model-to-ml5js) Converting the model to ml5js, you need to install TensorFlow on your local computer. See more instruction [here](https://www.tensorflow.org/install/pip). Or you can run these command on Spell, so you don't need to install TensorFlow locally, after you are done, `spell cp` your model back to your local computer.
+- On [step 4](https://github.com/yining1023/styleTransfer_spell#4-converting-model-to-ml5js) Converting the model to ml5js, you need to install TensorFlow on your local computer. See more instruction [here](https://www.tensorflow.org/install/pip). Or you can run these commands on Spell, so you don't need to install TensorFlow locally, after you are done, `spell cp` your model back to your local computer.
+
+- Remember to replace things like 'YOUR_RUN_NUMBER', 'YOUR_FOLDER_NAME', 'YOUR_STYLE_IMAGE_NAME' to your own number and names.
 
 
 # See demos live
