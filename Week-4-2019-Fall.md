@@ -28,4 +28,4 @@
 - Cameron Partee, [Ready, Set, Go] [demo](https://editor.p5js.org/caraneel/sketches/X267bu6iP)
 - Ge Chang, sound pitch detection, [Pipa](https://elated-hoover-6c22a4.netlify.com) play pipa and feel the wave you are playing
 - [Vibert Thio](https://vibertthio.com/portfolio/), [whack-a-mole with Top Players](https://vibertthio.com/posenet-whack-a-mole/), [competition mode](https://vibertthio.com/dual-whack/).
-- Alvaro Lacouture, Human chasing Camera using Arduino and Posenet [video](https://www.youtube.com/watch?v=HBRRmOTrD50) [repo] (https://github.com/lacouture100/ML4Web/tree/gh-pages/Week_4).
+- Alvaro Lacouture, Human chasing Camera using Arduino and Posenet [video](https://www.youtube.com/watch?v=HBRRmOTrD50) [repo](https://github.com/lacouture100/ML4Web/tree/gh-pages/Week_4).
