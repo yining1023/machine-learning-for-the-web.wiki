@@ -3,7 +3,7 @@
   - Introduction to Runway, [part1](https://youtu.be/ARnf4ilr9Hc), [part2](https://youtu.be/7btNir5L8Jc)
   - [Intro to ML with Runway](https://youtu.be/yoJWVSL1ST4)
 - Build a sketch using Runway's model in p5.js or Processing
-- Or use Photoshop or Unity Runway plugin to process images or build games
+- Or use Photoshop or Unity Runway plugin to process images or build a game scene
 - Add your blog/project link below
 
 ## See demos live
