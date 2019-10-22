@@ -40,3 +40,4 @@
 - Rebecca Zhou, [Kandinsky-style video](https://rebeccazhou666.github.io/Week5HW_StyleTransfer/)
 - Vibert Thio, [demo](https://wave-style-transfer.glitch.me/)
 - Abi Muñoz, [demo](https://abimunoz.github.io/styleTransfer-spell/)
+- Cara Neel, [demo](https://github.com/caraneel/chuck-close-style-transfer)
