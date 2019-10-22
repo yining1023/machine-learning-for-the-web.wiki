@@ -41,4 +41,4 @@
 - Vibert Thio, [demo](https://wave-style-transfer.glitch.me/)
 - Abi Muñoz, [demo](https://abimunoz.github.io/styleTransfer-spell/)
 - Cara Neel, [demo](https://caraneel.github.io/chuck-close-style-transfer/)
-- Atharva Patil, [demo](https://atharvapatil.github.io/doctor-who-style/)
+- Atharva Patil, [Roar of our Stars](https://atharvapatil.github.io/doctor-who-style/)
