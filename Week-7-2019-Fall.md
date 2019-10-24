@@ -25,3 +25,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Andrew Lee, [blog about runway attngan](https://www.vndrewlee.com/posts/itp/03_semester/ml4w/06_runway/), blog post
