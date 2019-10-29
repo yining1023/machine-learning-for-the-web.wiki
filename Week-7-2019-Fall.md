@@ -27,4 +27,4 @@
 - Your name, [Project name](Project Link), Project Description
 - Andrew Lee, [blog about runway attngan](https://www.vndrewlee.com/posts/itp/03_semester/ml4w/06_runway/), blog post
 - Cara Peralta-Neel, [runway blog post](https://www.caraneel.com/itp/2019/10/28/n129pg6kntsf50f5lbyij1slybnxtt), [p5 sketch](https://editor.p5js.org/caraneel/full/7NCMksImk)
-- Atharva Patil, [Demo Video] (https://youtu.be/CAGRK_MNsks), [code-repo](https://github.com/atharvapatil/runway-with-p5)
+- Atharva Patil, [Demo Video](https://youtu.be/CAGRK_MNsks), [code-repo](https://github.com/atharvapatil/runway-with-p5)
