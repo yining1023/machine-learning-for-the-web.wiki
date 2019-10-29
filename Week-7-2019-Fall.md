@@ -5,6 +5,7 @@
 - Build a sketch using Runway's model in p5.js or Processing
 - Or use Photoshop or Unity Runway plugin to process images or build a game scene
 - Add your blog/project link below
+- Email me if you would like to show your project on runwayml.com/madewith
 
 ## See demos live
 - [AttnGAN(text to image)](https://yining1023.github.io/machine-learning-for-the-web/week7-runway/AttnGAN/) with Runway and p5js, [See instruction](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week7-runway/AttnGAN)
