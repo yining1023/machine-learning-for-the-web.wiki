@@ -2,25 +2,30 @@
 - Watch these videos:
   - [The 7 Steps of Machine Learning](https://youtu.be/nKW8Ndu7Mjw)
   - [But what is a Neural Network?](https://youtu.be/aircAruvnKk)
-- use `ml5.neuralNetwork()` to create your own Neural Network with new datasets from `.json`, `.csv` file or use realtime data like webcam, poses.
+- Use `ml5.neuralNetwork()` to create your own Neural Network with new datasets from `.json`, `.csv` file or use realtime data like webcam, poses. Think about -
+  - What is the question you are trying to use your Neural Network to answer, is it a classification or a regression problem?
+  - What kind of data do you need?
+  - What's the input and output of your Neural Network?
+  - Does it work well? How can we improve this Neural Network?
+
 - Add your blog/project link below
 
 ## See demos live
-- [NeuralNetwork_Simple-Classification](./NeuralNetwork_Simple-Classification)
-- [NeuralNetwork_Simple-Regression](./NeuralNetwork_Simple-Regression)
-- [NeuralNetwork_XOR](./NeuralNetwork_XOR)
-- [NeuralNetwork_basics](./NeuralNetwork_basics)
-- [NeuralNetwork_co2net](./NeuralNetwork_co2net)
-- [NeuralNetwork_color_classifier](./NeuralNetwork_color_classifier)
-- [NeuralNetwork_load_model](./NeuralNetwork_load_model)
-- [NeuralNetwork_load_saved_data](./NeuralNetwork_load_saved_data)
-- [NeuralNetwork_lowres_pixels](./NeuralNetwork_lowres_pixels)
-- [NeuralNetwork_multiple-layers](./NeuralNetwork_multiple-layers)
-- [NeuralNetwork_musical_face](./NeuralNetwork_musical_face)
-- [NeuralNetwork_musical_mouse](./NeuralNetwork_musical_mouse)
-- [NeuralNetwork_pose_classifier](./NeuralNetwork_pose_classifier)
-- [NeuralNetwork_titanic](./NeuralNetwork_titanic)
-- [NeuralNetwork_xy_classifier](./NeuralNetwork_xy_classifier)
+- [NeuralNetwork_Simple-Classification](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_Simple-Classification)
+- [NeuralNetwork_Simple-Regression](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_Simple-Regression)
+- [NeuralNetwork_XOR](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_XOR)
+- [NeuralNetwork_basics](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_basics)
+- [NeuralNetwork_co2net](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_co2net)
+- [NeuralNetwork_color_classifier](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_color_classifier)
+- [NeuralNetwork_load_model](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_load_model)
+- [NeuralNetwork_load_saved_data](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_load_saved_data)
+- [NeuralNetwork_lowres_pixels](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_lowres_pixels)
+- [NeuralNetwork_multiple-layers](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_multiple-layers)
+- [NeuralNetwork_musical_face](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_musical_face)
+- [NeuralNetwork_musical_mouse](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_musical_mouse)
+- [NeuralNetwork_pose_classifier](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_pose_classifier)
+- [NeuralNetwork_titanic](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_titanic)
+- [NeuralNetwork_xy_classifier](https://yining1023.github.io/machine-learning-for-the-web/week8-diynn/NeuralNetwork_xy_classifier)
 
 ## Resource:
 - [The 7 Steps of Machine Learning](https://youtu.be/nKW8Ndu7Mjw)
