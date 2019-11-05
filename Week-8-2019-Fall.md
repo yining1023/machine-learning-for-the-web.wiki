@@ -39,6 +39,6 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
-- Vibert Thio, Create Drum Pattern, [slides](https://pasteapp.com/p/hrJ9sjL3ShX), [play](http://vibertthio.com/drum-vae-client)
+- Vibert Thio, Create Drum Pattern, [slides](https://pasteapp.com/p/hrJ9sjL3ShX?view=bY0rVRH8Co9), [play](http://vibertthio.com/drum-vae-client)
 - Andrew Lee, [Observable Test](https://observablehq.com/@vndrewlee/diy-neural-net-classification-with-ml5-js), WIP
 - Cara Neel, [Cereal Predictor](https://github.com/caraneel/diy_nn), not totally working :(
