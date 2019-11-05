@@ -10,6 +10,10 @@
 - (2) [Doodle Classifier with KNN Classifier](https://yining1023.github.io/machine-learning-for-the-web/week9-doodleclassifier/DoodleClassifier_KNN/), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week9-doodleclassifier/DoodleClassifier_KNN): transfer learning
 - (3) [Train your own Doodle Classifier](https://yining1023.github.io/machine-learning-for-the-web/week9-doodleclassifier/TrainDoodleClassifier), [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week9-doodleclassifier/TrainDoodleClassifier): create our own model
 
+- [Doodle Classifier on 345 classes](https://yining1023.github.io/machine-learning-for-the-web/week9-doodleclassifier/DoodleClassifier345/)
+- [Get Quickdraw Dataset](https://yining1023.github.io/machine-learning-for-the-web/week9-doodleclassifier/GetQuickdrawData/)
+- [Train your own MNIST Classifier](https://yining1023.github.io/machine-learning-for-the-web/week9-doodleclassifier/TrainMNIST)
+
 ## Resource:
 - [Coding train: Doodle Classifier - Intelligence and Learning](https://www.youtube.com/watch?v=pqY_Tn2SIVA&list=PLRqwX-V7Uu6Zs14zKVuTuit6jApJgoYZQ)
 - [Convolutional Neural Networks - The Math of Intelligence](https://youtu.be/FTr3n7uBIuE)
