@@ -15,6 +15,7 @@
 - [Train your own MNIST Classifier](https://yining1023.github.io/machine-learning-for-the-web/week9-doodleclassifier/TrainMNIST)
 
 ## Resource:
+- [Quickdraw data download](https://console.cloud.google.com/storage/browser/quickdraw_dataset/full/numpy_bitmap)
 - [Coding train: Doodle Classifier - Intelligence and Learning](https://www.youtube.com/watch?v=pqY_Tn2SIVA&list=PLRqwX-V7Uu6Zs14zKVuTuit6jApJgoYZQ)
 - [Convolutional Neural Networks - The Math of Intelligence](https://youtu.be/FTr3n7uBIuE)
 
