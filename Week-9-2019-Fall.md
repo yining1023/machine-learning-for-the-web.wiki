@@ -21,3 +21,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Cara Neel, [demo](https://vimeo.com/372967089), CNN to determine if you drew an Ear, Elephant or Envelope.
