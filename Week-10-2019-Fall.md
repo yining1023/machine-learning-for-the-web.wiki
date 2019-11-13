@@ -67,6 +67,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Build your own NN or CNN.
 
 ## Inspirations:
+- [Workshop: Creativity Disrupted](https://gitlab.fhnw.ch/hgk-ml/hgk-ml-seminars/tree/master/creativity-disrupted)
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
 - [tf.js Gallery](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
 - [tf.js Demos](https://www.tensorflow.org/js/demos)
