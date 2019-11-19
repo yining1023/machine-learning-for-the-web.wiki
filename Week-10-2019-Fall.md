@@ -81,3 +81,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
+- Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
