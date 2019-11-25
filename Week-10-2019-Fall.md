@@ -82,7 +82,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
 - Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
--Cara Neel, Audiographs from Unreachable Places, slides
+* Cara Neel, Audiographs from Unreachable Places, slides
 - Vibert Thio, ["Web Olypmics"](https://www.notion.so/ITP-Web-Olympics-Meeting-1-c6e9351bab0847d0af953866d63ce112) based on ["Whack A Mole"](https://vibertthio.com/posenet-whack-a-mole/), [Dual Mode](https://vibertthio.com/dual-whack/), and a small server.
 - Rebecca Zhou [Riding in a Song] [Google slides](https://docs.google.com/presentation/d/1gqVTPDMOuyJfbix-EvjMpk52DUMSf-LwCUzNwMdxF0c/edit?usp=sharing)
 - Ge Change
