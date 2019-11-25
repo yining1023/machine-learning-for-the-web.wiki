@@ -95,5 +95,5 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Atharva Patil 
 - Tawania Reggler
 - Chenyu Sun
-- Andrew Lee
+- Andrew Lee, Word Cursor
 
