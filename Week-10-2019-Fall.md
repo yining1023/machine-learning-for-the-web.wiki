@@ -85,7 +85,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Vibert Thio, ["Web Olypmics"](https://www.notion.so/ITP-Web-Olympics-Meeting-1-c6e9351bab0847d0af953866d63ce112) based on ["Whack A Mole"](https://vibertthio.com/posenet-whack-a-mole/), [Dual Mode](https://vibertthio.com/dual-whack/), and a small server.
 - Rebecca Zhou [Riding in a Song] [Google slides](https://docs.google.com/presentation/d/1gqVTPDMOuyJfbix-EvjMpk52DUMSf-LwCUzNwMdxF0c/edit?usp=sharing)
 - Ge Change
-- Jacky Chen
+- Jacky Chen [Controller for Music Game](https://docs.google.com/presentation/d/1H2X1cquYyM2CwfwCMlFv1Y2AgBvt2AyPZIYACJvEUOA/edit?usp=sharing)
 - Shiyu Chen
 - Alvaro Lacouture
 - Ashley Lewis
