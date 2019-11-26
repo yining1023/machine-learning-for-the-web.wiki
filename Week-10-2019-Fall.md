@@ -82,11 +82,9 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
 * Cara Neel, Audiographs from Unreachable Places, [Slide deck](https://docs.google.com/presentation/d/1VOFNAr0I9DsLEYz1kVPuF2GJ5xlY2kNc_B9vvAKe8j8/edit?usp=sharing)
-- Vibert Thio, ["Web Olypmics"](https://www.notion.so/ITP-Web-Olympics-Meeting-1-c6e9351bab0847d0af953866d63ce112) based on ["Whack A Mole"](https://vibertthio.com/posenet-whack-a-mole/), [Dual Mode](https://vibertthio.com/dual-whack/), and a small server.
 - Rebecca Zhou [Riding in a Song] [Google slides](https://docs.google.com/presentation/d/1gqVTPDMOuyJfbix-EvjMpk52DUMSf-LwCUzNwMdxF0c/edit?usp=sharing)
 - Ge Change
 - Jacky Chen [Big Screen](https://docs.google.com/presentation/d/e/2PACX-1vTRkfgrMfmLu6qgwnmFqpa9ZYzzBDkyJCQNRtI-ZJ71vjDuh6CZ7ZLYQyRNavROklwCubzXkjNj8MZw/pub?start=true&loop=false&delayms=60000&slide=id.p)
-- Shiyu Chen
 - Alvaro Lacouture
 - Ashley Lewis
 - Hayk Mikayelyan
@@ -96,4 +94,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Tawania Reggler
 - Chenyu Sun, Finger is the New Leg!
 - Andrew Lee, [semantic cursor](https://www.vndrewlee.com/doc/itp/ml4w/10_final_proposal/#/)
-
+- Vibert Thio & Shiyu Chen, ["Web Olypmics"](https://www.notion.so/ITP-Web-Olympics-Meeting-1-c6e9351bab0847d0af953866d63ce112) based on ["Whack A Mole"](https://vibertthio.com/posenet-whack-a-mole/), [Dual Mode](https://vibertthio.com/dual-whack/), and a small server.
