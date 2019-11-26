@@ -86,7 +86,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Ge Change [Loveshit Poet] [Website](https://www.changgechang.com/copy-of-faking-the-news)
 - Jacky Chen [Big Screen](https://docs.google.com/presentation/d/e/2PACX-1vTRkfgrMfmLu6qgwnmFqpa9ZYzzBDkyJCQNRtI-ZJ71vjDuh6CZ7ZLYQyRNavROklwCubzXkjNj8MZw/pub?start=true&loop=false&delayms=60000&slide=id.p)
 - Alvaro Lacouture
-- Ashley Lewis
+- Ashley Lewis [Exquisite Corpse](https://docs.google.com/presentation/d/1LTLRXAFS__NYNuVfVw859jwUKbzFGo2w8jkfWAV7zoc/edit?usp=sharing)
 - Hayk Mikayelyan + Abi Muñoz [Google slides](https://docs.google.com/presentation/d/1LM-DfpwzQnHZzZraCMi0RYssWE34NOPP8mfKR99-uww/edit?usp=sharing)
 - Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
 - Atharva Patil [Gesture classifier](https://docs.google.com/document/d/1rT0MGunC-PYPIf_eNNuSRydss7xHCzi5QJnOHEsM1UU/edit?usp=sharing)
