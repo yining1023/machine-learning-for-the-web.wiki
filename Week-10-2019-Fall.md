@@ -88,7 +88,6 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Alvaro Lacouture
 - Ashley Lewis
 - Hayk Mikayelyan + Abi Muñoz [Google slides](https://docs.google.com/presentation/d/1LM-DfpwzQnHZzZraCMi0RYssWE34NOPP8mfKR99-uww/edit?usp=sharing)
-- 
 - Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
 - Atharva Patil [Gesture classifier](https://docs.google.com/document/d/1rT0MGunC-PYPIf_eNNuSRydss7xHCzi5QJnOHEsM1UU/edit?usp=sharing)
 - Chenyu Sun, Finger is the New Leg!
