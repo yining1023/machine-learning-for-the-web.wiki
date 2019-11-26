@@ -95,5 +95,5 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Atharva Patil 
 - Tawania Reggler
 - Chenyu Sun
-- Andrew Lee, Word Cursor
+- Andrew Lee, [semantic cursor](https://www.vndrewlee.com/doc/itp/ml4w/10_final_proposal/#/)
 
