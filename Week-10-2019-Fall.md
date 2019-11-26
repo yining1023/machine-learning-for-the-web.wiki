@@ -83,7 +83,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Your name, [Project name](Project Link), Project Description
 * Cara Neel, Audiographs from Unreachable Places, [Slide deck](https://docs.google.com/presentation/d/1VOFNAr0I9DsLEYz1kVPuF2GJ5xlY2kNc_B9vvAKe8j8/edit?usp=sharing)
 - Rebecca Zhou [Riding in a Song] [Google slides](https://docs.google.com/presentation/d/1gqVTPDMOuyJfbix-EvjMpk52DUMSf-LwCUzNwMdxF0c/edit?usp=sharing)
-- Ge Change
+- Ge Change [Loveshit Poet] [Website](https://www.changgechang.com/copy-of-faking-the-news)
 - Jacky Chen [Big Screen](https://docs.google.com/presentation/d/e/2PACX-1vTRkfgrMfmLu6qgwnmFqpa9ZYzzBDkyJCQNRtI-ZJ71vjDuh6CZ7ZLYQyRNavROklwCubzXkjNj8MZw/pub?start=true&loop=false&delayms=60000&slide=id.p)
 - Alvaro Lacouture
 - Ashley Lewis
