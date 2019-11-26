@@ -92,7 +92,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Hayk Mikayelyan
 - Abigail Muñoz
 - Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
-- Atharva Patil 
+- Atharva Patil [Gesture classifier](https://docs.google.com/document/d/1rT0MGunC-PYPIf_eNNuSRydss7xHCzi5QJnOHEsM1UU/edit?usp=sharing)
 - Tawania Reggler
 - Chenyu Sun
 - Andrew Lee, [semantic cursor](https://www.vndrewlee.com/doc/itp/ml4w/10_final_proposal/#/)
