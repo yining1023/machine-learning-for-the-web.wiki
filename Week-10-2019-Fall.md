@@ -85,7 +85,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Rebecca Zhou [Riding in a Song] [Google slides](https://docs.google.com/presentation/d/1gqVTPDMOuyJfbix-EvjMpk52DUMSf-LwCUzNwMdxF0c/edit?usp=sharing)
 - Ge Change [Loveshit Poet] [Website](https://www.changgechang.com/copy-of-faking-the-news)
 - Jacky Chen [Big Screen](https://docs.google.com/presentation/d/e/2PACX-1vTRkfgrMfmLu6qgwnmFqpa9ZYzzBDkyJCQNRtI-ZJ71vjDuh6CZ7ZLYQyRNavROklwCubzXkjNj8MZw/pub?start=true&loop=false&delayms=60000&slide=id.p)
-- Alvaro Lacouture
+- Alvaro Lacouture [Stick me] https://www.notion.so/alvarolacouture/ML4W-Final-ae48c5531e5245f19b632487896b7452
 - Ashley Lewis [Exquisite Corpse](https://docs.google.com/presentation/d/1LTLRXAFS__NYNuVfVw859jwUKbzFGo2w8jkfWAV7zoc/edit?usp=sharing)
 - Hayk Mikayelyan + Abi Muñoz [Google slides](https://docs.google.com/presentation/d/1LM-DfpwzQnHZzZraCMi0RYssWE34NOPP8mfKR99-uww/edit?usp=sharing)
 - Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
