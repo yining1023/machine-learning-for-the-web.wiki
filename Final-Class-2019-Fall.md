@@ -27,7 +27,7 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:30 Welcome!
-- 6:32 Cara Neel
+- 6:32 [Cara Neel](https://docs.google.com/presentation/d/1-Kb-psn6qMcQlBPLWqJ_6MGSq_2dhyITdteGql9bbhg/edit?usp=sharing)
 - 6:43 Rebecca Zhou
 - 6:54 Ge Change
 - 7:05 Jacky Chen
