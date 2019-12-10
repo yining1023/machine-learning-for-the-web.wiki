@@ -38,7 +38,7 @@ Please add your name/link to your final project below. This is a random order, f
 
 - 7:43 Ashley Lewis
 - 7:54 Hayk Mikayelyan + Abi Muñoz
-- 8:05 Cameron Partee  [Sous Chef Blog Post](https://wp.nyu.edu/3082/2019/12/10/sous-chef/)[Sous Chef Code Files](https://drive.google.com/open?id=1p39djomEYn1j_Zjwb4yCRGQ3KSlggJkc)
+- 8:05 Cameron Partee  [Sous Chef Blog Post](https://wp.nyu.edu/3082/2019/12/10/sous-chef/) [Sous Chef Code Files](https://drive.google.com/open?id=1p39djomEYn1j_Zjwb4yCRGQ3KSlggJkc)
 - 8:16 [Atharva Patil](https://atharvapatil.github.io/), [Punch punch revolution](https://docs.google.com/presentation/d/1N66RLNC_8_0tL2T8fPOKUWQ_xpDnXeuk2g19KWB2P5c/edit?usp=sharing) 
 - 8:27 Chenyu Sun  [Finger is the New Leg!](https://cs5588.itp.io:8080)
 - 8:38 Andrew Lee, [Semantic Cursor](http://semantic-cursor.glitch.me)
