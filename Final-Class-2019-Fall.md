@@ -40,6 +40,6 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:54 Hayk Mikayelyan + Abi Muñoz
 - 8:05 Cameron Partee
 - 8:16 Atharva Patil 
-- 8:27 [Chenyu Sun](https://cs5588.itp.io:8080)
+- 8:27 [Chenyu Sun](https://cs5588.itp.io:8080)  Finger is the New Leg!
 - 8:38 Andrew Lee
 - 8:49 Tawania Reggler
