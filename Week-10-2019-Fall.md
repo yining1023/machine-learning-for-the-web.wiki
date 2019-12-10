@@ -87,7 +87,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Jacky Chen [Big Screen](https://docs.google.com/presentation/d/e/2PACX-1vTRkfgrMfmLu6qgwnmFqpa9ZYzzBDkyJCQNRtI-ZJ71vjDuh6CZ7ZLYQyRNavROklwCubzXkjNj8MZw/pub?start=true&loop=false&delayms=60000&slide=id.p)
 - Alvaro Lacouture [Stick me] (https://www.notion.so/alvarolacouture/ML4W-Final-ae48c5531e5245f19b632487896b7452)
 - Ashley Lewis [Exquisite Corpse](https://docs.google.com/presentation/d/1LTLRXAFS__NYNuVfVw859jwUKbzFGo2w8jkfWAV7zoc/edit?usp=sharing)
-- Hayk Mikayelyan + Abi Muñoz [Final](https://docs.google.com/document/d/1rmLytN9BVkK4Z4EODjs2ZBvbxlLUGD2FsI0actDzyhc/edit?usp=sharing)[Guidelines](https://docs.google.com/document/d/1NtGeOiw-WrT4rG1IPlND1wNEkBuCr-f0AK5VhuASojE/edit?usp=sharing) [Google slides](https://docs.google.com/presentation/d/1LM-DfpwzQnHZzZraCMi0RYssWE34NOPP8mfKR99-uww/edit?usp=sharing)
+- Hayk Mikayelyan + Abi Muñoz [Final](https://docs.google.com/document/d/1rmLytN9BVkK4Z4EODjs2ZBvbxlLUGD2FsI0actDzyhc/edit?usp=sharing) - [Guidelines](https://docs.google.com/document/d/1NtGeOiw-WrT4rG1IPlND1wNEkBuCr-f0AK5VhuASojE/edit?usp=sharing) - [Google slides](https://docs.google.com/presentation/d/1LM-DfpwzQnHZzZraCMi0RYssWE34NOPP8mfKR99-uww/edit?usp=sharing)
 - Cameron Partee [Sous Chef] [Google slides](https://docs.google.com/presentation/d/1pLFMk4Xm1RG7aXoOdxe-F5L_GQ-rYdMZjoVl22gXwEg/edit?usp=sharing)
 - Atharva Patil [Gesture classifier](https://docs.google.com/document/d/1rT0MGunC-PYPIf_eNNuSRydss7xHCzi5QJnOHEsM1UU/edit?usp=sharing)
 - Chenyu Sun, Finger is the New Leg!
