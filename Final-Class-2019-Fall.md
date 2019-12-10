@@ -28,18 +28,18 @@ Please add your name/link to your final project below. This is a random order, f
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:30 Welcome!
 - 6:32 [Cara Neel](https://docs.google.com/presentation/d/1-Kb-psn6qMcQlBPLWqJ_6MGSq_2dhyITdteGql9bbhg/edit?usp=sharing)
-- 6:43 Rebecca Zhou
-- 6:54 Ge Change
-- 7:05 Jacky Chen
-- 7:16 Alvaro Lacouture
-- 7:27 Ashley Lewis
+- 6:43 [Vibert Thio](https://vibertthio.com/portfolio/) & Shiyu Chen: [Web Olympic](https://vibertthio.com/web-olympic/)
+- 6:54 Rebecca Zhou
+- 7:05 Ge Change 
+- 7:16 Jacky Chen
+- 7:27 Alvaro Lacouture
 
 ### BREAK 7:38 (5 mins)
 
-- 7:43 Hayk Mikayelyan + Abi Muñoz
-- 7:54 Cameron Partee
-- 8:05 Atharva Patil
-- 8:16 Chenyu Sun
-- 8:27 Andrew Lee
-- 8:38 Vibert Thio & Shiyu Chen
+- 7:43 Ashley Lewis
+- 7:54 Hayk Mikayelyan + Abi Muñoz
+- 8:05 Cameron Partee
+- 8:16 Atharva Patil 
+- 8:27 Chenyu Sun
+- 8:38 Andrew Lee
 - 8:49 Tawania Reggler
