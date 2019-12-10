@@ -41,5 +41,5 @@ Please add your name/link to your final project below. This is a random order, f
 - 8:05 Cameron Partee
 - 8:16 Atharva Patil 
 - 8:27 Chenyu Sun  [Finger is the New Leg!](https://cs5588.itp.io:8080)
-- 8:38 Andrew Lee
+- 8:38 Andrew Lee, [Semantic Cursor](http://semantic-cursor.glitch.me)
 - 8:49 Tawania Reggler
