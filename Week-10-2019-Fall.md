@@ -92,5 +92,5 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Atharva Patil [Gesture classifier](https://docs.google.com/document/d/1rT0MGunC-PYPIf_eNNuSRydss7xHCzi5QJnOHEsM1UU/edit?usp=sharing)
 - Chenyu Sun, Finger is the New Leg!
 - Andrew Lee, [semantic cursor](https://www.vndrewlee.com/doc/itp/ml4w/10_final_proposal/#/)
-- Vibert Thio & Shiyu Chen, ["Web Olypmics"](https://www.notion.so/ITP-Web-Olympics-Meeting-1-c6e9351bab0847d0af953866d63ce112) based on ["Whack A Mole"](https://vibertthio.com/posenet-whack-a-mole/), [Dual Mode](https://vibertthio.com/dual-whack/), and a small server.
+- Vibert Thio & Shiyu Chen, ["Web Olypmics"](https://vibertthio.com/web-olympic/) based on ["Whack A Mole"](https://vibertthio.com/posenet-whack-a-mole/), [Dual Mode](https://vibertthio.com/dual-whack/), and a small server.
 - Tawania Reggler
