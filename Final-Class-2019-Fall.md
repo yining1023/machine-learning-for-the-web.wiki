@@ -28,7 +28,7 @@ Please add your name/link to your final project below. This is a random order, f
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:30 Welcome!
 - 6:32 [Cara Neel](https://docs.google.com/presentation/d/1-Kb-psn6qMcQlBPLWqJ_6MGSq_2dhyITdteGql9bbhg/edit?usp=sharing)
-- 6:43 [Vibert Thio](https://vibertthio.com/portfolio/) & Shiyu Chen: [Web Olympic](https://vibertthio.com/web-olympic/)
+- 6:43 [Vibert Thio](https://vibertthio.com/portfolio/) & Shiyu Chen: [Web Olympic](https://vibertthio.com/web-olympic/) ([slides](https://pasteapp.com/p/4cV34BRvRYy/s/CxJTJkJXHOh?view=dJpKHB0COSa))
 - 6:54 [Rebecca Zhou](https://docs.google.com/presentation/d/1VKAzQY-jvVqzcNX8Wu0HQrwTCYxcGMsBQT-IsHyEHDc/edit?usp=sharing) Sound Catcher Game
 - 7:05 [Ge Change](https://boring-mahavira-a69d8c.netlify.com/) Romantic Crap Shooter[document](https://www.changgechang.com/copy-of-faking-the-news)
 - 7:16 Jacky Chen [Big Screen at IAC](https://github.com/Jackycqm/ForwardDec2)
