@@ -31,3 +31,4 @@
 - Atharva Patil, [Demo Video](https://youtu.be/CAGRK_MNsks), [code-repo](https://github.com/atharvapatil/runway-with-p5)
 - Abi Muñoz, Photoshop + Runway, BigBigGAN
 - Cameron Partee [Unity ML Style Transfer] [See images](https://wp.nyu.edu/3082/2019/10/29/unity-ml-style-transfer/)
+- Ashley Lewis [Cupcakes to Jellyfish StyleGan with Runway](https://twitter.com/NeelCara/status/1197213674563346432)
