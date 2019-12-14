@@ -50,3 +50,4 @@
 -Alvaro Lacouture [Three player game](https://lacouture100.github.io/ML4Web/Week_2/). Two or three player game, whoever appears more on screen wins!
 - Ge Chang [Set up fireworks](https://confident-turing-85d57b.netlify.com)   Use gestures to make different size fireworks.
 - Chenyu Sun [Gun & 4 Birds](https://github.com/dreamysun/gun-4birds). A game that exercise flexibility and intelligence.
+- Ashley [Finger Counter](https://editor.p5js.org/ajl774@nyu.edu/sketches/RU_wpC1p1)
