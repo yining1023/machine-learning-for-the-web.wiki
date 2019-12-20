@@ -32,7 +32,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:54 [Rebecca Zhou](https://docs.google.com/presentation/d/1VKAzQY-jvVqzcNX8Wu0HQrwTCYxcGMsBQT-IsHyEHDc/edit?usp=sharing) Sound Catcher Game
 - 7:05 [Ge Change](https://boring-mahavira-a69d8c.netlify.com/) Romantic Crap Shooter[document](https://www.changgechang.com/copy-of-faking-the-news)
 - 7:16 Jacky Chen [Big Screen at IAC](https://github.com/Jackycqm/ForwardDec2)
-- 7:27 Alvaro Lacouture [Sketchy Flight] (https://www.notion.so/alvarolacouture/ML4W-Final-Presentation-891a91a027b941538915b9bdacb3aed1)
+- 7:27 Alvaro Lacouture [Sketchy Flight](https://www.notion.so/alvarolacouture/ML4W-Final-Presentation-891a91a027b941538915b9bdacb3aed1)
 
 ### BREAK 7:38 (5 mins)
 
