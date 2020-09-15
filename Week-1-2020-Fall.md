@@ -49,4 +49,5 @@ You can -
 - Fanyi Pan, [Singer's Poem with mobileNet](https://fanyipan.wordpress.com/2020/09/15/singers-poem/)
 - Ji Park, [Animal Classifier](https://jiparkitp.tumblr.com/post/629328531371016192/animal-classifier)
 - Sihan Zhang, [Scavanger Hunt Game](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
+- Philip Cadoux, [Spotlight Photosynthesis](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01/)
 
