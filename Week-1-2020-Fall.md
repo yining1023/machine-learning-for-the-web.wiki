@@ -45,4 +45,5 @@ You can -
 - Your name, [Project name](Project Link), Project Description
 - KJ Ha, [Image Classifier with Emojis](https://www.kyungjooha.com/post/ml4web-assignment-1)
 - Yen Chen, [Wear a mask, please!](https://web.hosting.nyu.edu/machine-learning-for-the-web/wear-a-mask-please/)
+- Julie Lizardo, [Voice-Controlled Puzzle](https://editor.p5js.org/JLizardo019/full/jCRVD0dL0)
 
