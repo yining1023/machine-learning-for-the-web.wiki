@@ -44,3 +44,5 @@ You can -
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - KJ Ha, [Image Classifier with Emojis](https://www.kyungjooha.com/post/ml4web-assignment-1)
+- Yen Chen, [Wear a mask, please!](https://web.hosting.nyu.edu/machine-learning-for-the-web/wear-a-mask-please/)
+
