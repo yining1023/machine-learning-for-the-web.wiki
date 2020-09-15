@@ -50,4 +50,4 @@ You can -
 - Ji Park, [Animal Classifier](https://jiparkitp.tumblr.com/post/629328531371016192/animal-classifier)
 - Sihan Zhang, [Scavanger Hunt Game](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - Philip Cadoux, [Spotlight Photosynthesis](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01/)
-
+- Jeeyoon Hyun, [Which Kind of Jeju Bird Are You?](https://blog.jeeyoonhyun.com/blog/2020/09/birdsong-classifier-which-kind-of-jeju-bird-are-you/)
