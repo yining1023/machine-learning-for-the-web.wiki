@@ -48,4 +48,5 @@ You can -
 - Julie Lizardo, [Voice-Controlled Puzzle](https://editor.p5js.org/JLizardo019/full/jCRVD0dL0)
 - Fanyi Pan, [Singer's Poem with mobileNet](https://fanyipan.wordpress.com/2020/09/15/singers-poem/)
 - Ji Park, [Animal Classifier](https://jiparkitp.tumblr.com/post/629328531371016192/animal-classifier)
+-Sihan Zhang, [Scavanger Hunt Game](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 
