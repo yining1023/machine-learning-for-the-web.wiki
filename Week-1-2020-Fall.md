@@ -47,4 +47,5 @@ You can -
 - Yen Chen, [Wear a mask, please!](https://web.hosting.nyu.edu/machine-learning-for-the-web/wear-a-mask-please/)
 - Julie Lizardo, [Voice-Controlled Puzzle](https://editor.p5js.org/JLizardo019/full/jCRVD0dL0)
 - Fanyi Pan, [Singer's Poem with mobileNet](https://fanyipan.wordpress.com/2020/09/15/singers-poem/)
+- Ji Park, [Animal Classifier](https://jiparkitp.tumblr.com/post/629328531371016192/animal-classifier)
 
