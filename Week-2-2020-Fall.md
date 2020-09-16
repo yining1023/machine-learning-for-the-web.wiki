@@ -29,7 +29,7 @@
 - [Eyeo Festival 2019 - Coding train](https://vimeo.com/354276216), [code](https://github.com/CodingTrain/Eyeo-Festival-2019)
 
 # Resource:
-- [KNN image classifier in ml5.js](https://github.com/ml5js/ml5-examples/tree/master/p5js/KNNClassification)
+- [KNN image classifier in ml5.js](https://github.com/ml5js/ml5-library/tree/development/examples/p5js/KNNClassification)
 - [Brick breaker game in p5.js](https://youtu.be/5kEPixL8JoU)
 - [Snack game in p5.js](https://youtu.be/OMoVcohRgZA)
 
