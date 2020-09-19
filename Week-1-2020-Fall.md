@@ -52,3 +52,4 @@ You can -
 - Philip Cadoux, [Spotlight Photosynthesis](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01/)
 - Jeeyoon Hyun, [Which Kind of Jeju Bird Are You?](https://blog.jeeyoonhyun.com/blog/2020/09/birdsong-classifier-which-kind-of-jeju-bird-are-you/)
 - Michelle Sun (Pei Yu), [Smile for a Selfie](http://michellu0929.github.io/itp.html) / [P5](https://editor.p5js.org/michellu0929/sketches/dkxi_8znu)
+- Zoe Gao (Ziyu),[Find My Sunglasses](https://www.zoe-zg.com/machine-learning-for-the-web/ml4w-hw1-find-my-sunglasses)
