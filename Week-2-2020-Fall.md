@@ -45,3 +45,4 @@
 - Julie Lizardo, [KNN Classifier](https://julielizardo.com/2020/09/20/knn-classifier/), Move a character across the screen by alternating your hands on camera
 - Ji Park [Interactive Typography](https://jiparkitp.tumblr.com/post/629844607161810944/machine-learning-wk2), Interactive typography using your hand motion.
 - Tianjun Wang [Overwork camera](https://youtu.be/cKmcRAxMwLo)
+- Philip Cadoux, [Ukulele Visualizer](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01-1/)
