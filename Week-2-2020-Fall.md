@@ -42,3 +42,4 @@
 
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Julie Lizardo, [KNN Classifier](https://julielizardo.com/2020/09/20/knn-classifier/), Move a character across the screen by alternating your hands on camera
