@@ -50,4 +50,4 @@
 - KJ Ha, [Sign to Emoji](https://www.kyungjooha.com/post/sign-to-emoji)
 - Zoe Gao, [Turn off Zoom Cam](https://www.zoe-zg.com/machine-learning-for-the-web/ml4w-hw2-stop-my-zoom-cam)
 - Yen, [Fire and its rain](https://web.hosting.nyu.edu/machine-learning-for-the-web/rain-and-fire/)
-
+- Jeeyoon Hyun, [Moving spinners](https://jeeyoonhyun.github.io/ML4W/week2/)
