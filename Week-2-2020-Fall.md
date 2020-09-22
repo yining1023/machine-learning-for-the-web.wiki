@@ -49,3 +49,5 @@
 - Sihan Zhang, [Blow the Dandelion!](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - KJ Ha, [Sign to Emoji](https://www.kyungjooha.com/post/sign-to-emoji)
 - Zoe Gao, [Turn off Zoom Cam](www.zoe-zg.com/machine-learning-for-the-web/ml4w-hw2-stop-my-zoom-cam)
+- Yen, [Fire and its rain](https://web.hosting.nyu.edu/machine-learning-for-the-web/rain-and-fire/)
+
