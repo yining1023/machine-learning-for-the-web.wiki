@@ -46,3 +46,4 @@
 - Ji Park [Interactive Typography](https://jiparkitp.tumblr.com/post/629844607161810944/machine-learning-wk2), Interactive typography using your hand motion.
 - Tianjun Wang [Overwork camera](https://youtu.be/cKmcRAxMwLo)
 - Philip Cadoux, [Ukulele Visualizer](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01-1/)
+- Sihan Zhang, [Blow the Dandelion!](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
