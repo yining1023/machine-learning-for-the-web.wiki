@@ -47,3 +47,4 @@
 - Tianjun Wang [Overwork camera](https://youtu.be/cKmcRAxMwLo)
 - Philip Cadoux, [Ukulele Visualizer](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01-1/)
 - Sihan Zhang, [Blow the Dandelion!](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
+- KJ Ha, [Sign to Emoji](https://www.kyungjooha.com/post/sign-to-emoji)
