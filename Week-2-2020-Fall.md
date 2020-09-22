@@ -48,3 +48,4 @@
 - Philip Cadoux, [Ukulele Visualizer](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-01-1/)
 - Sihan Zhang, [Blow the Dandelion!](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - KJ Ha, [Sign to Emoji](https://www.kyungjooha.com/post/sign-to-emoji)
+- Zoe Gao, [Turn off Zoom Cam](www.zoe-zg.com/machine-learning-for-the-web/ml4w-hw2-stop-my-zoom-cam)
