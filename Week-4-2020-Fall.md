@@ -1,0 +1,29 @@
+# Homework:
+- Reading:
+  - [face-api.js — JavaScript API for Face Recognition in the Browser with tensorflow.js](https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07)
+  - [Introducing BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js](https://blog.tensorflow.org/2020/03/face-and-hand-tracking-in-browser-with-mediapipe-and-tensorflowjs.html)
+
+- Coding:
+  - Build an interactive browser experiment on face or hand data
+  - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link below.
+
+# See demos live
+- Face-api
+  - [FaceApi_Image_Landmarks](https://yining1023.github.io/machine-learning-for-the-web/face-hand/FaceApi/FaceApi_Image_Landmarks)
+  - [FaceApi_Video_Landmarks](https://yining1023.github.io/machine-learning-for-the-web/face-hand/FaceApi/FaceApi_Video_Landmarks)
+- Face Mesh
+  - [Facemesh_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Facemesh/Facemesh_Image)
+  - [Facemesh_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Facemesh/Facemesh_Webcam)
+- HandPose
+  - [Handpose_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/HandPose/Handpose_Image)
+  - [Handpose_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/HandPose/Handpose_Image)
+
+# Resource
+- [faceapi-js](https://github.com/justadudewhohacks/face-api.js/)
+- [tfjs - faceMesh](https://github.com/tensorflow/tfjs-models/tree/master/facemesh)
+- [tfjs - handPose](https://github.com/tensorflow/tfjs-models/tree/master/handpose)
+
+# Questions?
+* add your question here
+
+# Add your name / link to your assignment below
