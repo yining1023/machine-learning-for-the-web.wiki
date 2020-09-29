@@ -53,3 +53,4 @@
 - Sihan Zhang, [Dance With Bubbles](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - Zoe Gao, [Grape tongue twister](https://www.zoe-zg.com/machine-learning-for-the-web/hw3-mad-lip-pen)
 - Philip Cadoux, [Artist's Eye](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-03/)
+- Fanyi Pan, [Apple Pen](https://fanyipan.wordpress.com/2020/09/29/posenet/)
