@@ -37,6 +37,7 @@
 - [DeepSquat](https://twitter.com/drewbuttons/status/1184933151170351105)
 - [Pose Animator](https://twitter.com/yemount/status/1258776351248494593)
 - [Web Olympic](https://vibertthio.com/web-olympic/)
+- [AR Body Filter](https://sheeborshee.com/AR-body-filters-2019)
 - [Amazing Art Installation Turns You Into A Bird | Chris Milk "The Treachery of Sanctuary"](https://www.youtube.com/watch?v=_2kZdl8hs_s)
 - [Puppet Parade - Interactive Kinect Puppets](https://vimeo.com/34824490)
 
