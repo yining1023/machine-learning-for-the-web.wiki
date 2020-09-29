@@ -47,3 +47,4 @@
 # Add your name / link to your assignment below
 - Tianjun, [Week3 homework](https://youtu.be/L-_BJKbrol8)
 - Julie, [BodyPix Fun](https://julielizardo.com/2020/09/28/bodypix-fun/)
+- KJ Ha, [Mooncake Hunter](https://www.kyungjooha.com/post/ml4web-assignment-3)
