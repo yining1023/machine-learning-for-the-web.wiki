@@ -19,7 +19,10 @@
   - [Handpose_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/HandPose/Handpose_Image)
 
 # Resource
-- [faceapi-js](https://github.com/justadudewhohacks/face-api.js/)
+- [ml5js - faceapi](https://learn.ml5js.org/#/reference/face-api)
+- [ml5js - faceMesh source](https://github.com/ml5js/ml5-library/blob/development/src/Facemesh/index.js)
+- [ml5js - handPose source](https://github.com/ml5js/ml5-library/blob/development/src/Handpose/index.js)
+- [tfjs - faceapi-js](https://github.com/justadudewhohacks/face-api.js/)
 - [tfjs - faceMesh](https://github.com/tensorflow/tfjs-models/tree/master/facemesh)
 - [tfjs - handPose](https://github.com/tensorflow/tfjs-models/tree/master/handpose)
 
