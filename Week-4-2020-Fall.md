@@ -15,8 +15,8 @@
   - [Facemesh_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Facemesh/Facemesh_Image)
   - [Facemesh_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Facemesh/Facemesh_Webcam)
 - HandPose
-  - [Handpose_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/HandPose/Handpose_Image)
-  - [Handpose_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/HandPose/Handpose_Image)
+  - [Handpose_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Handpose/Handpose_Image)
+  - [Handpose_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Handpose/Handpose_Webcam)
 
 # Resource
 - [ml5js - faceapi](https://learn.ml5js.org/#/reference/face-api)
