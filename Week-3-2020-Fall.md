@@ -51,3 +51,4 @@
 - KJ Ha, [Mooncake Hunter](https://www.kyungjooha.com/post/ml4web-assignment-3)
 - Ji Park, [Interactive Type](https://jiparkitp.tumblr.com/post/630389614620868609/week-3)
 - Sihan Zhang, [Dance With Bubbles](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
+- Zoe Gao, [Grape tongue twister](https://www.zoe-zg.com/machine-learning-for-the-web/hw3-mad-lip-pen)
