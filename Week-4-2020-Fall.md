@@ -26,6 +26,9 @@
 - [tfjs - faceMesh](https://github.com/tensorflow/tfjs-models/tree/master/facemesh)
 - [tfjs - handPose](https://github.com/tensorflow/tfjs-models/tree/master/handpose)
 
+# Projects
+- [LipSync game using Face Mesh model](https://lipsync.withyoutube.com/)
+
 # Questions?
 * add your question here
 
