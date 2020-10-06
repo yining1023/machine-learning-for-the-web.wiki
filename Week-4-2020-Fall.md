@@ -41,3 +41,4 @@
 - Tianjun, [Chattingroom with audio input](https://youtu.be/GUnbH9Z3kWo)
 - KJ Ha, [Random Word Generator](https://www.kyungjooha.com/post/ml4web-assignment-4)
 - Jeeyoon Hyun, [Multidimensional Faces](https://blog.jeeyoonhyun.com/blog/2020/10/week-4-multidimensional-faces/)
+- Rae Ruilin Huang, [Hand color picker](https://editor.p5js.org/hooorae/sketches/S_d3Tht1q)
