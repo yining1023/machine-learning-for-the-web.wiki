@@ -40,3 +40,4 @@
 - Philip Cadoux, [Faces Among Us](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-04/)
 - Tianjun, [Chattingroom with audio input](https://youtu.be/GUnbH9Z3kWo)
 - KJ Ha, [Random Word Generator](https://www.kyungjooha.com/post/ml4web-assignment-4)
+- Jeeyoon Hyun, [Multidimensional Faces](https://blog.jeeyoonhyun.com/blog/2020/10/week-4-multidimensional-faces/)
