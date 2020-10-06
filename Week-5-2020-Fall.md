@@ -11,6 +11,12 @@
   * [p5 Speech Single Recognition](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/p5Speech/Simple-Recignition)
   * [p5 Speech Speech Synthesis](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/p5Speech/Speech-Synthesis)
   * [Sound Classifier Speechcommand](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/SoundClassification_speechcommand)
+
+## Links
+- [p5 speech](https://idmnyu.github.io/p5.js-speech/)
+- [tfjs speech command model](https://github.com/tensorflow/tfjs-models/tree/master/speech-commands)
+- [ml5js sound classifier](https://learn.ml5js.org/#/reference/sound-classifier)
+
 # Inspirations about teachable machine:
   * [Eyeo 2019 - Coding Train Race](https://vimeo.com/354276216), [code](https://github.com/CodingTrain/Eyeo-Festival-2019)
   * [Teachable Snake](https://experiments.withgoogle.com/teachable-snake)
@@ -21,5 +27,3 @@
 * add your question here
 
 # Add your name / link to your assignment below
-- Tianjun, [Chattingroom with audio input](https://youtu.be/GUnbH9Z3kWo)
-- KJ Ha, [Random Word Generator](https://www.kyungjooha.com/post/ml4web-assignment-4)
