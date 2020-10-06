@@ -35,3 +35,4 @@
 # Add your name / link to your assignment below
 - Ji Park, [Anti surveillance application](https://jiparkitp.tumblr.com/post/631117388264439808/wk-4-faceapi)
 - Julie Lizardo, [Face Matrix](https://julielizardo.com/2020/10/05/face-matrix/), [Dancing Pumpkin Character](https://julielizardo.com/2020/10/05/dancing-pumpkin-character/)
+- Sihan Zhang, [Falling Bubbles](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
