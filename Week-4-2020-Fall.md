@@ -36,3 +36,4 @@
 - Ji Park, [Anti surveillance application](https://jiparkitp.tumblr.com/post/631117388264439808/wk-4-faceapi)
 - Julie Lizardo, [Face Matrix](https://julielizardo.com/2020/10/05/face-matrix/), [Dancing Pumpkin Character](https://julielizardo.com/2020/10/05/dancing-pumpkin-character/)
 - Sihan Zhang, [Falling Bubbles](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
+- Michelle Sun, [Rock Paper Scissors](https://editor.p5js.org/michellu0929/present/NPu7-Oytk) / [Painter](https://editor.p5js.org/michellu0929/present/lI027KMP_)
