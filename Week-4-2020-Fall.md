@@ -37,3 +37,4 @@
 - Julie Lizardo, [Face Matrix](https://julielizardo.com/2020/10/05/face-matrix/), [Dancing Pumpkin Character](https://julielizardo.com/2020/10/05/dancing-pumpkin-character/)
 - Sihan Zhang, [Falling Bubbles](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - Michelle Sun, [Rock Paper Scissors](https://editor.p5js.org/michellu0929/present/NPu7-Oytk) (Now it only detects your gesture)/ [Painter](https://editor.p5js.org/michellu0929/present/lI027KMP_)
+- Philip Cadoux, [Faces Among Us](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-04/)
