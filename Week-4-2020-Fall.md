@@ -38,3 +38,5 @@
 - Sihan Zhang, [Falling Bubbles](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - Michelle Sun, [Rock Paper Scissors](https://editor.p5js.org/michellu0929/present/NPu7-Oytk) (Now it only detects your gesture)/ [Painter](https://editor.p5js.org/michellu0929/present/lI027KMP_)
 - Philip Cadoux, [Faces Among Us](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-04/)
+- Tianjun, [Chattingroom with audio input](https://youtu.be/GUnbH9Z3kWo)
+- KJ Ha, [Random Word Generator](https://www.kyungjooha.com/post/ml4web-assignment-4)
