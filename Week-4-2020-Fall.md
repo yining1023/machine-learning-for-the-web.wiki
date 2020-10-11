@@ -42,3 +42,4 @@
 - KJ Ha, [Random Word Generator](https://www.kyungjooha.com/post/ml4web-assignment-4)
 - Jeeyoon Hyun, [Multidimensional Faces](https://blog.jeeyoonhyun.com/blog/2020/10/week-4-multidimensional-faces/)
 - Rae Ruilin Huang, [Hand color picker](https://editor.p5js.org/hooorae/sketches/S_d3Tht1q)
+- Zoe Gao,[Silent Movie Nose](www.zoe-zg.com/machine-learning-for-the-web/week-4-silent-movie-nose)
