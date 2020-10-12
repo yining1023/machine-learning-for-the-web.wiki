@@ -33,3 +33,4 @@
 * Tianjun [Self-talk wall](https://massive-booming-jingle.glitch.me/)
 * Julie [Sound Classifier + Arduino](https://julielizardo.com/2020/10/11/sound-classifier-arduino/)
 * KJ Ha [Interactive Cubes](https://www.kyungjooha.com/post/ml4web-assignment-5)
+* Philip Cadoux [Candy Dispenser](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-05/)
