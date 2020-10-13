@@ -39,3 +39,4 @@
 * Jeeyoon Hyun [Sound Branches](https://blog.jeeyoonhyun.com/blog/2020/10/week-5-sound-branches/)
 * Fanyi Pan [Cough/Sneeze Counter](https://fanyipan.wordpress.com/2020/10/13/cough-sneeze-counter/)
 * Zoe Gao [Unlock](https://www.zoe-zg.com/machine-learning-for-the-web/hw5-ml5-sound-classifier)
+* Rae Ruilin Huang [Virtual cheering with emoji](https://editor.p5js.org/hooorae/sketches/0ZFj47_0r)
