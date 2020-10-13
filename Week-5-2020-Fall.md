@@ -37,3 +37,4 @@
 * Sihan Zhang [Boom](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 * Ji Park [Sound Classifier and Arduino](https://jiparkitp.tumblr.com/post/631564551982301184/wk5-arduino-and-machine-learning)
 * Jeeyoon Hyun [Sound Branches](https://blog.jeeyoonhyun.com/blog/2020/10/week-5-sound-branches/)
+* Fanyi Pan [Cough/Sneeze Counter](https://fanyipan.wordpress.com/2020/10/13/cough-sneeze-counter/)
