@@ -27,3 +27,4 @@
 - KJ Ha, [Voice Control Style Transfer](https://voice-control-style-transfer.glitch.me/)
 - Sihan Zhang,[Style Transfer Mirror](https://sihanzhang98.github.io/ML4W/style-transfer/)
 - Philip Cadoux, [Style Transfer Renoir](https://flupc.github.io/ml4w_HW_CDX/week6/)
+- Julie Lizardo, [Style Transfer](https://julielizardo.com/2020/10/20/style-transfer/)
