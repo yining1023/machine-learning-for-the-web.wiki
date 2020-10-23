@@ -54,4 +54,4 @@
 - Zoe Gao, [Grape tongue twister](https://www.zoe-zg.com/machine-learning-for-the-web/hw3-mad-lip-pen)
 - Philip Cadoux, [Artist's Eye](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-03/)
 - Fanyi Pan, [Apple Pen](https://fanyipan.wordpress.com/2020/09/29/posenet/)
-- Michelle Sun, [Nose Guitar] (https://editor.p5js.org/michellu0929/sketches/h-0s-nDpm)
+- Michelle Sun, [Nose Guitar](https://editor.p5js.org/michellu0929/sketches/h-0s-nDpm)
