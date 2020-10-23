@@ -40,4 +40,4 @@
 * Fanyi Pan [Cough/Sneeze Counter](https://fanyipan.wordpress.com/2020/10/13/cough-sneeze-counter/)
 * Zoe Gao [Unlock](https://www.zoe-zg.com/machine-learning-for-the-web/hw5-ml5-sound-classifier)
 * Rae Ruilin Huang [Virtual cheering with emoji](https://editor.p5js.org/hooorae/sketches/0ZFj47_0r)
-* Michelle Sun [Harry Potter Spell](https://youtu.be/clK_s2JcjjU) / [P5 Link](https://editor.p5js.org/michellu0929/sketches/uTVFdzEE4)
+* Michelle Sun [Harry Potter Spell](https://youtu.be/n2Q2241azuU) / [P5 Link](https://editor.p5js.org/michellu0929/sketches/uTVFdzEE4)
