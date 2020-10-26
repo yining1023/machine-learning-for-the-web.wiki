@@ -36,3 +36,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Philip Cadoux, [ReefGAN](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-07/), Generates Reef Fish!
+- KJ Ha, [Quote Generator](https://www.kyungjooha.com/post/ml4web-assignment-7)
