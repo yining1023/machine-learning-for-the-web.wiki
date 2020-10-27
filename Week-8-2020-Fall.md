@@ -1,10 +1,7 @@
 # Homework:
 
-- Video:
-  * [The Coding Train Coding Challenge #150: AI Rainbows with RunwayML and p5.js](https://thecodingtrain.com/CodingChallenges/150-runway-rainbows.html)
-- Coding: 
-  - Train a StyleGAN model with your own data using Runway([How to train an image generator in Runway](https://learn.runwayml.com/#/create/train-image-generation)).
-  - Or use a pre-trained model to make a latent spacewalk video
+- Train a StyleGAN model with your own data using Runway([How to train an image generator in Runway](https://learn.runwayml.com/#/create/train-image-generation)).
+- Or use a pre-trained model to generate images / make a latent spacewalk video
 
 ### Resources
 * [StyleGAN: None of These Faces Are Real](https://youtu.be/-cOYwZ2XcAc) from Two Minute Papers
