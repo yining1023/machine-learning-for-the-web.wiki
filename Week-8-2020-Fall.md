@@ -1,1 +1,23 @@
-week 8
+# Homework:
+
+- Video:
+  * [The Coding Train Coding Challenge #150: AI Rainbows with RunwayML and p5.js](https://thecodingtrain.com/CodingChallenges/150-runway-rainbows.html)
+- Coding: 
+  - Train a StyleGAN model with your own data using Runway([How to train an image generator in Runway](https://learn.runwayml.com/#/create/train-image-generation)).
+  - Or use a pre-trained model to make a latent spacewalk video
+
+### Resources
+* [StyleGAN: None of These Faces Are Real](https://youtu.be/-cOYwZ2XcAc) from Two Minute Papers
+* [Explained: A Style-Based Generator Architecture for GANs - Generating and Tuning Realistic Artificial Faces](https://towardsdatascience.com/explained-a-style-based-generator-architecture-for-gans-generating-and-tuning-realistic-6cb2be0f431)
+* [How Generative Models Work](https://youtu.be/f-cCpVGoxhY) From Gene Kogan
+* [Google's A.I. Experiments: Visualizing High-Dimensional Space](https://www.youtube.com/watch?v=wvsE8jm1GzE)
+* Octavio Good on [Generative Adversarial Networks](https://www.youtube.com/watch?v=Oqm9vsf_hvU&feature=youtu.be&t=1313) (21:54 - 28:35)
+* [GAN Lab](https://poloclub.github.io/ganlab/) by Minsuk Kahng, Nikhil Thorat, Polo Chau, Fernanda Viégas, and Martin Wattenberg
+* [Using AI to Produce “Impossible” Tulips: Anna Ridler uses AI to bring “tulipmania” into the future](https://hyperallergic.com/487261/anna-ridler-tulipmania/) by Elain Ayers
+* Mario Klingemann’s Neurography: [Cameraless Photography with Neural Networks](https://www.youtube.com/watch?v=21W5-q5YYjw)
+
+# Questions?
+* add your question here
+
+# Add your name / link to your assignment below
+- Your name, [Project name](Project Link), Project Description
