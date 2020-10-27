@@ -42,3 +42,4 @@
 - Michelle Sun [RunwayML](http://michellu0929.github.io/itp.html)
 - Zoe Gao [Runway](https://www.zoe-zg.com/machine-learning-for-the-web/week-7-runway)
 - Rae Ruilin Huang [Runway](https://ruilinhuangitp.wordpress.com/2020/10/27/ml-for-the-web-w7-runway/)
+- Jeeyoon Hyun, [VHS Dance with Runway](https://blog.jeeyoonhyun.com/blog/2020/10/week-8-vhs-dance-with-runway/)
