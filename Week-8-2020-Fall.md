@@ -19,3 +19,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Philip Cadoux, [CoralReefGAN](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-08/)
+- Ji Park [StyleGAN](https://jiparkitp.tumblr.com/post/633398831988506624/wk8-stylegan-model-training)
