@@ -24,3 +24,4 @@
 - Julie Lizardo [Butterfly StyleGan2](https://julielizardo.com/2020/11/03/butterfly-stylegan2/)
 - Sihan Zhang [Chinese Character Generator](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - Jeeyoon Hyun [Lunar Landscapes](https://blog.jeeyoonhyun.com/blog/2020/11/week-9-lunar-landscapes/)
+- Fanyi Pan [Zaha Hadid](https://fanyipan.wordpress.com/2020/11/03/zahagan/)
