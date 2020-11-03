@@ -22,3 +22,4 @@
 - Ji Park [StyleGAN](https://jiparkitp.tumblr.com/post/633398831988506624/wk8-stylegan-model-training)
 - KJ Ha [Fake Christmas Trees](https://www.kyungjooha.com/post/ml4web-assignment-8)
 - Julie Lizardo [Butterfly StyleGan2](https://julielizardo.com/2020/11/03/butterfly-stylegan2/)
+- Sihan Zhang [Chinese Character Generator] (https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
