@@ -26,3 +26,4 @@
 - Jeeyoon Hyun [Lunar Landscapes](https://blog.jeeyoonhyun.com/blog/2020/11/week-9-lunar-landscapes/)
 - Fanyi Pan [Zaha Hadid](https://fanyipan.wordpress.com/2020/11/03/zahagan/)
 - Michelle Sun [Nebulas](https://youtu.be/7av1XkxSz3w)
+- Zoe Gao [Failed Tinder Profile Generator](https://zoe-zg.com/machine-learning-for-the-web/week-8-runway-image-model)
