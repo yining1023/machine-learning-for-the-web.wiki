@@ -1,7 +1,12 @@
 # Homework:
-- Watch these videos:
+- Watch some of these videos:
   - [The 7 Steps of Machine Learning](https://youtu.be/nKW8Ndu7Mjw)
   - [But what is a Neural Network?](https://youtu.be/aircAruvnKk)
+  - ml5.js: Train Your Own Neural Network
+    - [ml5.js: Train Your Own Neural Network](https://youtu.be/8HEgeAbYphA?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y) (35 min)
+    - [ml5.js: Save Neural Network Training Data](https://youtu.be/q6cwxORPDo8?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y) (12 min)
+    - [ml5.js: Save Neural Network Trained Model](https://youtu.be/wUrg9Hjkhg0?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y) (11 min)
+    - [ml5: Neural Network Regression](https://youtu.be/fFzvwdkzr_c?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y) (10 min)
 - Use `ml5.neuralNetwork()` to create your own Neural Network with new datasets from `.json`, `.csv` file or use realtime data like webcam, poses. Think about -
   - What is the question you are trying to use your Neural Network to answer, is it a classification or a regression problem?
   - What kind of data do you need?
