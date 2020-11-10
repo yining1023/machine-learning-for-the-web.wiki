@@ -36,3 +36,4 @@
 - KJ Ha, [Conversation Generator](https://www.kyungjooha.com/post/ml4web-assignment-9)
 - Philip Cadoux, [iMessage Generator](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-09/)
 - Julie Lizardo, [Toxic Tweets](https://toxic-tweets.glitch.me/)
+- Jeeyoon Hyun, [Dungeon Crawl Morgue Generator](https://blog.jeeyoonhyun.com/blog/2020/11/dungeon-crawl-morgue-generator/)
