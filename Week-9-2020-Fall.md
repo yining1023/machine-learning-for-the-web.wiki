@@ -33,3 +33,4 @@
 
 # Add your name / link to your assignment below
 - Ji Park, [BTS Lyric Generator](https://jiparkitp.tumblr.com/post/634285457912594432/wk9-gpt)
+- KJ Ha, [Conversation Generator](https://www.kyungjooha.com/post/ml4web-assignment-9)
