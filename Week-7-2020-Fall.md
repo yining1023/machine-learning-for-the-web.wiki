@@ -43,3 +43,4 @@
 - Zoe Gao [Runway](https://www.zoe-zg.com/machine-learning-for-the-web/week-7-runway)
 - Rae Ruilin Huang [Runway](https://ruilinhuangitp.wordpress.com/2020/10/27/ml-for-the-web-w7-runway/)
 - Jeeyoon Hyun, [VHS Sunset Dance with Runway](https://blog.jeeyoonhyun.com/blog/2020/10/week-8-vhs-sunset-dance-with-runway/)
+- Sihan Zhang, [Bodypix with SpadeCOCO](https://editor.p5js.org/SihanZhang/sketches/BludIHR8d)
