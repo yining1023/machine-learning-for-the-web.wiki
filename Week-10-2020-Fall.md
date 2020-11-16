@@ -44,3 +44,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Julie Lizardo, [Predicting Stroke with an Neural Network](https://julielizardo.com/2020/11/16/training-my-own-neural-network/) 
