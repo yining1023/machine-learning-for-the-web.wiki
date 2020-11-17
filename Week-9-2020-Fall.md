@@ -37,3 +37,4 @@
 - Philip Cadoux, [iMessage Generator](https://philipcadoux.netlify.app/blog/machine-learning-for-the-web-week-09/)
 - Julie Lizardo, [Toxic Tweets](https://toxic-tweets.glitch.me/)
 - Jeeyoon Hyun, [Dungeon Crawl Morgue Generator](https://blog.jeeyoonhyun.com/blog/2020/11/dungeon-crawl-morgue-generator/)
+- Zoe Gao, [ex texter](https://zoe-zg.com/machine-learning-for-the-web/week-9-text-model-base-on-how-my-ext-text-lol)
