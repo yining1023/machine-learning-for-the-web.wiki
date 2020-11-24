@@ -86,3 +86,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Michelle Sun, [Final Proposal](https://docs.google.com/presentation/d/1r4eE9JFqHX_Jnl7v31hZ4ocUiAYWG5Sux2hjv4SA1i8/edit?usp=sharing)
 - Julie Lizardo, [Final Proposal](https://docs.google.com/presentation/d/1krnQ3D7qyeokNvCZP0U7T9YgStsO5o9WoMpkyYe499k/edit?usp=sharing)
 - KJ Ha, [Final Proposal](https://docs.google.com/presentation/d/1DLlEYsWW4cZGhLh-Yu0epmaH47y_XzWImkTjYODxjes/edit?usp=sharing)
+- Rae Ruilin Huang, [Final Proposal](https://docs.google.com/presentation/d/1wZAfp9cS1bp9Y2cCYyRjlbgAv76wehFm7kYYk9PQZbU/edit?usp=sharing)
