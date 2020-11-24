@@ -82,3 +82,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
+- Ji Park, [Final Proposal](https://jiparkitp.tumblr.com/post/635472731802058752/final-project-proposal)
