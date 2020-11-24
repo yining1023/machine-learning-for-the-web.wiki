@@ -84,3 +84,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Your name, [Project name](Project Link), Project Description
 - Ji Park, [Final Proposal](https://jiparkitp.tumblr.com/post/635472731802058752/final-project-proposal)
 - Michelle Sun, [Final Proposal](https://docs.google.com/presentation/d/1r4eE9JFqHX_Jnl7v31hZ4ocUiAYWG5Sux2hjv4SA1i8/edit?usp=sharing)
+- Julie Lizardo, [Final Proposal](https://docs.google.com/presentation/d/1krnQ3D7qyeokNvCZP0U7T9YgStsO5o9WoMpkyYe499k/edit?usp=sharing)
