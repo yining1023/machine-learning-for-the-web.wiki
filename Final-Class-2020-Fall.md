@@ -23,6 +23,9 @@ Please document your final assignment on your blog or GitHub pages, and add your
 * Code references: What examples, tutorials, references did you use to create the project? (You must cite the source of any code you use in code comments.
 * Next steps: If you had more time to work on this, what would you do next?
 
+# Feedback google doc
+[Link](https://docs.google.com/document/d/1hmE83hJczXPFfg8mEqe2pfNuTBbXWLP4st31Pp8_lPo/edit?usp=sharing)
+
 # Presentation Schedules
 Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
