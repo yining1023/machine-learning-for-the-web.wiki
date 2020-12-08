@@ -32,7 +32,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:30 Welcome!
 - 6:32 Bilal Sehgol
 - 6:42 Fanyi Pan
-- 6:52 Ji Park
+- 6:52 Ji Park (https://www.jipark.org/), Find a painting (https://jiparkitp.tumblr.com/post/636655121664704512/final-project), This web app uses image recognition to identify the image and matches similar painting from the MET.
 - 7:02 Julie Lizardo
 - 7:12 Pablo Fernandez
 - 7:22 PeiYu(Michelle) Sun
