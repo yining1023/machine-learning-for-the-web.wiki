@@ -36,7 +36,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:02 Julie Lizardo
 - 7:12 Pablo Fernandez
 - 7:22 PeiYu(Michelle) Sun
-- 7:32 Ruilin Huang
+- 7:32 [Ruilin Huang](https://ruilinhuang.com/), [I got nothing to do - a virtual forest where all users become birds](https://editor.p5js.org/hooorae/sketches/dv-mUK7sa)
 
 ### BREAK 7:42 - 7:50 (8 mins)
 
