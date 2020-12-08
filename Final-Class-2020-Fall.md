@@ -43,7 +43,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:50 Yen Chen
 - 8:00 Sihan Zhang
 - 8:10 Jeeyoon Hyun
-- 8:20 Tianjun Wang
+- 8:20 Tianjun Wang [Rest of words](https://www.tiaanjun.com/reswords)
 - 8:30 Philip Cadoux
 - 8:40 Ziyu Gao [ZOOM BYEBYE](https://www.zoe-zg.com/machine-learning-for-the-web/mlew-final-zoom-byebye)
 - 8:50 [KJ Ha](https://www.kyungjooha.com/blog), [Guess the Emoji](https://www.kyungjooha.com/post/guess-the-emoji), An interactive game designed to stimulate logical thinking and agility through an entertaining interface, [Web App](https://guess-the-emoji.glitch.me/), [Live demo](https://youtu.be/AtDdw_fbmN4)
