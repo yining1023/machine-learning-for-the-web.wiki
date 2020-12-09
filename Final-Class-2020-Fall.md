@@ -35,7 +35,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:52 Ji Park (https://www.jipark.org/), Find a painting (https://jiparkitp.tumblr.com/post/636655121664704512/final-project), This web app uses image recognition to identify the image and matches similar painting from the MET.
 - 7:02 Julie Lizardo [Toxic Tweets](https://toxic-tweets.glitch.me/), A website that visualizes and compares the toxicity between 2 groups of real-time tweets containing specific keywords.
 - 7:12 Pablo Fernandez
-- 7:22 PeiYu(Michelle) Sun [Presentation](https://docs.google.com/presentation/d/1rjIDZenw6zDYemRKhwJJ2gjYFFi-Mu6x4v8dhzcuyuk/edit?usp=sharing) || Guitar: [Tuner](https://editor.p5js.org/michellu0929/sketches/X_GCvPXzw) / [Snake Game](https://editor.p5js.org/michellu0929/sketches/0Nn0WU2Ep) || Ukulele: [Tuner](https://editor.p5js.org/michellu0929/sketches/XIuFlshcL) / [Snake Game](https://editor.p5js.org/michellu0929/sketches/YGTwXf88b)
+- 7:22 [PeiYu(Michelle) Sun](http://michellusun.com/), [Presentation](https://docs.google.com/presentation/d/1rjIDZenw6zDYemRKhwJJ2gjYFFi-Mu6x4v8dhzcuyuk/edit?usp=sharing) || Guitar: [Tuner](https://editor.p5js.org/michellu0929/sketches/X_GCvPXzw) / [Snake Game](https://editor.p5js.org/michellu0929/sketches/0Nn0WU2Ep) || Ukulele: [Tuner](https://editor.p5js.org/michellu0929/sketches/XIuFlshcL) / [Snake Game](https://editor.p5js.org/michellu0929/sketches/YGTwXf88b)
 - 7:32 [Ruilin Huang](https://ruilinhuang.com/), [I got nothing to do](https://editor.p5js.org/hooorae/sketches/dv-mUK7sa)  - A virtual forest where all users become birds
 
 ### BREAK 7:42 - 7:50 (8 mins)
