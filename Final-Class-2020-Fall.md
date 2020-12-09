@@ -42,7 +42,7 @@ Please add your name/link to your final project below. This is a random order, f
 
 - 7:50 Yen Chen
 - 8:00 Sihan Zhang
-- 8:10 [Jeeyoon Hyun](https://jeeyoonhyun.com/), Doodlering
+- 8:10 [Jeeyoon Hyun](https://jeeyoonhyun.com/), [Doodlering](https://blog.jeeyoonhyun.com/blog/2020/12/doodlering/)
 - 8:20 Tianjun Wang [Rest of words](https://www.tiaanjun.com/reswords)
 - 8:30 Philip Cadoux
 - 8:40 Ziyu Gao [ZOOM BYEBYE](https://www.zoe-zg.com/machine-learning-for-the-web/mlew-final-zoom-byebye)
