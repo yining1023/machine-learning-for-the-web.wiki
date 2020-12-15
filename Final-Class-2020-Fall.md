@@ -41,7 +41,7 @@ Please add your name/link to your final project below. This is a random order, f
 ### BREAK 7:42 - 7:50 (8 mins)
 
 - 7:50 Yen Chen
-- 8:00 Sihan Zhang
+- 8:00 Sihan Zhang [Music Rings](https://sihanzhang.wixsite.com/myspace/machine-learning-for-the-web)
 - 8:10 [Jeeyoon Hyun](https://jeeyoonhyun.com/), [Doodlering](https://blog.jeeyoonhyun.com/blog/2020/12/doodlering/)
 - 8:20 Tianjun Wang [Rest of words](https://www.tiaanjun.com/reswords)
 - 8:30 Philip Cadoux [Pixel Topographies](https://philipcadoux.netlify.app/admin/#/collections/blog/entries/machine-learning-for-the-web-final), Pixel Topographies uses machine learning to generate elevation maps based on Connecticut topography, then creates a tangible 3D representation of that data
