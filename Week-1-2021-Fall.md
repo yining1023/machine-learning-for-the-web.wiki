@@ -1,7 +1,7 @@
 # Homework:
 
 - Video: 
-  - [Intro to ml5](https://www.youtube.com/watch?v=yNkAuWz5lnY)
+  - [Intro to ml5](https://www.youtube.com/watch?v=jmznx0Q1fP0&t=0s)
   - [Image classifier with ml5 and MobileNet](https://www.youtube.com/watch?v=yNkAuWz5lnY)
 - Coding:
   - Build on top of the [image classifier example](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week1-intro/imageClassification-ml5/ImageClassification_Video)([demo](https://yining1023.github.io/machine-learning-for-the-web/week1-intro/imageClassification-ml5/ImageClassification_Video/)) from the coding session. Publish it on your blog / GitHub. Add your homework link to the list below.
