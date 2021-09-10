@@ -3,10 +3,11 @@
   - [How to build a Teachable Machine with TensorFlow.js](https://beta.observablehq.com/@nsthorat/how-to-build-a-teachable-machine-with-tensorflow-js)
 
 - Video:
+  - [Teachable Machine 1: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
   - Coding train: ml5.js: KNN Classification [part 1- 3](https://youtu.be/KTNqXwkLuM4)
 
 - Coding:
-  - Add new outputs to the KNN Image Classifier example, mix it with videos, games, or physical computing. Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link below.
+  - Add new outputs to the Image Classifier example, mix it with videos, games, or physical computing. Publish your project on p5 web editor, GitHub or your own blog, or record a video and put it on your blog. Add your project link below.
 
 # See demos live
 - [Teachable Machine Video](https://yining1023.github.io/machine-learning-for-the-web/week2-imageClassifier/teachableMachineImage)
@@ -38,7 +39,7 @@
 - ML books 
   - [Make Your Own Neural Network](https://www.amazon.com/Make-Your-Own-Neural-Network-ebook/dp/B01EER4Z4G)
   - [Deep Learning](https://www.deeplearningbook.org/)
-- ml5js email group: ml5@itp.nyu.edu, ml5 slack: ml5js.slack.com
+- ml5js email group: ml5@itp.nyu.edu
 
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
