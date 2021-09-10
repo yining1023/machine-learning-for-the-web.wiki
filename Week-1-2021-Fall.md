@@ -58,5 +58,5 @@ When the user shows the object as indicated by the computer, it will show "you d
 
 - Todd, mobilenet's sus (https://raretoddgit.github.io/confidence-level/ml4w%20image%20classifier/), Highlighting MobileNet's Uncertainty. Read more [here](https://github.com/raretoddgit/confidence-level). 
 
-- Michael, [Puase Music when incoming call](https://github.com/Michou828/MachineLearning4Web), Pause the music when a phone is detected
+- Michael, [Incoming Call](https://github.com/Michou828/MachineLearning4Web), Pause the music when a phone is detected
 
