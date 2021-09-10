@@ -62,6 +62,8 @@ When the user shows the object as indicated by the computer, it will show "you d
 
 - Nart, [PlaneDrawing](https://github.com/quavaro/planeDrawing), Draw using the exhaust of a plane, and ML5 will judge how good of a plane-exhaust-illustrator you are.
 
+-Shaurya , Dive! https://editor.p5js.org/ShauryaSeth/full/QTkfqk2w4
+
 - Zairan, [Emoji Filter](https://editor.p5js.org/Zairan/sketches/U5I59RxbW), detects some poses
 - Funzo, https://preview.p5js.org/fc1539/present/u6dowA8W-, write a random poem.
 - Wendy, https://brave-dinghy-437.notion.site/Classifying-Emotional-Poses-a7e57a61e8d448149575ad05b64a8b02, classify 4 emotional poses.
