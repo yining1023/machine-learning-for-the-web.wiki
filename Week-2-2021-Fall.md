@@ -39,7 +39,7 @@
 - ML books 
   - [Make Your Own Neural Network](https://www.amazon.com/Make-Your-Own-Neural-Network-ebook/dp/B01EER4Z4G)
   - [Deep Learning](https://www.deeplearningbook.org/)
-- ml5js email group: ml5@itp.nyu.edu
+- ml5js email group: ml5@itp.nyu.edu, [ml5js Discord](https://discord.gg/3me7WMc6rf)
 
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
