@@ -60,3 +60,4 @@ When the user shows the object as indicated by the computer, it will show "you d
 
 - Michael, [Incoming Call](https://github.com/Michou828/MachineLearning4Web), Pause the music when a phone is detected
 
+- Nart, [PlaneDrawing](https://github.com/quavaro/planeDrawing), Draw using the exhaust of a plane, and ML5 will judge how good of a plane-exhaust-illustrator you are.
