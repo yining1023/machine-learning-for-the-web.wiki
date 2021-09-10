@@ -51,3 +51,5 @@ You can -
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 
+- Mingxi Xu, [cross-arm detection by posNet](https://wp.nyu.edu/mingximoremore/2021/09/10/week1-post-cross-arm-detection/), it detects your cross-arm!
+
