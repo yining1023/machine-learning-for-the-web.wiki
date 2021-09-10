@@ -54,4 +54,5 @@ You can -
 - Mingxi Xu, [cross-arm detection by posNet](https://wp.nyu.edu/mingximoremore/2021/09/10/week1-post-cross-arm-detection/), it detects your cross-arm!
 - Yilin Zou https://preview.p5js.org/yilinzou/present/8sBkQabBd 
 When the user shows the object as indicated by the computer, it will show "you did it". Also, you can click to change the instruction.
+- Jenny, Rock Paper Scissors ✊🏼🤚🏼✌🏼👾 https://jennywangyw.wixsite.com/nyuitp/post/week-1-rock-paper-scissor-game-with-teachable-machine-ml5 
 
