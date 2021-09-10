@@ -65,4 +65,4 @@ When the user shows the object as indicated by the computer, it will show "you d
 - Funzo, https://preview.p5js.org/fc1539/present/u6dowA8W-, write a random poem.
 - Wendy, https://brave-dinghy-437.notion.site/Classifying-Emotional-Poses-a7e57a61e8d448149575ad05b64a8b02, classify 4 emotional poses.
 - Shaurya , Dive! https://editor.p5js.org/ShauryaSeth/full/QTkfqk2w4
-- Lenin , [Stop]https://editor.p5js.org/lenincompres/sketches/QYDrF7SgU
+- Lenin , [Stop](https://editor.p5js.org/lenincompres/sketches/QYDrF7SgU)
