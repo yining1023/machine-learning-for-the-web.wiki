@@ -66,3 +66,4 @@ When the user shows the object as indicated by the computer, it will show "you d
 - Wendy, https://brave-dinghy-437.notion.site/Classifying-Emotional-Poses-a7e57a61e8d448149575ad05b64a8b02, classify 4 emotional poses.
 - Shaurya , Dive! https://editor.p5js.org/ShauryaSeth/full/QTkfqk2w4
 - Lenin , [Stop](https://editor.p5js.org/lenincompres/sketches/QYDrF7SgU)
+- Sara , [speaking emoji](https://github.com/rohsara/ml1-wk1-image-classifier)
