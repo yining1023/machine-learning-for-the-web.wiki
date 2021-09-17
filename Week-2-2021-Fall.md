@@ -43,3 +43,4 @@
 
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Mingxi Xu, [Cocktail Classifier](https://wp.nyu.edu/mingximoremore/2021/09/17/462/), Teacheable machine to recognize 5 classic cocktails
