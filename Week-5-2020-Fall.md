@@ -1,4 +1,6 @@
 # Homework:
+- Video:
+  - [ml5.js: Sound Classification](https://www.youtube.com/watch?v=cO4UP2dX944)
 - Coding:
   - Build an interactive browser experiment related to sound data, with an Arduino component(optional).
   - Publish your project on GitHub or your own blog, or record a video and put it on your blog. Add your project link below.
