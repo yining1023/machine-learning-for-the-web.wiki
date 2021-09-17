@@ -41,6 +41,7 @@
 - [AR Body Filter](https://sheeborshee.com/AR-body-filters-2019)
 - [Amazing Art Installation Turns You Into A Bird | Chris Milk "The Treachery of Sanctuary"](https://www.youtube.com/watch?v=_2kZdl8hs_s)
 - [Puppet Parade - Interactive Kinect Puppets](https://vimeo.com/34824490)
+- [ballet rotoscope](https://www.youtube.com/watch?v=yzJk6ww3LD0)
 
 # Questions?
 
