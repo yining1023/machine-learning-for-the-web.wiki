@@ -48,3 +48,4 @@
 - Sara, [Flappy Bird ](https://github.com/rohsara/ml-wk2-knn-classifier), Teachable machine pose project
 - Zairan, Wheel of Fortune(https://editor.p5js.org/Zairan/sketches/HdwH2XR8H), See your fortune!
 - Nart, [TM_Drive](https://editor.p5js.org/quavaro/sketches/_-Mh6iDw2), an attempt to use Teachable Machine to enable you to use a paper (right side black, left side white) as a steering wheel in a 3D environment. Turn the paper left and lean to turn left. Turn the paper right and lean right to turn right. Hold the paper straight and sit in the middle to go straight. Put the paper down to stop.
+-Shaurya, https://wp.nyu.edu/tischschoolofthearts-shauryase/sonic-seasoning-in-fruits-and-vegetables/
