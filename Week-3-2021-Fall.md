@@ -4,9 +4,8 @@
   - [Introducing BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js](https://medium.com/tensorflow/introducing-bodypix-real-time-person-segmentation-in-the-browser-with-tensorflow-js-f1948126c2a0)
   - [On-device, Real-time Body Pose Tracking with MediaPipe BlazePose](https://ai.googleblog.com/2020/08/on-device-real-time-body-pose-tracking.html)
 
-- Playlist:
+- Video:
   - [ml5.js Pose Estimation with PoseNet](https://www.youtube.com/watch?v=OIo-DIOkNVg)
-  - [ml5.js: Pose Classification with PoseNet and ml5.neuralNetwork()](https://www.youtube.com/watch?v=FYgYyq-xqAw)
 
 - Coding:
   - Build an interactive browser experiment on Webcam Poses data
