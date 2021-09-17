@@ -5,7 +5,6 @@
   - [On-device, Real-time Body Pose Tracking with MediaPipe BlazePose](https://ai.googleblog.com/2020/08/on-device-real-time-body-pose-tracking.html)
 
 - Playlist:
-  - [Hour of Code with p5.js and PoseNet](https://youtu.be/EA3-k9mnLHs)
   - [ml5.js Pose Estimation with PoseNet](https://www.youtube.com/watch?v=OIo-DIOkNVg)
   - [ml5.js: Pose Classification with PoseNet and ml5.neuralNetwork()](https://www.youtube.com/watch?v=FYgYyq-xqAw)
 
