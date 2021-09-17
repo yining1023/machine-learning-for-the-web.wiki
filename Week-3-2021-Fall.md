@@ -3,6 +3,7 @@
   - [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)
   - [Introducing BodyPix: Real-time Person Segmentation in the Browser with TensorFlow.js](https://medium.com/tensorflow/introducing-bodypix-real-time-person-segmentation-in-the-browser-with-tensorflow-js-f1948126c2a0)
   - [On-device, Real-time Body Pose Tracking with MediaPipe BlazePose](https://ai.googleblog.com/2020/08/on-device-real-time-body-pose-tracking.html)
+  - [ml5.js: Pose Classification with PoseNet and ml5.neuralNetwork()](https://www.youtube.com/watch?v=FYgYyq-xqAw)
 
 - Playlist:
   - [Hour of Code with p5.js and PoseNet](https://youtu.be/EA3-k9mnLHs)
