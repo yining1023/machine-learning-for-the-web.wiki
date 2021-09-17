@@ -44,3 +44,4 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Mingxi Xu, [Cocktail Classifier](https://wp.nyu.edu/mingximoremore/2021/09/17/462/), Teacheable machine to recognize 5 classic cocktails
+- Yilin Zou，gesture dance https://preview.p5js.org/yilinzou/present/CIYest_Qy It uses teachable machine to recognize dance gestures(lower the music first, it's a bit loud).
