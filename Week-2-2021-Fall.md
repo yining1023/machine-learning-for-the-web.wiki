@@ -52,3 +52,4 @@
 - Youming, [TensorFlow text toxicity](https://www.youtube.com/watch?v=76fiD5DvzeQ&ab_channel=TheCodingTrain)
 - Marcel Wang, (https://editor.p5js.org/MarcelWang/full/H_MGhlYZ7)
 - Funzo, https://editor.p5js.org/fc1539/sketches/Vs0SWhsOz
+- Jenny https://jennywangyw.wixsite.com/nyuitp/post/week-2-practice-tm-image-classifier 
