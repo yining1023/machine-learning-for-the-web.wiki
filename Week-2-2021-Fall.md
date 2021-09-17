@@ -53,3 +53,4 @@
 - Marcel Wang, (https://editor.p5js.org/MarcelWang/full/H_MGhlYZ7)
 - Funzo, https://editor.p5js.org/fc1539/sketches/Vs0SWhsOz
 - Jenny https://jennywangyw.wixsite.com/nyuitp/post/week-2-practice-tm-image-classifier 
+- Wendy https://brave-dinghy-437.notion.site/Ballet-Arm-Movements-a0f24368d05743619807b169eb50bcd2 
