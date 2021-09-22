@@ -6,6 +6,9 @@
 
 - Video:
   - [ml5.js Pose Estimation with PoseNet](https://www.youtube.com/watch?v=OIo-DIOkNVg)
+  - [tfjs toxicity model demo in p5js](https://editor.p5js.org/yining/sketches/h336DdIAG)
+  - [Magenta.js](https://magenta.tensorflow.org/js-announce)
+  - Teachable machine on pose: [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week3-pose/teachableMachinePoses) not using ml5, only teachable machine pose library and p5js.
 
 - Coding:
   - Build an interactive browser experiment on Webcam Poses data
