@@ -50,6 +50,6 @@
 - [ballet rotoscope](https://www.youtube.com/watch?v=yzJk6ww3LD0)
 
 # Questions?
-
+- p5 play sprite animation: https://molleindustria.github.io/p5.play/examples/index.html?fileName=sprite3.js
 
 # Add your name / link to your assignment below
