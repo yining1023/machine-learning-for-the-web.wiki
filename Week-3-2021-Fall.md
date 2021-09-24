@@ -56,5 +56,5 @@
 - Teachable machine on pose: [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week3-pose/teachableMachinePoses) not using ml5, only teachable machine pose library and p5js.
 
 # Add your name / link to your assignment below
-Yilin Zou https://preview.p5js.org/yilinzou/present/js3JJ2s8L (The monster will change when you hold both of your arms up, be careful on the volume!)
+- Yilin Zou https://preview.p5js.org/yilinzou/present/js3JJ2s8L (The monster will change when you hold both of your arms up, be careful on the volume!)
 - Marcel https://editor.p5js.org/MarcelWang/full/YtEhlQUyu
