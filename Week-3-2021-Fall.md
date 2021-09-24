@@ -64,3 +64,4 @@
 - Sara, [body as beat player](https://github.com/rohsara/ml-wk3-beat-body)
 - Nart, [Using BlazePose to move a 3d Model](https://quavaro.github.io/blazepose-3d/)
 - Youming, [Stick man pose](https://yzhang33.github.io/stickman.github.io/), [code](https://github.com/yzhang33/stickman.github.io)
+- Jenny, human alphabet log in password https://jennywangyw.wixsite.com/nyuitp/post/human-alphabet-log-in-password 
