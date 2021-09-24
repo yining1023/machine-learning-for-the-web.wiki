@@ -67,3 +67,4 @@
 - Youming, [Stick man pose](https://yzhang33.github.io/stickman.github.io/), [code](https://github.com/yzhang33/stickman.github.io)
 - Jenny, human alphabet log in password https://jennywangyw.wixsite.com/nyuitp/post/human-alphabet-log-in-password
 - Zairan, https://editor.p5js.org/Zairan/sketches/7bPCNPTmr (angel shoots at devils) 
+- Lenin, [Pearl game](https://editor.p5js.org/lenincompres/sketches/xbZOmyiD0)
