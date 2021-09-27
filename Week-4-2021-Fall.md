@@ -15,15 +15,18 @@
 - Face Mesh
   - [Facemesh_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Facemesh/Facemesh_Image)
   - [Facemesh_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Facemesh/Facemesh_Webcam)
+  - [Cat face filter](https://neon-scintillating-harpymimus.glitch.me/), [code](https://github.com/yining1023/cat-filter/tree/main)
 - HandPose
   - [Handpose_Image](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Handpose/Handpose_Image)
   - [Handpose_Webcam](https://yining1023.github.io/machine-learning-for-the-web/face-hand/Handpose/Handpose_Webcam)
+  - [Handpost multiple hands with mediapipe](https://editor.p5js.org/yining/sketches/cME_7BnLW)
 - Training hand pose model
     - Hand pose tracking + KNN Classification, [p5 web editor code](https://editor.p5js.org/yining/sketches/uUwg0z9Z5), [demo video](https://www.loom.com/share/f81cf908e5b7404ba0071902019d67c2)
     - Hand pose tracking + Neural Network, [demo video](https://www.loom.com/share/420fa5941dea411491af817011622c86)
       - [Collect data](https://editor.p5js.org/yining/sketches/dCoPm-Opb)
       - [Train the model](https://editor.p5js.org/yining/sketches/IrBFfXbSF)
       - [Run the model](https://editor.p5js.org/yining/sketches/6cFF9-L-Z)
+
 
 # Resource
 - [ml5js - faceapi](https://learn.ml5js.org/#/reference/face-api)
