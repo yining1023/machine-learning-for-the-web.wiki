@@ -52,3 +52,4 @@
 - [Yilin](https://preview.p5js.org/yining/present/Zk2RsOtAt)
 - Youming [doodleface](https://yzhang33.github.io/doodleface.github.io/)
 - Sara [Solfege Hand Sign (ASL) player](https://github.com/rohsara/deaf-tone-reboot)
+- Wendy [Show Yourself Some Love] https://editor.p5js.org/wwendy/sketches/kunakweKH
