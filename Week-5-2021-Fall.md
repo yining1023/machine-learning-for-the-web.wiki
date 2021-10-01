@@ -13,9 +13,9 @@
   * [p5 Speech Single Recognition](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/p5Speech/Simple-Recignition)
   * [p5 Speech Speech Synthesis](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/p5Speech/Speech-Synthesis)
   * [Sound Classifier Speechcommand](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/SoundClassification_speechcommand)
-  * [PitchDetection](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/PitchDetection/PitchDetection)
-  * [PitchDetection Game](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/PitchDetection/PitchDetection_Game)
-  * [PitchDetection Piano](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/PitchDetection/PitchDetection_Piano)
+  * [PitchDetection](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/PitchDetection/PitchDetection), https://editor.p5js.org/ml5/sketches/PitchDetection
+  * [PitchDetection Game](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/PitchDetection/PitchDetection_Game), https://editor.p5js.org/ml5/sketches/PitchDetection_Game
+  * [PitchDetection Piano](https://yining1023.github.io/machine-learning-for-the-web/week4-soundClassifier/PitchDetection/PitchDetection_Piano), https://editor.p5js.org/ml5/sketches/PitchDetection_Piano
 
 ## Links
 - [p5 speech](https://idmnyu.github.io/p5.js-speech/)
