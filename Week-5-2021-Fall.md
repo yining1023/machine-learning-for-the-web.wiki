@@ -34,3 +34,4 @@
 # Add your name / link to your assignment below
 * youming [clappy brid](https://editor.p5js.org/yzhang33/sketches/Ourl0Kmk6)
 * Nart [speech synthesis experiments](https://wp.nyu.edu/nart/2021/10/08/the-difficulty-with-speech-synthesis/)
+* Mingxi - [Dual-hand Rock, Paper, Scissor](https://typhoon-archeology-7d7.notion.site/ML4WEB-Dual-Hand-Doc-c804039553f34851a4a229cc9bf9aa54)
