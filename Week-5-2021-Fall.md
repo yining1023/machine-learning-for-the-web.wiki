@@ -37,4 +37,4 @@
 * Mingxi - [Dual-hand Rock, Paper, Scissor](https://typhoon-archeology-7d7.notion.site/ML4WEB-Dual-Hand-Doc-c804039553f34851a4a229cc9bf9aa54)
 * Shaurya - [Teachable 'Dog'] https://wp.nyu.edu/tischschoolofthearts-shauryase/teachable-dog/
 * marcel - (https://preview.p5js.org/MarcelWang/present/-JzBs6Ku6)
-* Yilin - https://www.notion.so/Machine-Learning-week5-project-Not-finished-yet-c0681aa500004be5ad5ae978367e57f6(not finished yet)
+* Yilin - https://www.notion.so/Machine-Learning-week5-project-Not-finished-yet-c0681aa500004be5ad5ae978367e57f6.   (not finished yet)
