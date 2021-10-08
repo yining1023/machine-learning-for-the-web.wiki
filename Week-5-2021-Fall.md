@@ -36,3 +36,4 @@
 * Nart [speech synthesis experiments](https://wp.nyu.edu/nart/2021/10/08/the-difficulty-with-speech-synthesis/)
 * Mingxi - [Dual-hand Rock, Paper, Scissor](https://typhoon-archeology-7d7.notion.site/ML4WEB-Dual-Hand-Doc-c804039553f34851a4a229cc9bf9aa54)
 * Shaurya - [Teachable 'Dog'] https://wp.nyu.edu/tischschoolofthearts-shauryase/teachable-dog/
+* marcel - (https://preview.p5js.org/MarcelWang/present/-JzBs6Ku6)
