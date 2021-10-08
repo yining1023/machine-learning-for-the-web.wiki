@@ -10,6 +10,10 @@
 - [Photo Styles Transfer with Runway](https://yining1023.github.io/machine-learning-for-the-web/week5-styleTransfer/photostylestansfer/) (Need to open Runway, and run 'FastPhotoStyle' model on localhost:8000)
 - [AdainStyleTransfer and bodyPix with Runway](https://yining1023.github.io/machine-learning-for-the-web/week5-styleTransfer/photostylestansfer/) (Need to host AdainStyleTransfer model in Runway, and change the model url and auth in the code)
 
+# Style Transfer projects
+- [Cubist Mirror](https://genekogan.com/works/style-transfer/)
+- [Anime/Manga-Style Filter with PoseNet and Style Transfer](https://blog.jzhong.today/mlforweb/Final-Anime-Filter/)
+
 # Resource:
 - [ml5js style transfer pre-trained models](https://github.com/ml5js/ml5-data-and-models/tree/master/models/style-transfer)
 - [Google Colab](https://colab.research.google.com/)
