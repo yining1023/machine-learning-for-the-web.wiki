@@ -39,3 +39,4 @@
 * marcel - (https://preview.p5js.org/MarcelWang/present/-JzBs6Ku6)
 * Yilin - https://www.notion.so/Machine-Learning-week5-project-Not-finished-yet-c0681aa500004be5ad5ae978367e57f6.   (not finished yet)
 * jenny https://jennywangyw.wixsite.com/nyuitp/post/sound-classifier-with-tm Sounds classifier with TM + Servo (class tutorial) 
+* Sara - [Squat Game](https://github.com/rohsara/ml-wk5-squat-game) 
