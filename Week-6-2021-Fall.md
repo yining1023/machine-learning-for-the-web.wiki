@@ -27,4 +27,5 @@
 [Yilin Zou](https://www.notion.so/style-transfer-46fbc87c466441f492b617a8d92dcd35)
 
 [Zairan](https://zairanww.github.io/yeah/)
+
 Sara [simple copy of the wave style-transfer (used the pre-trained)](https://rohsara.github.io/ml-wk6-style-transfer/)
