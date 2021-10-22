@@ -37,3 +37,4 @@
 - Sara, [Trying out RunwayML](https://wp.nyu.edu/sararo/2021/10/22/ml-7-runwayml/), trying out a few model on RunwayML
 - Mingxi, [Just Something Weird](https://typhoon-archeology-7d7.notion.site/ML4WEB-Week-7-95cec2eaefb64ed7986e9ee9dbb47da7)
 - Wendy, [Runway Models](https://brave-dinghy-437.notion.site/Runway-Models-6a46a7ee859f4be7b3392aace68d0ebd)
+- Nart, [Experiments with Text Generation in RunwayML](https://wp.nyu.edu/nart/2021/10/22/experiment-with-text-generation-in-runwayml/)
