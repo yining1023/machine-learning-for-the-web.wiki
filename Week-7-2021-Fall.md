@@ -39,3 +39,4 @@
 - Wendy, [Runway Models](https://brave-dinghy-437.notion.site/Runway-Models-6a46a7ee859f4be7b3392aace68d0ebd)
 - Nart, [Experiments with Text Generation in RunwayML](https://wp.nyu.edu/nart/2021/10/22/experiment-with-text-generation-in-runwayml/)
 - Marcel, [play with Deoldify model](https://maaarcel.notion.site/week7-Runway-cc416a800c6b4dd1ab7aa88846b35601)
+- jenny (tried out a few models https://jennywangyw.wixsite.com/nyuitp/post/stylegan)
