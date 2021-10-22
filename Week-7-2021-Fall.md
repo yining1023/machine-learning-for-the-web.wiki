@@ -35,3 +35,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Sara, [Trying out RunwayML](https://wp.nyu.edu/sararo/2021/10/22/ml-7-runwayml/), trying out a few model on RunwayML
+- Mingxi, [Just Something Weird](https://typhoon-archeology-7d7.notion.site/ML4WEB-Week-7-95cec2eaefb64ed7986e9ee9dbb47da7)
