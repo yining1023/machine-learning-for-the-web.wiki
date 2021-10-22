@@ -34,3 +34,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Sara, [Trying out RunwayML](https://wp.nyu.edu/sararo/2021/10/22/ml-7-runwayml/), trying out a few model on RunwayML
