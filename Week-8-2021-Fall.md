@@ -25,3 +25,4 @@
 - Zairan, StyleGAN(https://liuzairanww.notion.site/StyleGAN-e87e7c3990dc4e6c8a100868c3f48b09)
 - Nart, [Blue Note Album Covers](https://wp.nyu.edu/nart/2021/10/29/training-a-runwayml-model-to-generate-blue-note-album-covers/)
 - Sara, [Space latency walk](https://wp.nyu.edu/sararo/2021/10/29/ml-8-image-synthesis-with-runwayml/)
+- Aike (https://www.notion.so/RunwayML-StyleGan-Experiements-4af7eb1274694d16b70c17a376b01853) (https://www.notion.so/One-Acacia-Tree-Savanah-StyleGan-49fb75bacb63434aba40169c2bea7a1e)
