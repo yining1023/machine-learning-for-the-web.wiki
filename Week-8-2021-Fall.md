@@ -22,3 +22,4 @@
 - Mingxi, [Inkwash flowers](https://typhoon-archeology-7d7.notion.site/ML4WEB-8-673d0ff1f60d40d9a328ccbfdf7b06d9)
 - Yilin https://uttermost-lentil-e0b.notion.site/homework-week7-b6d1797a4f2647ec80f7ec1941fa985b
 - Youming, [GAN](https://colab.research.google.com/drive/1tWrVbyri0x8EVpg5jJgSU-MOIXlAGa7x?usp=sharing)
+- Zairan, StyleGAN(https://liuzairanww.notion.site/StyleGAN-e87e7c3990dc4e6c8a100868c3f48b09)
