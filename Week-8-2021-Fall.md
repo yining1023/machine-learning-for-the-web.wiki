@@ -23,3 +23,4 @@
 - Yilin https://uttermost-lentil-e0b.notion.site/homework-week7-b6d1797a4f2647ec80f7ec1941fa985b
 - Youming, [GAN](https://colab.research.google.com/drive/1tWrVbyri0x8EVpg5jJgSU-MOIXlAGa7x?usp=sharing)
 - Zairan, StyleGAN(https://liuzairanww.notion.site/StyleGAN-e87e7c3990dc4e6c8a100868c3f48b09)
+- Nart, [Blue Note Album Covers](https://wp.nyu.edu/nart/2021/10/29/training-a-runwayml-model-to-generate-blue-note-album-covers/)
