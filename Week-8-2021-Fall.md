@@ -27,3 +27,4 @@
 - Sara, [Space latency walk](https://wp.nyu.edu/sararo/2021/10/29/ml-8-image-synthesis-with-runwayml/)
 - Aike (https://www.notion.so/RunwayML-StyleGan-Experiements-4af7eb1274694d16b70c17a376b01853) (https://www.notion.so/One-Acacia-Tree-Savanah-StyleGan-49fb75bacb63434aba40169c2bea7a1e)
 - [Audio Reactive StyleGAN](https://colab.research.google.com/drive/1Y1THK-PGU1MGWNen4XpgCxAKuZ6HtYYn?usp=sharing)
+- Wendy, [Generated Marine Creatures](https://brave-dinghy-437.notion.site/StyleGAN-Generated-Marine-Creatures-dba517e074e44fd8b07abdeaad166b12)
