@@ -33,4 +33,5 @@
 # Add your name / link to your assignment below
 
 * Jenny https://jennywangyw.wixsite.com/nyuitp/post/dating-advice-text-generator 
+* Wendy https://brave-dinghy-437.notion.site/Machine-Poetry-8e897c6896b446baa9046d431aecd0b0
 
