@@ -34,4 +34,5 @@
 
 * Jenny https://jennywangyw.wixsite.com/nyuitp/post/dating-advice-text-generator 
 * Wendy https://brave-dinghy-437.notion.site/Machine-Poetry-8e897c6896b446baa9046d431aecd0b0
+* Nart [Ad Slogan poem model](https://wp.nyu.edu/nart/2021/11/05/building-an-advertising-slogan-dataset-and-gpt-2-model/)
 
