@@ -1,8 +1,9 @@
 # Homework:
 
 - Build an interactive sketch with Text data, using word2Vec, universal sentence encoder, sentiment, CharRNN, GPT-2 model
-- Or Train your own GPT-2 model, document your training process, how did you collect the data, what is the result.
+- Or train your own GPT-2 model, document your training process, how did you collect the data, what is the result.
 
+ 
 ### Where to find data
 - [Free eBooks - Project Gutenberg](https://www.gutenberg.org/)
 - [All the news - Kaggle](https://www.kaggle.com/snapcrack/all-the-news)
