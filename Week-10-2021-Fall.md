@@ -12,6 +12,7 @@
   - What kind of data do you need?
   - What's the input and output of your Neural Network?
   - Does it work well? How can we improve this Neural Network?
+- Or start thinking about [final project idea](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-9-2021-Fall), document it on your blog
 
 - Add your blog/project link below
 
