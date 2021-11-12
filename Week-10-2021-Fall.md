@@ -46,3 +46,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Youming, [regonize handwriting](https://colab.research.google.com/drive/15q7uAtOwgmkUL-7bjjtdHJBHhUYW9wr_?usp=sharing)
+- Zairan, [Final Ideas](https://liuzairanww.notion.site/Final-Ideas-7db00868681c4f4295320703fc1de5d8)
