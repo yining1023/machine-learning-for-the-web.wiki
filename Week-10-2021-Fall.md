@@ -48,3 +48,4 @@
 - Youming, [regonize handwriting](https://colab.research.google.com/drive/15q7uAtOwgmkUL-7bjjtdHJBHhUYW9wr_?usp=sharing)
 - Zairan, [Final Ideas](https://liuzairanww.notion.site/Final-Ideas-7db00868681c4f4295320703fc1de5d8)
 - Wendy, [Final project proposal](https://brave-dinghy-437.notion.site/Generated-Poems-Illustrated-by-AttnGAN-94d3b145188b42718e0e88ca2d16498a)
+- Sara, [Final Idea](https://wp.nyu.edu/sararo/2021/11/12/ml-10-final-idea/)
