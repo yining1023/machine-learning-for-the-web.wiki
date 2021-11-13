@@ -49,3 +49,4 @@
 - Zairan, [Final Ideas](https://liuzairanww.notion.site/Final-Ideas-7db00868681c4f4295320703fc1de5d8)
 - Wendy, [Final project idea](https://brave-dinghy-437.notion.site/Generated-Poems-Illustrated-by-AttnGAN-94d3b145188b42718e0e88ca2d16498a)
 - Sara, [Final Idea](https://wp.nyu.edu/sararo/2021/11/12/ml-10-final-idea/)
+- Yilin https://www.notion.so/Final-Project-830e5083795e42c8b6c1f52b27aad947
