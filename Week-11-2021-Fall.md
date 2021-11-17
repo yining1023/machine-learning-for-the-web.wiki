@@ -81,4 +81,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - tf.js [models](https://github.com/tensorflow/tfjs-models)
 
 # Add your name/link to your final proposal below
-- Your name, [Project name](Project Link), Project Description\
+- Your name, [Project name](Project Link), Project Description
