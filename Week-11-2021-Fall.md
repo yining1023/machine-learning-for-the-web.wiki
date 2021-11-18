@@ -82,3 +82,24 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
+
+----- 6:40 pm
+- Aike
+- Funzo
+- Lenin
+- Wendy
+- Mingxi
+- Nart
+- Sara
+- Todd
+
+----- 8:00 - 8:05 pm Break
+
+- Yilin
+- Marcel
+- Jenny
+- Youming
+- Zairan
+- Michael
+- ZiXun
+- Shaurya
