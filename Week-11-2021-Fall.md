@@ -90,7 +90,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Wendy
 - Mingxi
 - Nart
-- Sara
+- Sara, [Slides](https://docs.google.com/presentation/d/1T5ZbK979muvHKa4qJVVfLUSfVxb9us8YKa4c-gLWadc/edit?usp=sharing), Roommate compatibility ML (Universal Sentence Encoder) 
 - Todd
 
 ----- 8:00 - 8:05 pm Break
