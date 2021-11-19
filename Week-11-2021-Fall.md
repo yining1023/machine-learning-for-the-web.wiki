@@ -85,7 +85,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 ----- 6:40 pm
 - Aike
-- Funzo
+- Funzo [blog](https://www.notion.so/funzocheng/Final-Project-Proposal-647c2169576a47c29471d07045f1e006)
 - Lenin
 - Wendy [blog](https://www.notion.so/Final-Project-Proposal-7da22a86d96f494bbdec740e31afca4d)
 - Mingxi, [deck](https://docs.google.com/presentation/d/1OIunQ6CWKGlBoaTbyJBuhAsDmGfMYlHk9akxOJUaEDA/edit?usp=sharing)
