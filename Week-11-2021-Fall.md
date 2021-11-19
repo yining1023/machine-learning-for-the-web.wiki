@@ -96,7 +96,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 ----- 8:00 - 8:05 pm Break
 
 - Yilin
-- Marcel
+- Marcel [blog](https://maaarcel.notion.site/week11-Final-Project-Idea-10a54c5b1b114d8da846df0364059e2c)
 - Jenny https://jennywangyw.wixsite.com/nyuitp/post/final-project-ideation-ml-hand-held 
 - Youming
 - Zairan
