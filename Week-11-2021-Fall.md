@@ -88,7 +88,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Funzo
 - Lenin
 - Wendy
-- Mingxi
+- Mingxi, [deck](https://docs.google.com/presentation/d/1OIunQ6CWKGlBoaTbyJBuhAsDmGfMYlHk9akxOJUaEDA/edit?usp=sharing)
 - Nart, [Blog Post](https://wp.nyu.edu/nart/2021/11/19/final-proposal-ideas/)
 - Sara, [Slides](https://docs.google.com/presentation/d/1T5ZbK979muvHKa4qJVVfLUSfVxb9us8YKa4c-gLWadc/edit?usp=sharing), Roommate compatibility ML (Universal Sentence Encoder) 
 - Todd, Courtcatenate,  [Slides](https://docs.google.com/presentation/d/1D64xlMZDkpsuS734aIjZFMPvPPydLzH5jdQeXFdL5kc/edit?usp=sharing)
