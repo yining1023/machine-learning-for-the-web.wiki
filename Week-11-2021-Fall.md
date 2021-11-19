@@ -97,7 +97,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 - Yilin
 - Marcel
-- Jenny
+- Jenny https://jennywangyw.wixsite.com/nyuitp/post/final-project-ideation-ml-hand-held 
 - Youming
 - Zairan
 - Michael
