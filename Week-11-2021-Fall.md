@@ -91,7 +91,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Mingxi
 - Nart
 - Sara, [Slides](https://docs.google.com/presentation/d/1T5ZbK979muvHKa4qJVVfLUSfVxb9us8YKa4c-gLWadc/edit?usp=sharing), Roommate compatibility ML (Universal Sentence Encoder) 
-- Todd
+- Todd, Courtcatenate,  [Slides](https://docs.google.com/presentation/d/1D64xlMZDkpsuS734aIjZFMPvPPydLzH5jdQeXFdL5kc/edit?usp=sharing)
 
 ----- 8:00 - 8:05 pm Break
 
