@@ -1,4 +1,4 @@
-Final assignment presentations are on Tuesday, Dec 8th, at 6:40 - 9:10 pm. Everyone will have 10 mins to present their project and get some feedback from the guests. Here a list of things to talk about during the presentation:
+Final assignment presentations are on Friday, Dec 10th, at 6:40 - 9:10 pm. Everyone will have 10 mins to present their project and get some feedback from the guests. Here a list of things to talk about during the presentation:
 
 Your name and background
 Your idea, a brief description of your final project
