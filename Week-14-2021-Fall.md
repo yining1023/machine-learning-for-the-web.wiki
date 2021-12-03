@@ -27,18 +27,18 @@ Presentation Schedules
 Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 
 [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
-6:30 Welcome!
-6:32 
-6:42 
-6:52 
-7:02 
-7:12 
-7:22 
-7:32 
-7:50 
-8:00 
-8:10 
-8:20 
-8:30 
-8:40 
-8:50 
+- 6:30 Welcome!
+- 6:32 
+- 6:42 
+- 6:52 
+- 7:02 
+- 7:12 
+- 7:22 
+- 7:32 
+- 7:50 
+- 8:00 
+- 8:10 
+- 8:20 
+- 8:30 
+- 8:40 
+- 8:50 
