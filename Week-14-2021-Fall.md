@@ -29,6 +29,7 @@ Please add your name/link to your final project below. This is a random order, f
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:40 Welcome!
 - 6:42 Aike
+- 6:51 Youming [wine quality](https://peridot-harmonica-c3d.notion.site/Wine-Quality-Checker-e616445d5dcc4211a8be4bd2bb5f36ab)
 - 6:51 Funzo
 - 7:00 Lenin
 - 7:09 Wendy [Documentation](https://brave-dinghy-437.notion.site/Minds-Beyond-Imagination-8da530bf419d45ba8c4ec28cb8f74dfa)
