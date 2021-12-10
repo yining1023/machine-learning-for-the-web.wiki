@@ -42,8 +42,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:59 Yilin
 - 8:07 Marcel
 - 8:16 Jenny | [Portfolio](https://jywdesigns.com/) | Doodle Coloring Book [Presentation Slide Deck](https://docs.google.com/presentation/d/1WpmzVNmhjI40YzA3B8baspAnuCKhyjfJ6jbc3dW7Phc/edit?usp=sharing), [Documentation - Blog Post](https://jennywangyw.wixsite.com/nyuitp/post/doodle-coloring-app)
-- 8:25 Youming
-- 8:34 Zairan
-- 8:43 Michael
-- 8:52 ZiXun
-- 9:01 Shaurya
+- 8:25 Zairan
+- 8:34 ZiXun
+- 8:43 Shaurya
+- 8:52 Michael
