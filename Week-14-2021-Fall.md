@@ -36,7 +36,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:18 Mingxi
 - 7:27 Nart
 - 7:36 Sara
-- 7:45 Todd
+- 7:45 Todd [Rap Wrap ](https://www.notion.so/raretodd/ml4w-final-project-2a802c675bec4cb3a11b6986e0ea744e)
 
 ----- Break 7:54 - 7:59
 
