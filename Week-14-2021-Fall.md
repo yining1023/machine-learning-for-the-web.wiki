@@ -34,7 +34,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:00 Lenin
 - 7:09 Wendy [Minds Beyond Imagination](https://brave-dinghy-437.notion.site/Minds-Beyond-Imagination-8da530bf419d45ba8c4ec28cb8f74dfa)
 - 7:18 Mingxi
-- 7:27 [Nart Varoqua](twitter.com/quavaro) [Rubaiyat Generator](https://rubaiyat.herokuapp.com/)
+- 7:27 Nart Varoqua [twitter](twitter.com/quavaro) | [Rubaiyat Generator](https://rubaiyat.herokuapp.com/) | Poems in the style of Omar Khayyam
 - 7:36 Sara
 - 7:45 Todd [Rap Wrap ](https://www.notion.so/raretodd/ml4w-final-project-2a802c675bec4cb3a11b6986e0ea744e)
 
