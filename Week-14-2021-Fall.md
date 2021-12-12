@@ -31,7 +31,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:42 Aike
 - 6:51 Youming [wine quality](https://peridot-harmonica-c3d.notion.site/Wine-Quality-Checker-e616445d5dcc4211a8be4bd2bb5f36ab)
 - 6:51 Funzo
-- 7:00 Lenin
+- 7:00 Lenin [Animalcules Game Story of Life](https://silk-antimony-0d3.notion.site/Animalcules-Game-2694227306fc44aa814a43a1358bc607)
 - 7:09 Wendy [Minds Beyond Imagination](https://brave-dinghy-437.notion.site/Minds-Beyond-Imagination-8da530bf419d45ba8c4ec28cb8f74dfa)
 - 7:18 Mingxi
 - 7:27 Nart Varoqua | [twitter](https://www.twitter.com/quavaro) | [Rubaiyat Generator](https://rubaiyat.herokuapp.com/) | Poems in the style of Omar Khayyam
