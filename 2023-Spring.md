@@ -1,2 +1,2 @@
-- [Week 1 A](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-2023-Spring), Intro to ML
+- [Week 1 A](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-A-2023-Spring), Intro to ML
 - [Week 1 B](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-2023-Spring), Image Classifier
