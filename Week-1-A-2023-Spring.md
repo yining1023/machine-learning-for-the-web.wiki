@@ -11,3 +11,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Austen Li, [Week 1 Blog](https://yl5661.wordpress.com/2023/01/29/week-1-blog/)
