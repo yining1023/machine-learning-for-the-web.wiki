@@ -51,3 +51,4 @@ You can -
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Yining, [my project](http://1023.io), my project des
+- Sim, [Week 1 Response](https://www.2nd.systems/itp/2023/01/31/peopleguidetoai), responding to **A People's Guide to AI**
