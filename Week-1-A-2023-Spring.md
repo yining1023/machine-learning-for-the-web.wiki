@@ -20,5 +20,4 @@
 - Binyan Xu, [week 1 Blog](https://marred-tarn-05f.notion.site/W1-7bddc1112b214f6ba979608e2528472d)
 - Spencer Harris, [week 1 Blog](https://spencerharris.notion.site/Week-1-AI-Question-Responses-dd1c401f2f2340549aa40f146ac77801)
 - Sim, [Week 1 Response](https://www.2nd.systems/itp/2023/01/31/peopleguidetoai), responding to ***A People's Guide to AI***
-- Ding, [week 1](https://noble-crate-609.notion.site/week1-1d330086ac2b4ff8bc76cb5f49226a30), responding to ***A People's Guide to AI*** as well ;)
 - Nancy,[week 1](https://www.notion.so/Week-1-934c704847f24792bf6c446c2dbd4c14)
