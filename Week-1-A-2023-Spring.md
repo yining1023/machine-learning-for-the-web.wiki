@@ -23,3 +23,4 @@
 - Nancy,[week 1](https://www.notion.so/Week-1-934c704847f24792bf6c446c2dbd4c14)
 - Dror, [Week 1 A](https://www.drormargalit.com/post/ml-for-the-web-first-blog)
 -Kevin, [week 1 Blog](https://docs.google.com/document/d/1Vy3W-YYNhtzillzC26_ZVIR0W2N3zK79_AemCJn81LY/edit#heading=h.m6hroz5k4qb1)
+- Annan,[week 1](https://lace-panama-99e.notion.site/Week-1-6243cc2929d94200ae0fcb82dd5f871b)
