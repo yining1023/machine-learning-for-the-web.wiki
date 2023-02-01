@@ -14,4 +14,4 @@
 - Austen Li, [Week 1 Blog](https://yl5661.wordpress.com/2023/01/29/week-1-blog/)
 - Yizhi Liu, [Week 1 Blog](https://grannysmilkproductsplant.cargo.site/ML-WEEK-1)
 - Long L, [Week 1 Blog](https://iscodd.com/machine-learning-week-01)
-- Shauna Wu, [Week 1 Blog]
+- Shauna Wu, [Week 1 Blog](https://atlantic-bloom-fc6.notion.site/Week-1-85ffce25db194b22be10b98460058db8)
