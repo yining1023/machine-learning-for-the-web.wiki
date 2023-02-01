@@ -1,1 +1,0 @@
-Dror, [week1 blog](https://www.drormargalit.com/post/ml-for-the-web-first-blog)
