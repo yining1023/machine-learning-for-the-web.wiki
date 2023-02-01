@@ -52,4 +52,4 @@ You can -
 - Your name, [Project name](Project Link), Project Description
 - Yining, [my project](http://1023.io), my project des
 - Sim, [Week 1 Response](https://www.2nd.systems/itp/2023/01/31/peopleguidetoai), responding to ***A People's Guide to AI***
-- Ding, [week 1](https://noble-crate-609.notion.site/week1-1d330086ac2b4ff8bc76cb5f49226a30)
+- Ding, [week 1](https://noble-crate-609.notion.site/week1-1d330086ac2b4ff8bc76cb5f49226a30), responding to ***A People's Guide to AI*** as well ;)
