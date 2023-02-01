@@ -15,3 +15,4 @@
 - Yizhi Liu, [Week 1 Blog](https://grannysmilkproductsplant.cargo.site/ML-WEEK-1)
 - Long L, [Week 1 Blog](https://iscodd.com/machine-learning-week-01)
 - Shauna Wu, [Week 1 Blog](https://atlantic-bloom-fc6.notion.site/Week-1-85ffce25db194b22be10b98460058db8)
+- Rui Shang, [Week 1 Blog](https://www.notion.so/popolandruii/Machine-learning-for-the-web-9fc9bfcbcc5f4b09847070acd30d7de4)
