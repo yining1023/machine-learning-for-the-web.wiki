@@ -1,1 +1,0 @@
-https://www.notion.so/popolandruii/Machine-learning-for-the-web-9fc9bfcbcc5f4b09847070acd30d7de4
