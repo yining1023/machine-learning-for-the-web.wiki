@@ -17,3 +17,4 @@
 - Shauna Wu, [Week 1 Blog](https://atlantic-bloom-fc6.notion.site/Week-1-85ffce25db194b22be10b98460058db8)
 - Rui Shang, [Week 1 Blog](https://www.notion.so/popolandruii/Machine-learning-for-the-web-9fc9bfcbcc5f4b09847070acd30d7de4)
 - Yuke Ding, [week 1 Blog](https://noble-crate-609.notion.site/week1-1d330086ac2b4ff8bc76cb5f49226a30)
+- Binyan Xu, [week 1 Blog](https://marred-tarn-05f.notion.site/W1-7bddc1112b214f6ba979608e2528472d)
