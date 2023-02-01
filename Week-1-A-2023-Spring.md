@@ -13,3 +13,4 @@
 - Your name, [Project name](Project Link), Project Description
 - Austen Li, [Week 1 Blog](https://yl5661.wordpress.com/2023/01/29/week-1-blog/)
 - Yizhi Liu, [Week 1 Blog](https://grannysmilkproductsplant.cargo.site/ML-WEEK-1)
+- Long L, [Week 1 Blog](https://iscodd.com/machine-learning-week-01)
