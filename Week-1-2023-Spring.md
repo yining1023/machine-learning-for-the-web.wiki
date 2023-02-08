@@ -59,3 +59,4 @@ You can -
 - Keyi, [NOT THIS ONE](https://editor.p5js.org/keyifu99/full/u52hHtvcf)
 - Athena, [ml5](https://athenazhou.notion.site/ml5-Image-Classifier-with-Webcam-2bf6147a9c50481ab5f2fa2d4c1348ea)
 - Shauna, [Hide and Seek](https://atlantic-bloom-fc6.notion.site/Week-2-183025cd0ca84a46b77f1759d675a1c5)
+- Sim, [Teach a Visitor](https://editor.p5js.org/hafferty/sketches/G3TyQwOrI)
