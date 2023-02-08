@@ -57,4 +57,4 @@ You can -
 - Long, [what exactly is it?](https://iscodd.com/machine-learning-week-02)
 - Nancy, https://www.notion.so/Week-2-c62b4424f55841ea94b3c3500e1a3c00
 - Keyi, [NOT THIS ONE](https://editor.p5js.org/keyifu99/full/u52hHtvcf)
-- Athena, [Running Thoughts](https://athenazhou.notion.site/ml5-Image-Classifier-with-Webcam-2bf6147a9c50481ab5f2fa2d4c1348ea)
+- Athena, [ml5](https://athenazhou.notion.site/ml5-Image-Classifier-with-Webcam-2bf6147a9c50481ab5f2fa2d4c1348ea)
