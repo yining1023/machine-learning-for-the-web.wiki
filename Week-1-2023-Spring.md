@@ -53,4 +53,4 @@ You can -
 - Kevin, [Face Mesh Test] (https://editor.p5js.org/Inkreas/sketches/SJeAMyTwc), I'm trying to create a bounding box around the lips of face mesh because I want to measure the height and width of the bounding box, but I can't get the bounding box to compare between the points in the for loop.
 - Ding, [whistle](https://noble-crate-609.notion.site/week2-6d0ec8978bdb4409949ada8e661718b6)
 - Austen, [I know I am always correct](https://austenoooo.github.io/I-know-I-am-always-correct/), [Blog](https://yl5661.wordpress.com/2023/02/08/i-am-always-correct/)
-- Dror [Sophisticated Machine or Pure Luck?] (https://www.drormargalit.com/post/sophisticated-machine-or-pure-luck)
+- Dror, [Sophisticated Machine or Pure Luck?], (https://www.drormargalit.com/post/sophisticated-machine-or-pure-luck)
