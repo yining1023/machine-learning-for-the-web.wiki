@@ -56,4 +56,4 @@ You can -
 - Dror, Sophisticated Machine or Pure Luck?, https://www.drormargalit.com/post/sophisticated-machine-or-pure-luck
 - Long, [what exactly is it?](https://iscodd.com/machine-learning-week-02)
 - Nancy, https://www.notion.so/Week-2-c62b4424f55841ea94b3c3500e1a3c00
-- Keyi [NOT THIS ONE](https://editor.p5js.org/keyifu99/full/u52hHtvcf)
+- Keyi, [NOT THIS ONE](https://editor.p5js.org/keyifu99/full/u52hHtvcf)
