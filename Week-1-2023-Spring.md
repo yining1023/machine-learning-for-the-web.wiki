@@ -54,3 +54,4 @@ You can -
 - Ding, [whistle](https://noble-crate-609.notion.site/week2-6d0ec8978bdb4409949ada8e661718b6)
 - Austen, [I know I am always correct](https://austenoooo.github.io/I-know-I-am-always-correct/), [Blog](https://yl5661.wordpress.com/2023/02/08/i-am-always-correct/)
 - Dror, Sophisticated Machine or Pure Luck?, https://www.drormargalit.com/post/sophisticated-machine-or-pure-luck
+- Long, [what exactly is it?](https://iscodd.com/machine-learning-week-02)
