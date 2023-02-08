@@ -55,3 +55,4 @@ You can -
 - Austen, [I know I am always correct](https://austenoooo.github.io/I-know-I-am-always-correct/), [Blog](https://yl5661.wordpress.com/2023/02/08/i-am-always-correct/)
 - Dror, Sophisticated Machine or Pure Luck?, https://www.drormargalit.com/post/sophisticated-machine-or-pure-luck
 - Long, [what exactly is it?](https://iscodd.com/machine-learning-week-02)
+- Nancy, https://www.notion.so/Week-2-c62b4424f55841ea94b3c3500e1a3c00
