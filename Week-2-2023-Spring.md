@@ -47,3 +47,4 @@
 - Austen [Sneak Peak Game (WIP)](https://austenoooo.github.io/Sneak-Peek-Game/), [Blog](https://yl5661.wordpress.com/2023/02/13/sneak-peek-game/), a game that encourages you to close your eyes and take some breaks from the screens (the game is still WIP, the current page only supports eye closed/open detection)
 - Sim [Training Earth](https://www.2nd.systems/itp/projects/teachingEarth)
 - Ding [The leader](https://noble-crate-609.notion.site/week-3-3974148b3d6b4284bc74e25bd1c205fe)
+- Shauna [Rock, paper, scissors](https://atlantic-bloom-fc6.notion.site/Week-3-ac0da40efb6a4b5fbbc371d5f4406b1a)
