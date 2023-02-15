@@ -46,3 +46,4 @@
 - Mica, [Do you like this?](https://micalages.wordpress.com/2023/02/15/do-you-like-this/), a quiz game to answer if you like some foods and singers by doing a heart with your arms.
 - Austen [Sneak Peak Game (WIP)](https://austenoooo.github.io/Sneak-Peek-Game/), [Blog](https://yl5661.wordpress.com/2023/02/13/sneak-peek-game/), a game that encourages you to close your eyes and take some breaks from the screens (the game is still WIP, the current page only supports eye closed/open detection and it's not working very well)
 - Sim [Training Earth](https://www.2nd.systems/itp/projects/teachingEarth)
+- Ding [The leader](https://noble-crate-609.notion.site/week-3-3974148b3d6b4284bc74e25bd1c205fe)
