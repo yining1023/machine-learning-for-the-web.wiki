@@ -48,3 +48,4 @@
 - Sim [Training Earth](https://www.2nd.systems/itp/projects/teachingEarth)
 - Ding [The leader](https://noble-crate-609.notion.site/week-3-3974148b3d6b4284bc74e25bd1c205fe)
 - Shauna [Rock, paper, scissors](https://atlantic-bloom-fc6.notion.site/Week-3-ac0da40efb6a4b5fbbc371d5f4406b1a)
+- Rui [Irradiated seal](https://editor.p5js.org/poporui/full/2DOwYD4OX)
