@@ -50,4 +50,4 @@
 - Shauna [Rock, paper, scissors](https://atlantic-bloom-fc6.notion.site/Week-3-ac0da40efb6a4b5fbbc371d5f4406b1a)
 - Rui [Irradiated seal](https://editor.p5js.org/poporui/full/2DOwYD4OX)
 - Long [Emojis](https://iscodd.com/machine-learning-week-03)
-- Nancy [pick up your cup or phone]https://www.notion.so/week3-fc831f27e1b74fb88bdf5d035fdcee0f?pvs=4
+- Nancy [pick up your cup or phone](https://www.notion.so/week3-fc831f27e1b74fb88bdf5d035fdcee0f?pvs=4)
