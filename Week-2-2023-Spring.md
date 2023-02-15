@@ -44,3 +44,4 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Mica, [Do you like this?](https://micalages.wordpress.com/2023/02/15/do-you-like-this/), a quiz game to answer if you like some foods and singers by doing a heart with your arms.
+- Austen [Sneak Peak Game (WIP)](https://austenoooo.github.io/Sneak-Peek-Game/), [Blog](https://yl5661.wordpress.com/2023/02/13/sneak-peek-game/), a game that encourage you to close your eyes and take some breaks from the screens (the game is still WIP, the current page mostly only supports eye close/open detection and it's not working very well)
