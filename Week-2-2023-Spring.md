@@ -51,4 +51,4 @@
 - Rui [Irradiated seal](https://editor.p5js.org/poporui/full/2DOwYD4OX)
 - Long [Emojis](https://iscodd.com/machine-learning-week-03)
 - Nancy [pick up your cup or phone](https://www.notion.so/week3-fc831f27e1b74fb88bdf5d035fdcee0f?pvs=4)
-- Spencer [Interpretive Beats](https://www.notion.so/spencerharris/Week-3-PoseNet-01d6edb4b9594755bff4855bdcf59c52)
+- Spencer, [Interpretive Beats](https://www.notion.so/spencerharris/Week-3-PoseNet-01d6edb4b9594755bff4855bdcf59c52), a new way of approaching the art of beatmaking.
