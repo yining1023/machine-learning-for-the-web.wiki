@@ -54,4 +54,4 @@
 - Spencer, [Interpretive Beats](https://www.notion.so/spencerharris/Week-3-PoseNet-01d6edb4b9594755bff4855bdcf59c52), a new way of approaching the art of beatmaking.
 - Keyi, [Send Me Home](https://keyifu.notion.site/Week-3-373cac5a90084262a5e56723d22cdbef)
 - Kevin, [Religious Symbols](https://editor.p5js.org/Inkreas/full/2lsN2nsGp)
-- Athena, [background](https://athenazhou.notion.site/teachable-machines-83cab6bb86f44a888f232273208fa408)
+- Athena, [background](https://athenazhou.notion.site/teachable-machines-83cab6bb86f44a888f232273208fa408), and an old ICM assignment
