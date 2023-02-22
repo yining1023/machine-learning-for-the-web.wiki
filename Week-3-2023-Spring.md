@@ -59,6 +59,6 @@
 - Dror https://www.drormargalit.com/post/air-guitar-come-to-life-in-a-digital-form\
 - Austen - [Sneak Peek Game](https://austenoooo.github.io/Sneak-Peek-Game/)
 - Long - [SIUUU](https://iscodd.com/machine-learning-week-04)
-- Sim, [Flashlight Chat](https://editor.p5js.org/hafferty/sketches/2r8l7dIJc)
+- Sim, [Flashlight](https://www.2nd.systems/itp/projects/flashlight)
 - Yizhi, [selfiesss](https://editor.p5js.org/yl9405/sketches/Blk6Pqb8p) 
 - Annan, [about this long](https://editor.p5js.org/ay2494/sketches/oM5TVYh8-) 
