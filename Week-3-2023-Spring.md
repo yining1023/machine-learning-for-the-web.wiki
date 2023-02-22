@@ -64,5 +64,5 @@
 - Annan, [about this long](https://editor.p5js.org/ay2494/sketches/oM5TVYh8-) 
 - Athena, [Collect the Circles](https://athenazhou.notion.site/Pose-734fb267604e4562807d73babb3770c7)
 - Spencer, [Freeform Poetry](https://editor.p5js.org/snh345/sketches/zv7RwHnKG)
-- Mica, [DRINKING GAME!!!] (https://editor.p5js.org/mll9041/sketches/oJm2ILI5Z)
+- Mica, [DRINKING GAME!!!](https://editor.p5js.org/mll9041/sketches/oJm2ILI5Z)
 - Nancy, [font](https://www.notion.so/week4-8ef6537f3f6b4905af91fb91a83adf5c?pvs=4)
