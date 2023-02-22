@@ -56,5 +56,5 @@
 - Teachable machine on pose: [code](https://github.com/yining1023/machine-learning-for-the-web/tree/master/week3-pose/teachableMachinePoses) not using ml5, only teachable machine pose library and p5js.
 
 # Add your name / link to your assignment below
-Dror https://www.drormargalit.com/post/air-guitar-come-to-life-in-a-digital-form\
-Austen - [Sneak Peek Game](https://austenoooo.github.io/Sneak-Peek-Game/)
+- Dror https://www.drormargalit.com/post/air-guitar-come-to-life-in-a-digital-form\
+- Austen - [Sneak Peek Game](https://austenoooo.github.io/Sneak-Peek-Game/)
