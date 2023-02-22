@@ -48,3 +48,4 @@
 
 # Add your name / link to your assignment below
 
+Spencer Harris: https://www.notion.so/spencerharris/Week-4-Handpose-Generative-Poetry-9498c25767d74af592e34eb042c2f74a
