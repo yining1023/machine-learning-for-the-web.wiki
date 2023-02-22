@@ -58,3 +58,4 @@
 # Add your name / link to your assignment below
 - Dror https://www.drormargalit.com/post/air-guitar-come-to-life-in-a-digital-form\
 - Austen - [Sneak Peek Game](https://austenoooo.github.io/Sneak-Peek-Game/)
+- Long - [SIUUU](https://iscodd.com/machine-learning-week-04)
