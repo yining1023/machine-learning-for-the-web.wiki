@@ -63,4 +63,4 @@
 - Yizhi, [selfiesss](https://editor.p5js.org/yl9405/sketches/Blk6Pqb8p) 
 - Annan, [about this long](https://editor.p5js.org/ay2494/sketches/oM5TVYh8-) 
 - Athena, [Collect the Circles](https://athenazhou.notion.site/Pose-734fb267604e4562807d73babb3770c7)
-- Spencer, [Freeform Poetry] (https://editor.p5js.org/snh345/sketches/zv7RwHnKG)
+- Spencer, [Freeform Poetry](https://editor.p5js.org/snh345/sketches/zv7RwHnKG)
