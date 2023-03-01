@@ -52,4 +52,4 @@ Spencer Harris: https://www.notion.so/spencerharris/Week-4-Handpose-Generative-P
 
 Dror https://www.drormargalit.com/post/i-will-always-love-you
 
-Athena, Color Edit, [https://editor.p5js.org/athena.zhou/sketches/Hxra3ItDZ]
+Athena, [Color Edit](https://editor.p5js.org/athena.zhou/sketches/Hxra3ItDZ)
