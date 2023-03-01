@@ -51,3 +51,5 @@
 Spencer Harris: https://www.notion.so/spencerharris/Week-4-Handpose-Generative-Poetry-9498c25767d74af592e34eb042c2f74a
 
 Dror https://www.drormargalit.com/post/i-will-always-love-you
+
+Athena, [Color Edit], https://editor.p5js.org/athena.zhou/sketches/Hxra3ItDZ
