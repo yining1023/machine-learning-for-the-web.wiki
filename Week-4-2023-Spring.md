@@ -57,3 +57,5 @@ Athena, [Color Edit](https://athenazhou.notion.site/Face-Hand-f854cb2bc1d5472fbc
 Sim, [Traffic Controller Simulator](http://www.2nd.systems/itp/projects/trafficControl), [Blog Post](http://www.2nd.systems/itp/2023/03/01/trafficControlSim)
 
 Annan, [[Blowing balloon](https://editor.p5js.org/ay2494/sketches/OTcBn6Quw)]
+
+Yizhi, [Buzz] (https://editor.p5js.org/yl9405/full/89KhBPXwb)
