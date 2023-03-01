@@ -58,4 +58,4 @@ Sim, [Traffic Controller Simulator](http://www.2nd.systems/itp/projects/trafficC
 
 Annan, [[Blowing balloon](https://editor.p5js.org/ay2494/sketches/OTcBn6Quw)]
 
-Yizhi, [Buzz] (https://editor.p5js.org/yl9405/full/89KhBPXwb)
+Yizhi, [Buzz](https://editor.p5js.org/yl9405/full/89KhBPXwb)
