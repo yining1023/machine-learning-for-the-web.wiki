@@ -1,1 +1,1 @@
-Spencer Harris - [Important Sound Game])(https://www.notion.so/spencerharris/Week-6-Sound-Classifier-77e00634295c4ff88c1794784f902f36)
+Spencer Harris - [Important Sound Game](https://www.notion.so/spencerharris/Week-6-Sound-Classifier-77e00634295c4ff88c1794784f902f36)
