@@ -68,4 +68,4 @@
 - Nancy, [font](https://www.notion.so/week4-8ef6537f3f6b4905af91fb91a83adf5c?pvs=4)
 - Ding, [photobooth](https://noble-crate-609.notion.site/week-4-d5fed3571f724a96ae5dd115329143ec)
 - Keyi, https://editor.p5js.org/keyifu99/full/szlbBSyFu
-Shauna, [Choir Director], (https://atlantic-bloom-fc6.notion.site/Week-4-PoseNet-47a0773911814bb69720b21301db00ca)
+- Shauna[Choir Director](https://atlantic-bloom-fc6.notion.site/Week-4-PoseNet-47a0773911814bb69720b21301db00ca)
