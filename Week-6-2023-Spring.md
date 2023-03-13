@@ -22,3 +22,4 @@
 2. Document your thoughts on the above questions and your experience working with Runway/ DALL-E in a blog post. Include screenshots and screen captures of your workflow. Compare and contrast working with Runway as a tool for machine learning as related to ml5.js, python, and any other tools explored this semester. [Link from the homework wiki](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-6-2023-Spring).
 
 # Add your name / link to your assignment below
+- Athena [SnowGlobe](https://athenazhou.notion.site/Image-Generation-1003809fbd0342a881b2b85a722a4191)
