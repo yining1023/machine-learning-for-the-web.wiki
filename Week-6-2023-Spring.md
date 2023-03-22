@@ -24,3 +24,4 @@
 # Add your name / link to your assignment below
 - Athena [SnowGlobe](https://athenazhou.notion.site/Image-Generation-1003809fbd0342a881b2b85a722a4191)
 - Austen [Blog](https://austen-blog.notion.site/World-building-with-AI-f1dbbabe71fe4e02ac17a09a9fb32ea6)
+-Sim [Electromagnetic Spiral](http://www.2nd.systems/itp//2023/03/22/electromagneticspiral)
