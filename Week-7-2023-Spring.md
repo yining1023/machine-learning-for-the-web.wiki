@@ -1,0 +1,14 @@
+# Homework:
+#### Reading
+
+- [Gen-1 and Gen-2](https://research.runwayml.com/gen2)
+- [Latent diffusion](https://research.runwayml.com/publications/high-resolution-image-synthesis-with-latent-diffusion-models)
+- [Stable Diffusion](https://research.runwayml.com/the-research-origins-of-stable-difussion)
+
+#### Instructions
+
+Choose one of the following tools, create AI content and write down your thoughts on using AI as a creator tool, what works for you, what doesn't.
+1. Portrait Generator
+2. Gen-1
+
+# Add your name / link to your assignment below
