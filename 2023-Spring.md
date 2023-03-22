@@ -5,3 +5,4 @@
 - [Week 4](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-4-2023-Spring), Face hand
 - [Week 5](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-5-2023-Spring), Sound classifier
 - [Week 6](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-6-2023-Spring), Image generation
+- [Week 7](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-7-2023-Spring), Runway
