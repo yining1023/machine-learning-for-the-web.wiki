@@ -61,3 +61,5 @@ Annan, [[Blowing balloon](https://editor.p5js.org/ay2494/sketches/OTcBn6Quw)]
 Yizhi, [Buzz](https://editor.p5js.org/yl9405/full/89KhBPXwb)
 
 Keyi, [Week 5](https://keyifu.notion.site/Week-5-c3d207be33d24e22ad501b560314c6a0)
+
+Shauna, [Laser Eyes](https://atlantic-bloom-fc6.notion.site/Week-5-Face-Detection-57106dbf5cca4b30a719beb99a2bcc14)
