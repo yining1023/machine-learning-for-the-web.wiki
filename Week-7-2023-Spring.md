@@ -15,3 +15,4 @@ Choose one of the following tools, create AI content and write down your thought
 
 - Long. [blog](https://iscodd.com/machine-learning-week-08)
 - Sim [blog](https://www.2nd.systems/itp/2023/03/29/pixel2pixel)
+- Annan [blog](https://lace-panama-99e.notion.site/Week-7-578b6f313572494785ef094ba4dbc4a1)
