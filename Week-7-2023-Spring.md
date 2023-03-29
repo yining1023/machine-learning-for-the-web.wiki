@@ -14,3 +14,4 @@ Choose one of the following tools, create AI content and write down your thought
 # Add your name / link to your assignment below
 
 - Long. [blog](https://iscodd.com/machine-learning-week-08)
+- Sim [blog](https://www.2nd.systems/itp/2023/03/29/pixel2pixel)
