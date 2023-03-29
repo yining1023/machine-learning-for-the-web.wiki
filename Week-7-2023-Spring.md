@@ -17,3 +17,4 @@ Choose one of the following tools, create AI content and write down your thought
 - Sim [blog](https://www.2nd.systems/itp/2023/03/29/pixel2pixel)
 - Annan [blog](https://lace-panama-99e.notion.site/Week-7-578b6f313572494785ef094ba4dbc4a1)
 - Yizhi [blog](https://grannysmilkproductsplant.cargo.site/ML4W-WEEK-7)
+- Athena [blog](https://athenazhou.notion.site/Runway-ML-Portrait-Generator-f75521ecb6844605bb5ca35819ec0c77)
