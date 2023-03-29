@@ -27,3 +27,4 @@
 - Sim [Electromagnetic Spiral](http://www.2nd.systems/itp//2023/03/22/electromagneticspiral)
 - Annan (https://lace-panama-99e.notion.site/Week-6-0498aaf7f2924912af8463901054c4c7)
 - Keyi [Blog](https://keyifu.notion.site/WEEK-7-4f26c9090cea4800bfdd71ce8659d54e)
+Shauna, [Dream House](https://atlantic-bloom-fc6.notion.site/Week-7-Image-Generation-2dfb385c8ef4414abb451d45ca559e16)
