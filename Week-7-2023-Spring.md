@@ -12,3 +12,5 @@ Choose one of the following tools, create AI content and write down your thought
 2. Gen-1
 
 # Add your name / link to your assignment below
+
+- Long. [blog](https://iscodd.com/machine-learning-week-08)
