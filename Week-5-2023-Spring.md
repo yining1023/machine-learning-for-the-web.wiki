@@ -37,3 +37,5 @@ Spencer Harris - [Important Sound Game](https://www.notion.so/spencerharris/Week
 Athena - [Attempt at making Verbal Sudoku](https://athenazhou.notion.site/Sound-Classifier-c57d579f17a942a591e6c4bd8fad2251)
 
 Austen - [Rocky Me](https://austen-blog.notion.site/Rocky-Me-aa4a3c480ae74bb89d47247ea1927ec6)
+
+Shauna, [Rock, Paper, Scissors](https://atlantic-bloom-fc6.notion.site/Week-6-Sound-Detection-08ccaf9335494e949d522c3b3e16666a)
