@@ -26,3 +26,4 @@
 - Austen [Blog](https://austen-blog.notion.site/World-building-with-AI-f1dbbabe71fe4e02ac17a09a9fb32ea6)
 - Sim [Electromagnetic Spiral](http://www.2nd.systems/itp//2023/03/22/electromagneticspiral)
 - Annan (https://lace-panama-99e.notion.site/Week-6-0498aaf7f2924912af8463901054c4c7)
+- Keyi [Blog](https://keyifu.notion.site/WEEK-7-4f26c9090cea4800bfdd71ce8659d54e)
