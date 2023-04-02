@@ -1,9 +1,9 @@
-- [Week 1 A](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-A-2023-Spring), Intro to ML
-- [Week 1 B](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-2023-Spring), Image Classifier
-- [Week 2](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-2-2023-Spring), Transfer learning
-- [Week 3](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-3-2023-Spring), Pose
-- [Week 4](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-4-2023-Spring), Face hand
-- [Week 5](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-5-2023-Spring), Sound classifier
-- [Week 6](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-6-2023-Spring), Image generation
-- [Week 7](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-7-2023-Spring), Runway
-- [Week 8](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-8-2023-Spring), Text
+- [Week 1](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-A-2023-Spring), Intro to ML
+- [Week 2](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-2023-Spring), Image Classifier
+- [Week 3](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-2-2023-Spring), Transfer learning
+- [Week 4](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-3-2023-Spring), Pose
+- [Week 5](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-4-2023-Spring), Face hand
+- [Week 6](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-5-2023-Spring), Sound classifier
+- [Week 7](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-6-2023-Spring), Image generation
+- [Week 8](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-7-2023-Spring), Runway
+- [Week 9](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-9-2023-Spring), Text
