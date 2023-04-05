@@ -11,6 +11,6 @@
 
 
 # Add your name / link to your assignment below
-* Sim [GPT Personality Quiz](https://editor.p5js.org/hafferty/full/W38Hh2XUS)
+* Sim [GPT Personality Quiz](https://editor.p5js.org/hafferty/full/W38Hh2XUS), [Blog](http://www.2nd.systems/itp/2023/04/05/gptpersonalityquiz)
 
 
