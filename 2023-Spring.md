@@ -7,3 +7,4 @@
 - [Week 7](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-6-2023-Spring), Image generation
 - [Week 8](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-7-2023-Spring), Runway
 - [Week 9](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-9-2023-Spring), Text
+- [Week 10](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-10-2023-Spring), Text
