@@ -8,3 +8,5 @@
 - [Week 8](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-7-2023-Spring), Runway
 - [Week 9](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-9-2023-Spring), Text
 - [Week 10](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-10-2023-Spring), Neural Network
+- [Week 11](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-11-2023-Spring), Final project proposal
+- [Week 14](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-14-2023-Spring), Final project presentation
