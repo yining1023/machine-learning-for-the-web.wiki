@@ -1,5 +1,5 @@
 ## Final Assignment Proposal
-The final assignment is a 3-week assignment that includes a project proposal, user testing, and presentation. Proposals presentations will be **week 12(11/19)**. The final assignment presentations will be on **week 14(12/10)**.
+The final assignment is a 3-week assignment that includes a project proposal, user testing, and presentation. Proposals presentations will be **week 12(04/12)**. The final assignment presentations will be on **week 14(04/26)**.
 
 The final assignment could be any creative project that builds off of or is inspired by the concepts we've covered in this class. Feel free to think non-traditionally. It doesn't need to be a web app, you can also add physical computing elements to it. You can collaborate with anyone in any class, or make it as a part of a larger project integrated with a different class.
 
