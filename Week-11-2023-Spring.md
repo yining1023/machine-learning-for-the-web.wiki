@@ -58,13 +58,13 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Training a KNN Classifier to turn on/off a Philips hue lamp.
 - tf.js [Speech commands](https://github.com/tensorflow/tfjs-models/tree/master/speech-commands), use speech command to control a game
 - Speech command app using p5 speech.
-- Style Transfer mirror installation
-- Pix2pix drawing app
 - Doodle Classifier game
 - SketchRNN drawing app.
-- StyleGAN Image Synthesis.
 - Image/sound/pose classifier with teachable machine 2.0
 - Build your own NN or CNN.
+- Image/video generation with runway, midjourney
+- Chat GPT chatbot, game, tutor
+
 
 ## Inspirations:
 - [Workshop: Creativity Disrupted](https://gitlab.fhnw.ch/hgk-ml/hgk-ml-seminars/tree/master/creativity-disrupted)
