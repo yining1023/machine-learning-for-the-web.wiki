@@ -84,6 +84,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Your name, [Project name](Project Link), Project Description
 
 ----- 6:40 pm
+
 -Athena, [Independent Interaction](https://athenazhou.notion.site/Project-Proposal-8b6fca6a96c44114afe7649e074fa86e)
 
 ----- 8:00 - 8:05 pm Break
