@@ -18,7 +18,7 @@ It's up to you to determine how to best present your idea. Be prepared to presen
 * Challenges: What is your biggest technical and/or conceptual challenge you anticipate?
 * Code sketches: This is not required but if you have sketches in progress share them as additional links for feedback.
 
-Document the above elements in a blog post and selectively edit the material to present with slides. Add links to your post and slides below. Plan to present your idea in ~-3-4 minutes leaving about 5 minutes for discussion.
+Document the above elements in a blog post and selectively edit the material to present with slides. Add links to your post and slides below. Plan to present your idea in 5 minutes leaving about 3~4 minutes for discussion.
 
 ### Guidelines for Giving Proposal Feedback
 
