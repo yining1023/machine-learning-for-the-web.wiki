@@ -91,3 +91,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 ----- 7:00 - 7:05 pm Break
 
 - Keyi, [Retro Photo Booth](https://keyifu.notion.site/Retro-photo-booth-Purikura-f9d3fa7be9a14f78918239f162d57a31)
+- Spencer & Dror, [AI Tutor](https://spencerharris.cargo.site/AI-TA)
