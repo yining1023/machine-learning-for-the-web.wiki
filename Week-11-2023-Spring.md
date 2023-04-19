@@ -87,12 +87,12 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 - Athena, [PoseNet Gradient](https://athenazhou.notion.site/Project-Proposal-Revised-731999fc89564023b3275c5863ab4eb9)
 - Austen, [Listener](https://austen-blog.notion.site/Final-Project-Proposal-dc9dec4e4ea94f748cfc830cd593eb21)
-- Rui, [Ink](https://openprocessing.org/sketch/1822900/)
 - Long [Night Sky](https://iscodd.github.io/ims/ims03-Long/)
     or [CR7](https://editor.p5js.org/iscodd/full/XXywazY5M)
     or [Infinite Image](https://iscodd.com/machine-learning-week-07)
 - Nancy, [Rain](https://www.notion.so/Rain-8380470f89f7401f8dcd46be2174317a?pvs=4)
 - Annan, (https://lace-panama-99e.notion.site/Final-Project-Proposal-6ca13d4465cb4134a794f4d18732d1d3)
+- Rui, [Ink](https://openprocessing.org/sketch/1822900/)
 
 ----- 7:00 - 7:05 pm Break
 
