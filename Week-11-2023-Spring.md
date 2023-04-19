@@ -101,3 +101,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Mica, [Just Dance](https://micalages.wordpress.com/2023/04/19/machine-learning-just-dance/)
 - Sim, [What Time Is It There?](https://www.2nd.systems/itp/2023/04/18/ml4wfinal)
 - Ding, [Cradle Song](https://noble-crate-609.notion.site/final-b207656269864958ba4e8bdeb5a2237c)
+- Kevin
