@@ -85,7 +85,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 ----- 6:40 pm
 
--Athena, [PoseNet Gradient](https://athenazhou.notion.site/Project-Proposal-Revised-731999fc89564023b3275c5863ab4eb9)
+- Athena, [PoseNet Gradient](https://athenazhou.notion.site/Project-Proposal-Revised-731999fc89564023b3275c5863ab4eb9)
 - Austen, [Listener](https://austen-blog.notion.site/Final-Project-Proposal-dc9dec4e4ea94f748cfc830cd593eb21)
 
 ----- 8:00 - 8:05 pm Break
