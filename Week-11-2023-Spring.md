@@ -88,3 +88,5 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 -Athena, [PoseNet Gradient](https://athenazhou.notion.site/Project-Proposal-Revised-731999fc89564023b3275c5863ab4eb9)
 
 ----- 8:00 - 8:05 pm Break
+
+- Keyi, [Retro Photo Booth](https://keyifu.notion.site/Retro-photo-booth-Purikura-f9d3fa7be9a14f78918239f162d57a31)
