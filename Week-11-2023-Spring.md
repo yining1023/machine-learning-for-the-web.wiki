@@ -88,6 +88,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Athena, [PoseNet Gradient](https://athenazhou.notion.site/Project-Proposal-Revised-731999fc89564023b3275c5863ab4eb9)
 - Austen, [Listener](https://austen-blog.notion.site/Final-Project-Proposal-dc9dec4e4ea94f748cfc830cd593eb21)
 - Long [Night Sky](https://iscodd.github.io/ims/ims03-Long/)
+- Nancy, [Rain](https://www.notion.so/Rain-8380470f89f7401f8dcd46be2174317a?pvs=4)
 
 ----- 7:00 - 7:05 pm Break
 
