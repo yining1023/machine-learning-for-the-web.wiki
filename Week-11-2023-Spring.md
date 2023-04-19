@@ -87,6 +87,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 - Athena, [PoseNet Gradient](https://athenazhou.notion.site/Project-Proposal-Revised-731999fc89564023b3275c5863ab4eb9)
 - Austen, [Listener](https://austen-blog.notion.site/Final-Project-Proposal-dc9dec4e4ea94f748cfc830cd593eb21)
+- Rui, [Ink](https://openprocessing.org/sketch/1822900/)
 - Long [Night Sky](https://iscodd.github.io/ims/ims03-Long/)
     or [CR7](https://editor.p5js.org/iscodd/full/XXywazY5M)
     or [Infinite Image](https://iscodd.com/machine-learning-week-07)
