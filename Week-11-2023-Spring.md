@@ -96,4 +96,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 - Keyi, [Retro Photo Booth](https://keyifu.notion.site/Retro-photo-booth-Purikura-f9d3fa7be9a14f78918239f162d57a31)
 - Spencer & Dror, [AI Tutor](https://spencerharris.cargo.site/AI-TA)
--Mica, [Just Dance] (https://micalages.wordpress.com/2023/04/19/machine-learning-just-dance/)
+- Mica, [Just Dance] (https://micalages.wordpress.com/2023/04/19/machine-learning-just-dance/)
