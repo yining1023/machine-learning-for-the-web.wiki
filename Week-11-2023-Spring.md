@@ -90,6 +90,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Long [Night Sky](https://iscodd.github.io/ims/ims03-Long/)
     or [CR7](https://editor.p5js.org/iscodd/full/XXywazY5M)
 - Nancy, [Rain](https://www.notion.so/Rain-8380470f89f7401f8dcd46be2174317a?pvs=4)
+- Annan, (https://lace-panama-99e.notion.site/Final-Project-Proposal-6ca13d4465cb4134a794f4d18732d1d3)
 
 ----- 7:00 - 7:05 pm Break
 
