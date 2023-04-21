@@ -61,4 +61,4 @@ You can -
 - Shauna, [Hide and Seek](https://atlantic-bloom-fc6.notion.site/Week-2-183025cd0ca84a46b77f1759d675a1c5)
 - Sim, [Teach a Visitor](https://www.2nd.systems/itp/projects/teachingEarth), [Blog](https://www.2nd.systems/itp//2023/02/08/teachavisitor)
 - Rui,[OMG Identifier](https://editor.p5js.org/poporui/full/7s_vDmy6b)
-- Yizhi, [I see (mute version)](https://editor.p5js.org/yl9405/full/59Zu-Jgzk)
+- Yizhi, [I see](https://editor.p5js.org/yl9405/full/59Zu-Jgzk)
