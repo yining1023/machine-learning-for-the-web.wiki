@@ -19,3 +19,4 @@ Choose one of the following tools, create AI content and write down your thought
 - Yizhi [blog](https://grannysmilkproductsplant.cargo.site/ML4W-WEEK-7)
 - Athena [blog](https://athenazhou.notion.site/Runway-ML-Portrait-Generator-f75521ecb6844605bb5ca35819ec0c77)
 - Keyi [blog](https://keyifu.notion.site/Runway-64d097329d8a495db05758300ea15c45)
+- Shauna [blog](https://atlantic-bloom-fc6.notion.site/Week-8-AI-Portrait-Generator-c9210e89c2734711ae1b90e534c417ff)
