@@ -93,6 +93,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Nancy, [Rain](https://www.notion.so/Rain-8380470f89f7401f8dcd46be2174317a?pvs=4)
 - Annan, (https://lace-panama-99e.notion.site/Final-Project-Proposal-6ca13d4465cb4134a794f4d18732d1d3)
 - Rui, [Ink](https://openprocessing.org/sketch/1822900/), [ripple](https://editor.p5js.org/poporui/full/_amqaVs3N)
+- Yizhi, [final](https://chartreuse-toad-fcc.notion.site/ML4Web-Final-Proposal-64eb6f7eeeab4738a0586cbee1270935)
 
 ----- 7:00 - 7:05 pm Break
 
