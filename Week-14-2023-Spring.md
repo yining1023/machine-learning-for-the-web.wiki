@@ -27,23 +27,23 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
-- 6:40 Welcome!
-- 6:42 
-- 6:51 
-- 6:51
-- 7:00 
-- 7:09 
+- 6:00 Welcome!
+- 6:05 
+- 6:14 
+- 6:23
+- 6:32 
+- 6:41 
+- 6:50
+- 7:59
+- 7:08
+
+----- Break 7:08 - 7:18
+
 - 7:18
 - 7:27
-- 7:36 
+- 7:36
 - 7:45 
-
------ Break 7:54 - 7:59
-
-- 7:59
-- 8:07
-- 8:16 
-- 8:25
-- 8:34
-- 8:43
-- 8:52
+- 7:54
+- 8:03
+- 8:12
+- 8:21
