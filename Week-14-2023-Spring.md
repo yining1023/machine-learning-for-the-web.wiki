@@ -28,22 +28,21 @@ Please add your name/link to your final project below. This is a random order, f
 
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:00 Welcome!
-- 6:05 
-- 6:14 
-- 6:23
-- 6:32 
-- 6:41 
-- 6:50
-- 7:59
-- 7:08
+- 6:05 Athena
+- 6:14 Austen
+- 6:23 Long
+- 6:32 Nancy
+- 6:41 Annan
+- 6:50 Rui
+- 7:59 Yizhi
 
 ----- Break 7:08 - 7:18
 
-- 7:18
-- 7:27
-- 7:36
-- 7:45 
-- 7:54
-- 8:03
-- 8:12
-- 8:21
+- 7:18 Keyi
+- 7:27 Spencer & Dror
+- 7:36 Mica
+- 7:45 Sim
+- 7:54 Ding
+- 8:03 Kevin
+- 8:12 Shauna
+- 8:21 Gabe
