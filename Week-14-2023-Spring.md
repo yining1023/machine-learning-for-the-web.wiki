@@ -38,11 +38,11 @@ Please add your name/link to your final project below. This is a random order, f
 
 ----- Break 7:08 - 7:18
 
-- 7:18 Keyi
+- 7:18 
 - 7:27 Spencer & Dror
 - 7:36 Mica
 - 7:45 Sim
 - 7:54 Ding
 - 8:03 Kevin
-- 8:12 Shauna
+- 8:12 Shauna & Keyi
 - 8:21 Gabe
