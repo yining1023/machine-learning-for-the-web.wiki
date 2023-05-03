@@ -28,7 +28,7 @@ Please add your name/link to your final project below. This is a random order, f
 
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:00 Welcome!
-- 6:05 Athena
+- 6:05 Athena [Firefly Gradient](https://www.notion.so/athenazhou/Presentation-4462569cb5e14dc3acc4fd39560b2d06?pvs=4), a moving gradient of particles that resemble fireflies.
 - 6:14 Austen
 - 6:23 Long
 - 6:32 Nancy
