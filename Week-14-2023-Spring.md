@@ -39,7 +39,7 @@ Please add your name/link to your final project below. This is a random order, f
 ----- Break 7:08 - 7:18
 
 - 7:18 
-- 7:27 Spencer & Dror
+- 7:27 Spencer & Dror, [Gainspace](https://spencerharris.cargo.site/Gainspace-Working-Title), an AI-powered tutoring and shared learning platform.
 - 7:36 Mica
 - 7:45 Sim
 - 7:54 Ding [Cradle Song](https://noble-crate-609.notion.site/ChatGPT-Unreal-engine-fac32fa065b84166a8bc138fb1443e70)
