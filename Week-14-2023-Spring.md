@@ -30,7 +30,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:00 Welcome!
 - 6:05 Athena [Firefly Gradient](https://www.notion.so/athenazhou/Presentation-4462569cb5e14dc3acc4fd39560b2d06?pvs=4), a moving gradient of particles that resemble fireflies.
 - 6:14 Austen
-- 6:23 [Long L](https://iscodd.com), [SIUUU], Cristiano Ronaldo Celebration, (https://editor.p5js.org/iscodd/full/9_gl3br2m)
+- 6:23 [Long L](https://iscodd.com), [SIUUU], [Cristiano Ronaldo Celebration](https://editor.p5js.org/iscodd/full/9_gl3br2m)
 - 6:32 Nancy(https://docs.google.com/presentation/d/1bDZNS1az_tKMGJN6AELe7e3XdCh245xv5IzAKKeTCEA/edit?usp=sharing),[Rain]
 - 6:41 Annan
 - 6:50 Rui
