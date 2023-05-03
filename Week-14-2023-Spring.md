@@ -34,7 +34,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:32 Nancy(https://docs.google.com/presentation/d/1bDZNS1az_tKMGJN6AELe7e3XdCh245xv5IzAKKeTCEA/edit?usp=sharing),[Rain]
 - 6:41 Annan
 - 6:50 Rui
-- 7:59 Yizhi
+- 7:59 Yizhi Liu, [final](https://grannysmilkproductsplant.github.io/waterside/Untitled/)
 
 ----- Break 7:08 - 7:18
 
