@@ -44,5 +44,5 @@ Please add your name/link to your final project below. This is a random order, f
 - 7:45 Sim
 - 7:54 Ding
 - 8:03 Kevin
-- 8:12 Shauna & Keyi https://atlantic-bloom-fc6.notion.site/Week-11-14-Final-9176f19a3e994011aa41f980bd4fffa4
+- 8:12 Shauna & Keyi [Miso in Multiverse](https://atlantic-bloom-fc6.notion.site/Week-11-14-Final-9176f19a3e994011aa41f980bd4fffa4)
 - 8:21 Gabe
