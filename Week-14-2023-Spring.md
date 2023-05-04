@@ -32,7 +32,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:14 Austen
 - 6:23 [Long L](https://iscodd.com), [SIUUU], [Cristiano Ronaldo Celebration](https://editor.p5js.org/iscodd/full/9_gl3br2m)
 - 6:32 Nancy(https://docs.google.com/presentation/d/1bDZNS1az_tKMGJN6AELe7e3XdCh245xv5IzAKKeTCEA/edit?usp=sharing),[Rain]
-- 6:41 Annan
+- 6:41 Annan(https://www.notion.so/Final-Project-Present-28ad7bbb68db4d14ac0c03aebae56a2a?pvs=4)
 - 6:50 Rui[Reformation:The Invisible Surroundings](https://popolandruii.notion.site/Machine-learning-for-the-web-9fc9bfcbcc5f4b09847070acd30d7de4)
 - 7:59 Yizhi Liu, [final](https://grannysmilkproductsplant.github.io/waterside/Untitled/)
 
