@@ -9,3 +9,5 @@
 - [2021 Fall](https://github.com/yining1023/machine-learning-for-the-web/wiki/2021-Fall)
 
 - [2023 Spring](https://github.com/yining1023/machine-learning-for-the-web/wiki/2023-Spring)
+
+- [2024 Spring](https://github.com/yining1023/machine-learning-for-the-web/wiki/2024-Spring)
