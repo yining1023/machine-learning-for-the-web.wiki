@@ -1,4 +1,4 @@
-- [Week 1](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-A-2024-Spring), Intro to ML
+- [Week 1](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-1-2024-Spring), Intro to ML
 - [Week 2](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-2-2024-Spring), Image Classifier
 - [Week 3](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-3-2024-Spring), Transfer learning
 - [Week 4](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-4-2024-Spring), Pose
