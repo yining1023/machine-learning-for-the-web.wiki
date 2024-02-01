@@ -26,4 +26,3 @@
 - Annan,[week 1](https://lace-panama-99e.notion.site/Week-1-6243cc2929d94200ae0fcb82dd5f871b)
 - Keyi, [Week 1 Blog](https://keyifu.notion.site/Week-1-15cf143c33e148cbb36b34aba9bc8bb0)
 - Athena, [Week 1](https://athenazhou.notion.site/A-People-s-Guide-to-AI-e47e1a14823c4d4083dc8326ace77f8f)
-- Jing, [Week 1](https://github.com/jc2954/rwet/wiki/Machine-Learning-for-Web-Homework-Week-1)
