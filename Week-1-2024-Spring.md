@@ -15,3 +15,5 @@
 - Justine Chung, [Week 1](https://storeinacooldryplace.notion.site/ML-week-1-the-people-s-guide-to-AI-e268932e0fc54fe8beff061190c0dbe8?pvs=4)
 - Alan Ren, [Week 1 Blog Post](https://itp.alan.ooo/blog-post-a-peoples-guide-to-ai/)
 - Tamanna, [Blog 1](https://www.notion.so/Blog-1-927d746e5cc8439790d656d5ccfcf233?pvs=4)
+- Yian, [Week 01](https://yc23.notion.site/Week1-Blog-0b0faa30c1a448ae8618bf30c5d39909?pvs=4)
+
