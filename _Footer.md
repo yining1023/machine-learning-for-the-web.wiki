@@ -1,1 +1,0 @@
-Weber Wong, https://weber-wong.notion.site/Week-1-Blog-Post-dd2921f26a03451e8e1fd9d745e5db5f?pvs=4
