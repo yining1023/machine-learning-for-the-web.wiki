@@ -27,3 +27,4 @@
 - Keyi, [Week 1 Blog](https://keyifu.notion.site/Week-1-15cf143c33e148cbb36b34aba9bc8bb0)
 - Athena, [Week 1](https://athenazhou.notion.site/A-People-s-Guide-to-AI-e47e1a14823c4d4083dc8326ace77f8f)
 - Nathan, [Week 1](https://nathanduker.artstation.com/blog/644WL/ml-for-the-web-week-1)
+- Vivian, [Week 1](https://wp.nyu.edu/nyushanghai-vivianwordpress/2024/02/02/week1-introduction-to-machine-learning/)
