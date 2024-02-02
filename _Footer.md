@@ -1,0 +1,1 @@
+[Shuainan Week01](https://www.notion.so/Machine-Learning-Week-1-d0108e46525a45818930beba5084d256?pvs=4)
