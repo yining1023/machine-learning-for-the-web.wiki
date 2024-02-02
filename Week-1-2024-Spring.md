@@ -19,3 +19,4 @@
 - Vivian,[Week 01](https://wp.nyu.edu/nyushanghai-vivianwordpress/2024/02/02/week1-introduction-to-machine-learning/)
 - Weber, [Week 1](https://weber-wong.notion.site/Week-1-Blog-Post-dd2921f26a03451e8e1fd9d745e5db5f?pvs=4)
 - Shuainan, [Week01](https://www.notion.so/Machine-Learning-Week-1-d0108e46525a45818930beba5084d256?pvs=4)
+- Ruby, [Week01](https://rubyqianru.cargo.site/Machine-Learning)
