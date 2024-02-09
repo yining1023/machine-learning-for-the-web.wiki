@@ -45,3 +45,4 @@ You can -
 - Ruby Zhang, [DoodleNet Drawing Competition - in progress](https://github.com/RubyQianru/Machine-Learning-ML5/tree/main/Week2-Image-Classifier)
 - Tamanna J, [Moving Eyes](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p), Handpose
 - Octavio F, [Sidescroll choir](https://editor.p5js.org/OctavioFM/sketches/qryUzzSSa), Pitch Detection
+- Andrew T, [stippling words] (https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-2-2024-Spring)
