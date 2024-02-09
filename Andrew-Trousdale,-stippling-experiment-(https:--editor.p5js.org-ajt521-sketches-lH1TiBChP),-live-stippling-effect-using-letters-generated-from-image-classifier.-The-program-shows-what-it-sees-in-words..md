@@ -1,1 +1,0 @@
- live stippling effect using letters generated from image classifier. The program shows what it sees in words. 
