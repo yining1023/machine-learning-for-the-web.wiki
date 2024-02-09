@@ -39,3 +39,4 @@ You can -
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Jing C, [Try KNN Classification](https://editor.p5js.org/jcao/sketches/DwBAh6VoM), KNN classification
