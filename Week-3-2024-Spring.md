@@ -47,3 +47,4 @@
 - Tamanna, [Crushing Blob](https://editor.p5js.org/TammyJain1998/full/RtHn4art2)
 - Ruby, [Teachable Machine Live Experience](https://github.com/RubyQianru/Machine-Learning-ML5/tree/main/Week3-Teachable-Machine)
 - Vivian,[Snap your finger](https://editor.p5js.org/xx2185/full/4KpyItI9t)
+- Yian,[Pixels with teachable machine](https://editor.p5js.org/yc6622/full/mVxDx9D5V)
