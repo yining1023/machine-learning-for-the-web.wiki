@@ -43,3 +43,4 @@
 - Your name, [Project name](Project Link), Project Description
 - Nathan Duker, [Spidey-Visualiser](https://editor.p5js.org/npd5889/sketches/ATksz9YJS), A Simple Mask Detector With Music
 - Jing C, [Crush a square](https://editor.p5js.org/jcao/sketches/T8bJWl6ai), Trained video to recognize fist to crush a square 
+- Alan Ren, [Teachable Machine Water Break Timer](https://editor.p5js.org/alanvww/sketches/xxdvtg7YK), a 20-minute countdown timer with a browser notification to remind me to drink more water. 
