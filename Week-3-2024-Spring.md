@@ -45,3 +45,4 @@
 - Jing C, [Crush a square](https://editor.p5js.org/jcao/sketches/T8bJWl6ai), Trained video to recognize fist to crush a square 
 - Alan Ren, [Teachable Machine Water Break Timer](https://editor.p5js.org/alanvww/sketches/xxdvtg7YK), a 20-minute countdown timer with a browser notification to remind me to drink more water. [Demo & blog](https://itp.alan.ooo/water-break-timer-ml5-js-p5-js/)
 - Tamanna, [Crushing Blob](https://editor.p5js.org/TammyJain1998/full/RtHn4art2)
+- Ruby, [Teachable Machine Live Experience](https://github.com/RubyQianru/Machine-Learning-ML5/tree/main/Week3-Teachable-Machine)
