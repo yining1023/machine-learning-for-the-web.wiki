@@ -47,3 +47,4 @@ You can -
 - Octavio F, [Sidescroll choir](https://editor.p5js.org/OctavioFM/sketches/qryUzzSSa), Pitch Detection
 - Andrew T, [stippling words](https://editor.p5js.org/ajt521/sketches/lH1TiBChP)
 - Vivian Xie, [meow-meow](https://editor.p5js.org/xx2185/sketches/Xa-oBETwp)
+- Yian Chen, [try](https://editor.p5js.org/yc6622/sketches/QnxokyqSC)
