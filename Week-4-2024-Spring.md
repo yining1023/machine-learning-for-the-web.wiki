@@ -62,3 +62,4 @@
 - Vivian Xie,[drawing with nose](https://editor.p5js.org/xx2185/full/-tnDKMSxH)
 - Nathan Duker, [Random Activity](https://editor.p5js.org/npd5889/sketches/XlBedef-1)
 - Andrew Trousdale, [pose experiment](https://www.notion.so/Pose-Assignment-d38b48366c184f458f4c39136bb2699d) 
+- Ruby Zhang, [Work in Progress Live Posture Recognition](https://github.com/RubyQianru/Machine-Learning-ML5/tree/main/Week4-Real-Time-Posture-Recognition)
