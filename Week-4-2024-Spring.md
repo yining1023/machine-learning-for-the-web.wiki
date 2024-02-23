@@ -59,3 +59,4 @@
 - Alan Ren, [3D Body Pose mapping](https://editor.p5js.org/alanvww/sketches/2_09UeLLx)
 - Yian Chen, [Pose](https://editor.p5js.org/yc6622/sketches/m11cIvHy8)
 - Jing Cao, [finding eyes](https://editor.p5js.org/jcao/sketches/7dUDwRT-g)
+- Vivian Xie,[drawing with nose](https://editor.p5js.org/xx2185/full/-tnDKMSxH)
