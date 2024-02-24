@@ -64,3 +64,4 @@
 - Andrew Trousdale, [pose experiment](https://www.notion.so/Pose-Assignment-d38b48366c184f458f4c39136bb2699d) 
 - Ruby Zhang, [Work in Progress Live Posture Recognition](https://github.com/RubyQianru/Machine-Learning-ML5/tree/main/Week4-Real-Time-Posture-Recognition)
 - Octavio Figueroa, [Work in Progress Hand drum](https://editor.p5js.org/OctavioFM/sketches/aYxluTBQs)
+- Mirana Mei, [Singing Rain](https://editor.p5js.org/jm9107/sketches/QNWSE4vvQ)
