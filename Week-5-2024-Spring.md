@@ -48,3 +48,4 @@
 
 # Add your name / link to your assignment below
 - Alan Ren, [HandPose Piano? (WIP)](https://editor.p5js.org/alanvww/sketches/8LSBoeWLI)
+- Jing C, [Eraser] (https://editor.p5js.org/jcao/sketches/gn_0EBTxv)
