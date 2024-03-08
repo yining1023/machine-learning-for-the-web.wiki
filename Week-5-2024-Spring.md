@@ -49,3 +49,4 @@
 # Add your name / link to your assignment below
 - Alan Ren, [HandPose Piano? (WIP)](https://editor.p5js.org/alanvww/sketches/8LSBoeWLI), [Added Handpose to my old p5 danmaku game](https://pkp-handpose.netlify.app/)
 - Jing C, [Eraser] (https://editor.p5js.org/jcao/sketches/gn_0EBTxv)
+- Yian [faceAPI](https://editor.p5js.org/yc6622/sketches/KYinxw-3D)
