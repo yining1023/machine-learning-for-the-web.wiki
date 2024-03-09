@@ -51,4 +51,4 @@
 - Jing C, [Eraser] (https://editor.p5js.org/jcao/sketches/gn_0EBTxv)
 - Yian [faceAPI](https://editor.p5js.org/yc6622/sketches/KYinxw-3D)
 - Vivian [laser eye](https://editor.p5js.org/xx2185/full/8Qif2IaPW)
-- Octavio [finger synth](https://editor.p5js.org/OctavioFM/sketches/biO1BNSNg)
+- Octavio [Hand synth](https://editor.p5js.org/OctavioFM/sketches/biO1BNSNg)
