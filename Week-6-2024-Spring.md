@@ -34,3 +34,4 @@
 # Add your name / link to your assignment below
 
 Jing C: https://editor.p5js.org/jcao/sketches/IntDOwPyV
+-- Tamanna Jain, [Walker with Sound](https://editor.p5js.org/TammyJain1998/sketches/2WE1RvYRQp)
