@@ -52,3 +52,4 @@
 - Yian [faceAPI](https://editor.p5js.org/yc6622/sketches/KYinxw-3D)
 - Vivian [laser eye](https://editor.p5js.org/xx2185/full/8Qif2IaPW)
 - Octavio [Hand synth](https://editor.p5js.org/OctavioFM/sketches/biO1BNSNg)
+- Ruby Zhang [Handpose Recognition](https://github.com/RubyQianru/Live-Web/tree/main/Midterm)
