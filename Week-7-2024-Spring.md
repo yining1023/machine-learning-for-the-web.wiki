@@ -7,3 +7,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [title blog post](url), [title p5 sketch](url)
 - Jing C - [Control pendulum movement by voice command] (https://editor.p5js.org/jcao/sketches/K0Sa2oBxd)
+- Andrew - [blog post + p5 sketch](https://literate-skate-d28.notion.site/Week-8-Assignment-f37e7d2dd19a4112b702f83f8408acc3)
