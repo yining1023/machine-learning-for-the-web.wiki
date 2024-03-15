@@ -53,4 +53,4 @@
 - Vivian [laser eye](https://editor.p5js.org/xx2185/full/8Qif2IaPW)
 - Octavio [Hand synth](https://editor.p5js.org/OctavioFM/sketches/biO1BNSNg)
 - Ruby Zhang [Handpose Recognition](https://github.com/RubyQianru/Live-Web/tree/main/Midterm)
--Nathan Duker [Lofi Cirque](https://editor.p5js.org/npd5889/sketches/R_DRY1iks)
+- Nathan Duker [Lofi Cirque](https://editor.p5js.org/npd5889/sketches/R_DRY1iks)
