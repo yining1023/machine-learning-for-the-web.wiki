@@ -66,3 +66,4 @@
 - Octavio Figueroa, [Work in Progress Hand drum](https://editor.p5js.org/OctavioFM/sketches/aYxluTBQs)
 - Mirana Mei, [Singing Rain](https://editor.p5js.org/jm9107/sketches/QNWSE4vvQ)
 - Tamanna Jain, [Poses Shapes](https://editor.p5js.org/TammyJain1998/sketches/EhrAUh2WU)
+- Weber Wong, [Bodypix Tint](https://editor.p5js.org/weberwong/sketches/JwaCKttJI)
