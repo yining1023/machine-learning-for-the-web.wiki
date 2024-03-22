@@ -55,3 +55,4 @@
 - Ruby Zhang [Handpose Recognition](https://github.com/RubyQianru/Live-Web/tree/main/Midterm)
 - Nathan Duker [Lofi Cirque](https://editor.p5js.org/npd5889/sketches/R_DRY1iks)
 - Tamanna [Unsuccefull Water Movement](https://editor.p5js.org/TammyJain1998/sketches/F9BBX0KYp)
+- Weber [RGBFace](https://editor.p5js.org/weberwong/sketches/ytwELHDxf)
