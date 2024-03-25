@@ -39,3 +39,4 @@
  - Octavio Figueroa - [Sound Recognition to MIDI (With WEKINATOR) WIP](https://www.octavio.fm/portfolio/sound-recognition-to-midi)
  - Vivian Xie :https://editor.p5js.org/xx2185/sketches/2ANbZsfVj
  - Weber Wong: https://editor.p5js.org/weberwong/sketches/ksZgb8S7z
+ - Ruby- [Musical Instrument Classifier](https://github.com/RubyQianru/Machine-Learning-TFJS/tree/main/Audio-Classifier)
