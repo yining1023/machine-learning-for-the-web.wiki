@@ -9,4 +9,6 @@ You are not required to make your posts publicly available, please see [these pr
 - Jing C - [Control pendulum movement by voice command](https://editor.p5js.org/jcao/sketches/K0Sa2oBxd)
 - Andrew - [blog post + p5 sketch](https://literate-skate-d28.notion.site/Week-8-Assignment-f37e7d2dd19a4112b702f83f8408acc3)
 - Alan Ren - [Pigeon generator(Teachable machine audio classification) WIP](https://editor.p5js.org/alanvww/sketches/YDKg4Kc2w)
+- Alan Ren - [Neural Network HandPose Train & Interactive Webcam Controller
+](https://itp.alan.ooo/classes/ml4w/webcam-NN), [Model Train Sketch](https://editor.p5js.org/alanvww/sketches/rCBCQ1RzG), [Sketch](https://editor.p5js.org/alanvww/sketches/0dsOrHpiO)
 - Weber - [Realtime AI Mirror Voice Based](https://www.notion.so/weber-wong/Week-7-ed8361d5cbdc46fc809d7a41f9c6df2a?pvs=4)
