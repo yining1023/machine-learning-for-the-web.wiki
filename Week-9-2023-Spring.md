@@ -15,3 +15,4 @@
 * Long [A conversation between GPT-4 and Bard](https://iscodd.com/machine-learning-week-09)
 * Annan [Translate tool](https://editor.p5js.org/ay2494/sketches/bNW9jFGJ6)
 * Keyi [Blog](https://keyifu.notion.site/ChatGPT-8429a36835e14183b4048d082e271492)
+* Nathan [Blog](https://nathanduker.artstation.com/blog/qyDQ7/chatgpt-for-art-coding-and-overall-research)
