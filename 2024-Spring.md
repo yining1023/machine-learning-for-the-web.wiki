@@ -5,8 +5,8 @@
 - [Week 5](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-5-2024-Spring), Face hand
 - [Week 6](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-6-2024-Spring), Sound classifier
 - [Week 7](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-7-2024-Spring), Neural Network
-- [Week 8](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-8-2024-Spring), CNN
-- [Week 9](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-9-2024-Spring), Text
+- [Week 8](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-8-2024-Spring), Neural Network + OpenAI API
+- [Week 9](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-9-2024-Spring), CNN
 - [Week 10](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-10-2024-Spring), Runway
 - [Week 11](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-11-2024-Spring), Final project proposal
 - [Week 14](https://github.com/yining1023/machine-learning-for-the-web/wiki/Week-14-2024-Spring), Final project presentation
