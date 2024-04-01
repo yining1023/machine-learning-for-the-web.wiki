@@ -1,0 +1,6 @@
+## Instructions
+1. Review [Session 7 materials](https://github.com/yining1023/machine-learning-for-the-web/tree/main/week8-diynn).
+2. Continue to build your own neural network or use the OpenAI API to build an interactive tool/sketch, in class code examples: https://github.com/yining1023/machine-learning-for-the-web/blob/main/week8-diynn/README.md#coding-session
+
+### Post your work
+- Name - [title blog post](url), [title p5 sketch](url)
