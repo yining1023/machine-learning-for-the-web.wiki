@@ -4,3 +4,5 @@
 
 ### Post your work
 - Name - [title blog post](url), [title p5 sketch](url)
+- Alan - [Replicate rembg test](https://bg-removal-ajr-alanjren.replit.app/)
+
