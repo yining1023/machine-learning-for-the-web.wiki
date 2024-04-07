@@ -1,0 +1,9 @@
+## Reading
+- [An Intuitive Explanation of Convolutional Neural Networks](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/) by Ujjwal Karn
+- [Exploring and Visualizing an Open Global Dataset](https://research.googleblog.com/2017/08/exploring-and-visualizing-open-global.html) by Google Research
+## Coding
+- Use either of the examples to DoodleNet ([examples](https://editor.p5js.org/yining/sketches/LYg2Dw0mB))
+- Or Train your CNN ([examples](https://editor.p5js.org/ima_ml/sketches/bL6jONrFQ))
+
+## Post your work
+- Name - [title blog post](url), [title p5 sketch](url)
