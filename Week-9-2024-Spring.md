@@ -13,4 +13,4 @@
 - Alan Ren - jr5704@nyu.edu
 - Shannon Yang- sy3253@nyu.edu
 - Justine Chung - jc8396@nyu.edu
-- Andrew Trousdale - ajt521@nyu.edu
+- Jing Cao - jc2954@nyu.edu
