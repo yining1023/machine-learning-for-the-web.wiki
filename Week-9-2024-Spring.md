@@ -14,3 +14,4 @@
 - Shannon Yang- sy3253@nyu.edu
 - Justine Chung - jc8396@nyu.edu
 - Jing Cao - jc2954@nyu.edu
+- Weber Wong - ww2665@nyu.edu
