@@ -11,3 +11,4 @@
 
 ## RunwayML Emails
 - Alan Ren - jr5704@nyu.edu
+- Shannon Yang- sy3253@nyu.edu
