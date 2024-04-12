@@ -15,3 +15,4 @@
 - Justine Chung - jc8396@nyu.edu
 - Jing Cao - jc2954@nyu.edu
 - Weber Wong - ww2665@nyu.edu
+- Vivian Xie - xx2185@nyu.edu
