@@ -17,3 +17,4 @@
 - Weber Wong - ww2665@nyu.edu
 - Vivian Xie - xx2185@nyu.edu
 - Yian Chen - yc6622@nyu.edu
+- Tamanna Jain - tj2358@nyu.edu
