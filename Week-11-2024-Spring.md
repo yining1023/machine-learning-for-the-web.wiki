@@ -82,6 +82,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
+- Tamanna, [Final Project](https://www.notion.so/Final-Project-Proposal-ecbb0c12ed5444fda4f246e2f61fe560?pvs=4)
 
 ----- 6:00 pm
 
