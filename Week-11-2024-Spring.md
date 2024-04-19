@@ -87,6 +87,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Alan, [Final Project](https://github.com/alanvww/altify?tab=readme-ov-file)
 - Shannon, [[Final Project] ](https://www.notion.so/Machine-Learning-Final-Proposal-8d189b1b69e14cc889cb03a2826d0264)
 - Vivian, [final project](https://docs.google.com/presentation/d/1iHz2otPCvnHVZEVcw1EsaXApb6-zwY4QCZkGeaknEF8/edit#slide=id.p)
+- Yian, [Final Project](https://yc23.notion.site/Final-Proposal-48b18f26abb443a7842b2fcd6267ed63?pvs=4)
 
 ----- 6:00 pm
 
