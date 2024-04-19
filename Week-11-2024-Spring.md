@@ -86,6 +86,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Ruby, [Final Project](https://github.com/RubyQianru/Hand-Pose-and-Music-Generation)
 - Alan, [Final Project](https://github.com/alanvww/altify?tab=readme-ov-file)
 - Shannon, [[Final Project] ](https://www.notion.so/Machine-Learning-Final-Proposal-8d189b1b69e14cc889cb03a2826d0264)
+- Vivian, [final project](https://docs.google.com/presentation/d/1iHz2otPCvnHVZEVcw1EsaXApb6-zwY4QCZkGeaknEF8/edit#slide=id.p)
 
 ----- 6:00 pm
 
