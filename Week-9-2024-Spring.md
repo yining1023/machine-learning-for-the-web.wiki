@@ -19,3 +19,4 @@
 - Yian Chen - yc6622@nyu.edu
 - Tamanna Jain - tj2358@nyu.edu
 - Ruby Zhang - qz2432@nyu.edu
+- Nathan Duker - npd5889@nyu.edu
