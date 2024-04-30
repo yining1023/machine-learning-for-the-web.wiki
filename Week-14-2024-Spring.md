@@ -27,9 +27,23 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is a random order, feel free to move your name around.
 
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
-- 6:00 Welcome!
+- 6:00 - 6:05 Welcome!
 
+- Alan Ren
+- Andrew Trousdale
+- Jing Cao
+- Justine Chung
+- Mirana Mei
+- Nathan Duker
+- Octavio Figueroa Moya
 
------ Break 7:08 - 7:18
+----- Break 7:20 - 7:25
 
+- Ruby Zhang
+- Yang shuainan
+- Tamanna Jain
+- Weber Wong
+- Xinwei Xie
+- Yian Chen
 
+------ 8:30
