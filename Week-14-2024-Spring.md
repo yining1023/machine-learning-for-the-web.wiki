@@ -31,7 +31,7 @@ Please add your name/link to your final project below. This is a random order, f
 
 - Alan Ren
 - Andrew Trousdale
-- Jing Cao - [Pokemon species and names]https://editor.p5js.org/jcao/full/_wlW0-Ka0
+- Jing Cao - [Pokemon species and names]https://editor.p5js.org/jcao/full/_wlW0-Ka0 (Use ml5.soundClassifier to control an animated Pokemon name ticker)
 - Justine Chung
 - Mirana Mei
 - Nathan Duker
