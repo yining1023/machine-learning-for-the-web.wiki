@@ -44,6 +44,6 @@ Please add your name/link to your final project below. This is a random order, f
 - Yang shuainan
 - Weber Wong
 - Xinwei Xie -[Merge into the Canvas](https://editor.p5js.org/xx2185/full/CheJJ4oAL)
-- Yian Chen
+- Yian Chen -[Final](https://yc23.notion.site/Final-documentation-fe5062bcb9584c95aa5f2f19553018a4?pvs=4)
 
 ------ 8:30
