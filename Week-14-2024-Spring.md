@@ -29,7 +29,7 @@ Please add your name/link to your final project below. This is a random order, f
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 6:00 - 6:05 Welcome!
 
-- Alan Ren
+- Alan Ren - [Altify](https://itp.alan.ooo/classes/ml4w/altify)
 - Andrew Trousdale
 - Jing Cao - [Pokemon species and names]https://editor.p5js.org/jcao/full/_wlW0-Ka0 (Use ml5.soundClassifier to control an animated Pokemon name ticker)
 - Justine Chung
