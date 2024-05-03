@@ -39,7 +39,7 @@ Please add your name/link to your final project below. This is a random order, f
 
 ----- Break 7:20 - 7:25
 
-- Ruby Zhang
+- Ruby Zhang - [AI Meeting Room](https://github.com/RubyQianru/Machine-Learning-TFJS)
 - Yang shuainan
 - Tamanna Jain - [Mandala](https://www.notion.so/Mandala-609a55cece46497b88fe0622364a5ba1?pvs=4)
 - Weber Wong
