@@ -30,7 +30,7 @@ Please add your name/link to your final project below. This is a random order, f
 - 6:00 - 6:05 Welcome!
 
 - Alan Ren - [Altify](https://itp.alan.ooo/classes/ml4w/altify)
-- Andrew Trousdale
+- Andrew Trousdale [Perspective Tracking Experiments](https://literate-skate-d28.notion.site/Perspective-Illusion-Experiment-ML4W-50c0191ba3f24fb9a5d6d0d456cb69a2)
 - Jing Cao - [Pokemon species and names]https://editor.p5js.org/jcao/full/_wlW0-Ka0 (Use ml5.soundClassifier to control an animated Pokemon name ticker)
 - Justine Chung
 - Mirana Mei
