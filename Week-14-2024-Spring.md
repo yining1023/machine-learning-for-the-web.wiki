@@ -43,7 +43,7 @@ Please add your name/link to your final project below. This is a random order, f
 - Yang shuainan
 - Tamanna Jain - [Mandala](https://www.notion.so/Mandala-609a55cece46497b88fe0622364a5ba1?pvs=4)
 - Weber Wong
-- Xinwei Xie
+- Xinwei Xie -[Merge into the Canvas](https://editor.p5js.org/xx2185/full/CheJJ4oAL)
 - Yian Chen
 
 ------ 8:30
